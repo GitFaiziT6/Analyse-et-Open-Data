@@ -1,0 +1,184 @@
+\documentclass[12pt,a4paper]{report}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{caption}
+
+\geometry{margin=2.5cm}
+
+% --- Configuration des liens ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Rapport de Projet - Analyse et Open Data},
+}
+
+% --- Configuration pour le code ---
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\lstset{
+    backgroundcolor=\color{gray!10},
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{red},
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    captionpos=b,
+    keepspaces=true,
+    numbers=left,
+    showspaces=false,
+    showstringspaces=false,
+    frame=single
+}
+
+\begin{document}
+
+% --- Page de Garde ---
+\begin{titlepage}
+    \centering
+    \vspace*{1cm}
+    {\huge \textbf{Rapport de Projet : Analyse et Open Data}}\\[0.5cm]
+    {\large \textbf{Analyse des stations Vélib' Métropole}}\\[2cm]
+    
+    \begin{tabular}{ll}
+        \textbf{Nom :} & PINEAU \\
+        \textbf{Prénom :} & Faizi \\
+        \textbf{Num Etudiant :} & 43014859 \\
+        \textbf{Formation :} & [DL Gestion/Info] \\
+        \textbf{Année :} & 2025 - 2026 \\
+    \end{tabular}
+    
+    \vfill
+    
+    \textbf{Lien du dépôt GitHub :}\\
+    \url{https://github.com/GitFaiziT6/Analyse-et-Open-Data}\\[1cm]
+    
+    \textbf{Sources de données (Open Data) :}\\
+    \url{https://opendata.paris.fr/explore/dataset/velib-disponibilite-en-temps-reel/}\\[2cm]
+    
+    \vfill
+    {\large \today}
+\end{titlepage}
+
+% --- Table des Matières ---
+\tableofcontents
+\newpage
+
+% --- 1. Introduction ---
+\chapter{Introduction}
+Ce projet s’inscrit dans le cadre du module « Analyse de graphes et Open Data » et a pour ambition d’exploiter les données ouvertes mises à disposition par la ville de Paris, en se concentrant spécifiquement sur le réseau de vélos en libre-service Vélib' Métropole. Au-delà de la simple consultation d’informations, l’intérêt fondamental de l’Open Data réside dans la transparence démocratique et la capacité offerte à tout analyste de transformer des données brutes en outils d'aide à la décision ou en visualisations interactives à forte valeur ajoutée. Dans cette perspective, notre étude dépasse la simple observation statistique pour s'intéresser à la dynamique spatiale du réseau, en modélisant l'infrastructure sous forme de graphe afin d'analyser la connectivité entre les stations et la fluidité de la disponibilité des vélos mécaniques et électriques. Cette approche permet non seulement de comprendre l'organisation structurelle du transport urbain partagé, mais aussi d'identifier les zones de tension et les flux potentiels au sein de la métropole parisienne, illustrant ainsi la puissance de l'analyse de données pour l'optimisation des services publics modernes.
+
+% --- 2. Présentation détaillée du sujet ---
+\chapter{Présentation détaillée du sujet}
+
+Le cœur de cette étude repose sur l'analyse de la répartition spatiale et de la dynamique de disponibilité des stations au sein du réseau Vélib' Métropole. L'objectif est de comprendre comment l'offre de mobilité douce se structure sur le territoire francilien en exploitant des indicateurs de flux potentiels et d'occupation des bornes.
+
+\section{Données utilisées}
+Pour mener à bien cette analyse, nous nous appuyons sur le jeu de données officiel intitulé "Vélib' - Disponibilité temps réel", mis à jour en continu par le syndicat Autolib' et Vélib' Métropole. Ce jeu de données s'avère particulièrement riche puisqu'il agrège des informations structurelles et opérationnelles pour chaque point de service. Au-delà de l'identification classique par nom et code de station, il fournit des coordonnées géographiques précises en latitude et longitude, permettant une projection cartographique exacte. De plus, il distingue les vélos mécaniques des vélos à assistance électrique, tout en renseignant sur l'état de saturation des stations grâce au décompte des bornes de stationnement libres, offrant ainsi une vision instantanée de l'état du réseau.
+
+\section{Hypothèses de travail}
+Dans le cadre de ce projet, nous adoptons une approche systémique en modélisant le réseau Vélib' sous la forme d'un graphe mathématique où chaque station constitue un nœud stratégique. L'une de nos hypothèses principales postule que l'interdépendance entre les stations peut être évaluée par leur proximité géographique, créant ainsi des arêtes virtuelles qui structurent des zones de service ou "clusters". À défaut de posséder l'historique individuel des trajets, nous supposons que la variation de disponibilité entre deux nœuds voisins permet d'inférer des tendances de déplacement et d'identifier des pôles d'attractivité ou de délestage au sein de la métropole.
+
+\chapter{Méthodologie adoptée}
+
+La réalisation de ce projet s'est articulée autour d'une démarche rigoureuse structurée en plusieurs phases complémentaires. Dans un premier temps, nous avons procédé à la collecte des informations en interrogeant l'API du portail Open Data de la Ville de Paris, permettant ainsi d'obtenir des données brutes et actualisées sur l'état du réseau Vélib'. Cette approche programmatique a nécessité la mise en place de scripts capables de gérer les requêtes HTTP et de parser les réponses au format JSON afin d'isoler les indicateurs de performance clés pour chaque station. Cette étape d'acquisition a été immédiatement suivie d'une phase cruciale de nettoyage et de prétraitement des données. Durant cette itération, nous avons veillé à la cohérence du jeu de données en traitant les éventuelles valeurs manquantes ou les anomalies de saisie, tout en procédant à une harmonisation systématique des types de données, notamment pour les coordonnées géographiques indispensables à la précision de la future cartographie.
+
+Une fois le jeu de données assaini et structuré, nous avons basculé vers une phase d'exploration analytique approfondie. En nous appuyant sur des outils d'analyse statistique descriptive, nous avons pu dégager des tendances significatives concernant le taux d'occupation moyen du parc et la répartition granulaire entre vélos mécaniques et électriques. L'enjeu était ici de transformer une masse d'informations brutes en connaissances exploitables. Ces résultats ont ensuite été traduits visuellement par la génération de graphiques de distribution et de cartes interactives dynamiques. Ces supports visuels ne sont pas de simples illustrations, mais de véritables outils d'aide à la décision permettant une interprétation spatiale et temporelle immédiate des flux de mobilité urbaine.
+
+Enfin, l'ensemble du cycle de développement a été encadré par une gouvernance technique s'appuyant sur une gestion de version rigoureuse via l'outil Git. Cette discipline de travail a permis d'assurer la traçabilité complète des modifications, de faciliter le débogage par un suivi historique des commits et de garantir la stabilité globale du code source. En adoptant cette méthodologie itérative et structurée, nous avons pu sécuriser chaque étape du pipeline de données, de l'extraction initiale jusqu'à la restitution finale des indicateurs, tout en maintenant un haut niveau de fiabilité pour les analyses produites.
+
+% --- 4. Environnement de travail ---
+\chapter{Environnement de travail}
+
+Le développement de ce projet s’est appuyé sur une infrastructure logicielle moderne et robuste, garantissant la stabilité des analyses effectuées. L’intégralité des travaux a été réalisée sous l’environnement Windows 11, en exploitant principalement le terminal PowerShell pour l'exécution des scripts et la gestion des flux de données. Ce choix de système d'exploitation a permis une compatibilité totale avec les outils d'analyse de données actuels tout en offrant une interface de commande réactive pour les manipulations de fichiers.
+
+Pour l'écriture et la structuration du code, nous avons utilisé l'environnement de développement intégré (IDE) Visual Studio Code. Ce choix est justifié par la richesse de ses extensions, notamment pour le support natif de Python 3.11, version du langage retenue pour ce projet en raison de ses performances accrues et de la maturité de son écosystème de bibliothèques scientifiques. L'utilisation de cet IDE a facilité le débogage en temps réel et la gestion des environnements virtuels nécessaires à l'isolation des dépendances du projet.
+
+Enfin, la dimension collaborative et le suivi rigoureux du code ont été assurés par l'outil de gestion de versions Git. L'historique des modifications a été centralisé sur la plateforme GitHub, permettant non seulement une sauvegarde sécurisée du travail, mais aussi une transparence totale sur l'évolution du projet. Cette architecture technique a permis de maintenir une cohérence logicielle stricte, depuis la première initialisation du dépôt jusqu'au déploiement final des analyses sur les données Vélib'.
+
+% --- 5. Bibliothèques, API et technologies utilisées ---
+\chapter{Bibliothèques, API et technologies utilisées}
+
+Le développement de ce projet repose sur un écosystème Python riche, permettant de couvrir l'intégralité de la chaîne de valeur de la donnée, depuis l'acquisition brute jusqu'à la mise en service d'une interface utilisateur. Le cœur du système utilise le langage Python 3.11, choisi pour sa robustesse dans le domaine de la science des données et sa capacité à s'interfacer facilement avec des services web. Pour l'acquisition des données en temps réel, nous avons mobilisé la bibliothèque \texttt{requests} afin de communiquer avec l'API Open Data de Vélib' Métropole, tandis que le module \texttt{json} a permis de structurer ces réponses. La persistance des données et le suivi historique des stations ont été assurés par \texttt{sqlite3}, offrant une base de données légère et efficace, complétée par les modules \texttt{os}, \texttt{time} et \texttt{datetime} pour la gestion du système de fichiers et des horodatages.
+
+L'analyse de la structure du réseau s'appuie principalement sur la théorie des graphes. Pour ce faire, la bibliothèque \texttt{networkx} a été centrale dans la modélisation des stations en tant que nœuds et de leurs relations spatiales en tant qu'arêtes. Cette approche a été complétée par \texttt{osmnx} pour l'extraction de données géographiques issues d'OpenStreetMap, permettant ainsi d'ancrer notre graphe dans la réalité topographique urbaine. Le traitement lourd des données numériques et la manipulation des tables de données ont été confiés au binôme \texttt{pandas} et \texttt{numpy}, qui facilitent les calculs matriciels et le nettoyage des données manquantes nécessaires avant toute analyse statistique.
+
+Enfin, la restitution visuelle et l'accessibilité des résultats ont nécessité une combinaison de technologies de cartographie et de développement web. La bibliothèque \texttt{folium}, enrichie de son plugin \texttt{HeatMap}, nous a permis de générer des cartes interactives et des zones de chaleur sur la densité des vélos. Pour rendre ces analyses dynamiques, nous avons implémenté un serveur web via le micro-framework \texttt{flask}, orchestré par \texttt{flask\_apscheduler} pour l'automatisation des tâches de mise à jour des données. Les graphiques de performance et les distributions ont été produits avec \texttt{matplotlib} (configuré en mode non-interactif via \texttt{Agg} pour l'intégration serveur) et \texttt{seaborn}, tandis que le module \texttt{base64} a permis l'encodage et l'affichage direct de ces visualisations dans l'interface web.
+
+\begin{table}[h]
+    \centering
+    \begin{tabular}{|l|p{9cm}|}
+        \hline
+        \textbf{Catégorie} & \textbf{Outils et Bibliothèques principaux} \\ \hline
+        Langage & Python 3.11 \\ \hline
+        Collecte \& API & Requests, JSON, Flask-APScheduler \\ \hline
+        Stockage & SQLite3 \\ \hline
+        Traitement \& Calcul & Pandas, NumPy, Math \\ \hline
+        Analyse de Graphes & NetworkX, OSMnx \\ \hline
+        Visualisation Géo & Folium (HeatMap), Geopandas \\ \hline
+        Visualisation Data & Matplotlib, Seaborn, Base64 \\ \hline
+        Interface Web & Flask, Jinja2 \\ \hline
+        Versionnage & Git, GitHub \\ \hline
+    \end{tabular}
+    \caption{Synthèse complète de l'écosystème technique du projet}
+\end{table}
+
+% --- 6. Résultats obtenus ---
+\chapter{Résultats obtenus}
+
+\section{Analyse spatiale}
+L'analyse cartographique et topologique du réseau révèle une concentration hétérogène des infrastructures à travers la métropole parisienne. On observe une densité particulièrement élevée au cœur de la capitale, notamment dans les arrondissements centraux, ce qui favorise une connectivité optimale pour les trajets de courte durée et les correspondances intermodales. En revanche, la périphérie montre une structure plus éclatée, où les stations agissent comme des points d'interconnexion stratégiques entre les zones résidentielles et les réseaux de transport lourd. La modélisation sous forme de graphe a permis de mettre en évidence ces noyaux de haute densité, confirmant que le réseau est structuré pour soutenir un flux massif d'usagers dans les pôles économiques et touristiques, tout en assurant une couverture plus diffuse mais essentielle en dehors de l'hypercentre.
+
+\section{Statistiques de disponibilité}
+En ce qui concerne l'état des ressources, les données extraites mettent en lumière un contraste frappant entre les deux types de véhicules proposés par le service. Tandis que les vélos mécaniques maintiennent une présence relativement stable sur l'ensemble du territoire, les vélos électriques présentent une volatilité beaucoup plus marquée, avec une tendance à se concentrer rapidement dans les quartiers à forte déclivité ou sur les axes de transit majeurs durant les heures de pointe. Cette dynamique engendre des phénomènes de saturation localisée où certaines stations atteignent leur capacité maximale, compliquant le dépôt, tandis que d'autres se retrouvent totalement dépourvues de véhicules disponibles. Ces statistiques soulignent l'importance d'une régulation logistique constante pour pallier les déséquilibres naturels induits par les flux pendulaires quotidiens des usagers.
+
+% --- 7. Difficultés rencontrées ---
+\chapter{Difficultés rencontrées}
+
+La réalisation de ce projet a été jalonnée de plusieurs défis techniques, principalement liés à la mise en place de l'environnement de travail et à la manipulation des flux de données. Le premier obstacle majeur a concerné la gestion de version avec Git. Lors de l'initialisation du dépôt, une série d'erreurs en cascade a bloqué le flux de travail : l'absence de configuration de l'identité de l'auteur a empêché la validation du premier commit, provoquant des erreurs de type « refspec » lors de la publication sur GitHub. La résolution de ce problème a nécessité de reprendre les fondamentaux de la configuration locale pour synchroniser les branches et lier le dépôt distant sans conflit de nommage.
+
+Au-delà de la configuration, la phase de développement a révélé des défis algorithmiques complexes pour optimiser le traitement des données massives. La manipulation de fichiers JSON imbriqués a nécessité une rigueur particulière pour extraire les attributs pertinents sans saturer la mémoire vive. Nous avons dû concevoir des fonctions de filtrage capables de gérer les données aberrantes — comme des stations momentanément hors service — qui auraient pu compromettre l'intégrité de l'analyse statistique. Cette étape de sécurisation du code a été cruciale pour garantir la stabilité de l'application face à des flux imprévisibles.
+
+En complément, l'intégration de l'écosystème Python a constitué un volet technique exigeant. La gestion des environnements virtuels et la résolution des conflits de versions entre les bibliothèques de manipulation de données et celles dédiées à la cartographie ont parfois ralenti la progression. Il a fallu assurer une parfaite compatibilité entre les outils de traitement géospatial et les interfaces de rendu pour que l'interactivité soit fluide. Ce travail sur l'infrastructure logicielle a été essentiel pour permettre une reproductibilité totale du projet sur différentes machines.
+
+Parallèlement, l'exploitation des données en Open Data a présenté des complexités structurelles. La récupération des informations via l'API Vélib' Métropole a imposé une phase de synchronisation délicate pour faire correspondre les identifiants de stations statiques avec les flux dynamiques de disponibilité. La gestion spécifique des coordonnées géographiques et leur conversion pour une visualisation précise a également demandé une attention particulière afin d'éviter tout décalage visuel des nœuds du graphe sur le fond de carte.
+
+L'aspect visuel du projet a ensuite imposé des défis ergonomiques. L'utilisation de bibliothèques de cartographie interactive a nécessité un temps d'adaptation pour passer d'une simple représentation de points à un graphe de réseau cohérent. Nous avons rencontré des difficultés liées à la réactivité de l'interface : un trop grand nombre de vecteurs tracés simultanément entraînait des latences. Pour pallier cela, nous avons expérimenté des méthodes d'agrégation de données afin de trouver le juste équilibre entre la richesse de l'information et la fluidité de navigation.
+
+Enfin, la dimension temporelle inhérente au système Vélib' a ajouté une ultime couche de complexité. Les flux étant fluctuants, la capture d'un « instantané » fidèle du réseau a nécessité une gestion précise des horodatages (timestamps). Nous avons dû gérer les décalages entre la requête API et la mise à jour effective des serveurs sources pour éviter des incohérences lors de l'analyse des flux de circulation. Cette problématique nous a conduits à fiabiliser les mécanismes de vérification pour que l'étude reflète une réalité opérationnelle tangible.
+
+% --- Conclusion ---
+\chapter*{Conclusion}
+\addcontentsline{toc}{chapter}{Conclusion}
+
+La réalisation de ce projet a constitué une opportunité majeure de mettre en pratique des concepts théoriques de manipulation de données massives et d'analyse de graphes dans un contexte urbain concret. En exploitant les flux de données ouverts de la métropole parisienne, nous avons pu transformer des informations brutes et complexes en une représentation structurée, révélant ainsi les dynamiques de mobilité au sein du réseau Vélib'. Cette expérience souligne l'importance cruciale de l'Open Data pour l'analyse de l'urbanisme moderne, offrant aux citoyens comme aux décideurs une visibilité sans précédent sur l'efficacité des infrastructures de transport durable.
+
+Au-delà de l'aspect technique, ce travail a permis de confronter les défis réels liés à l'ingénierie des données, notamment la nécessité d'une gestion rigoureuse des versions avec Git et l'importance du prétraitement pour garantir la fiabilité des analyses. Bien que le projet actuel offre une vision précise de l'état du réseau à un instant donné, il ouvre la voie à des développements plus ambitieux. À terme, l'intégration de modèles d'apprentissage automatique permettrait de passer d'une analyse descriptive à une approche prédictive, capable d'anticiper les pénuries de vélos en fonction de l'historique des flux et des variations temporelles, optimisant ainsi l'expérience utilisateur au quotidien.
+
+% --- Annexes ---
+\appendix
+\chapter{Annexes}
+
+\section{Commandes Git importantes}
+Voici les commandes utilisées pour initialiser le projet :
+\begin{lstlisting}[language=bash]
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/GitFaiziT6/Analyse-et-Open-Data.git
+git push -u origin main
+\end{lstlisting}
+
+\end{document}
