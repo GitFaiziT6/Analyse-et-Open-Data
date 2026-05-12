@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velib Command Center</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #10b981; /* Emerald */
+            --primary-dark: #059669;
+            --bg-dark: #0f172a; /* Slate 900 */
+            --bg-sidebar: #1e293b; /* Slate 800 */
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8; /* Sky blue */
+        }
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+            background: #0f172a;
+            color: var(--text-main);
+        }
+
+        /* --- SIDEBAR --- */
+        .sidebar {
+            width: 280px;
+            background: var(--bg-sidebar);
+            display: flex;
+            flex-direction: column;
+            padding: 20px 0;
+            border-right: 1px solid rgba(255,255,255,0.05);
+            box-shadow: 10px 0 30px rgba(0,0,0,0.2);
+            z-index: 10;
+        }
+
+        .logo {
+            padding: 0 25px 30px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            margin-bottom: 20px;
+        }
+
+        .logo h1 {
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: linear-gradient(to right, #10b981, #38bdf8);
+            
+            /* --- CORRECTION ICI --- */
+            -webkit-background-clip: text;
+            background-clip: text; 
+            -webkit-text-fill-color: transparent;
+            color: transparent; /* Fallback pour certains navigateurs */
+            /* ---------------------- */
+
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo p {
+            font-size: 11px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 5px;
+        }
+
+        .section-title {
+            padding: 20px 25px 10px;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .menu {
+            padding: 0 15px;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            margin-bottom: 4px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: var(--text-muted);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .nav-item i {
+            font-size: 16px;
+            width: 20px;
+            text-align: center;
+        }
+
+        .nav-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-main);
+            transform: translateX(5px);
+        }
+
+        .nav-item.active {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+        }
+
+        /* --- CONTENT --- */
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            background: #f1f5f9;
+        }
+
+        .status-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 25px;
+            background: white;
+            border-bottom: 1px solid #e2e8f0;
+            color: #475569;
+            font-size: 13px;
+        }
+
+        .badge {
+            background: #f1f5f9;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            color: var(--bg-sidebar);
+            border: 1px solid #e2e8f0;
+        }
+
+        .topbar {
+            height: 45px;
+            display: flex;
+            align-items: center;
+            padding: 0 25px;
+            background: #f8fafc;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 11px;
+            color: #94a3b8;
+            font-family: monospace;
+        }
+
+        /* --- VIEWERS --- */
+        #viewer, .map-image {
+            flex: 1;
+            width: 100%;
+            border: none;
+            display: none;
+        }
+
+        .visible {
+            display: block !important;
+        }
+
+        .map-image {
+            background: #1e293b;
+            display: none;
+            justify-content:center;
+            align-items:center;
+            padding: 40px;
+        }
+
+        .map-image img {
+            max-width: 100%;
+            max-height: 100%;
+            border-radius: 15px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        /* --- HISTORIQUE --- */
+        .history-selector {
+            margin: 20px 15px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .history-selector label {
+            font-size: 11px;
+            color: var(--text-muted);
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .history-selector input {
+            width: 100%;
+            padding: 8px;
+            border-radius: 8px;
+            border: none;
+            background: var(--bg-sidebar);
+            color: white;
+            font-size: 12px;
+            outline: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .history-active {
+            border-left: 4px solid #f59e0b !important;
+            background: #fffbeb !important;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <div class="logo">
+        <h1><i class="fa-solid fa-satellite-dish"></i> VELIB OPS</h1>
+        <p>Command & Control Center</p>
+    </div>
+
+    <div class="section-title">Réseau & Analyse</div>
+    <div class="menu">
+        <div class="nav-item active" onclick="loadIframe('{{ maps.centralite }}', this)">
+            <i class="fa-solid fa-chart-line"></i> Centralité
+        </div>
+        <div class="nav-item" onclick="loadIframe('{{ maps.communautes }}', this)">
+            <i class="fa-solid fa-circle-nodes"></i> Communautés
+        </div>
+        <div class="nav-item" onclick="loadImage('{{ maps.graphe }}', this)">
+            <i class="fa-solid fa-brain"></i> Graphe Abstrait
+        </div>
+        <div class="nav-item" onclick="loadIframe('{{ maps.heatmap }}', this)">
+            <i class="fa-solid fa-fire-flame-curved"></i> Densité (Heatmap)
+        </div>
+    </div>
+
+    <div class="section-title">Logistique terrain</div>
+    <div class="menu">
+        <div class="nav-item" onclick="loadIframe('{{ maps.desequilibre }}', this)">
+            <i class="fa-solid fa-scale-unbalanced"></i> État Stock
+        </div>
+        <div class="nav-item" onclick="loadIframe('{{ maps.transferts }}', this)">
+            <i class="fa-solid fa-truck-ramp-box"></i> Transferts
+        </div>
+        <div class="nav-item" onclick="loadIframe('{{ maps.trajets }}', this)">
+            <i class="fa-solid fa-route"></i> Ordres de trajet
+        </div>
+    </div>
+
+    <div class="history-selector">
+        <label><i class="fa-solid fa-clock-rotate-left"></i> ARCHIVES TEMPORELLES</label>
+        <input type="date" id="date-history" onchange="changerDate(this.value)">
+    </div>
+</div>
+
+<div class="content">
+    <div class="status-bar">
+        <div>
+            <i class="fa-regular fa-clock"></i> Temps réel : <span id="current-time" class="badge">--:--:--</span>
+        </div>
+        <div>
+            <i class="fa-solid fa-rotate"></i> Sync: <span id="last-update-display" class="badge">{{ last_update }}</span>
+        </div>
+    </div>
+
+    <div class="topbar">
+        <i class="fa-solid fa-file-code" style="margin-right:8px;"></i> SOURCE: <span id="file-name">{{ maps.centralite }}</span>
+    </div>
+
+    <iframe id="viewer" class="visible" src="/static/cartes/{{ maps.centralite }}"></iframe>
+
+    <div id="imageViewer" class="map-image">
+        <img id="graphImg">
+    </div>
+</div>
+
+<script>
+    function resetView(){
+        document.getElementById("viewer").classList.remove("visible");
+        document.getElementById("imageViewer").classList.remove("visible");
+        document.querySelector('.status-bar').style.background = "white";
+    }
+
+    function loadIframe(file, el){
+        resetView();
+        document.getElementById("viewer").src = "/static/cartes/" + file;
+        document.getElementById("viewer").classList.add("visible");
+        document.getElementById("file-name").innerText = file;
+        
+        document.querySelectorAll(".nav-item").forEach(i => i.classList.remove("active"));
+        el.classList.add("active");
+    }
+
+    function loadImage(file, el){
+        resetView();
+        document.getElementById("graphImg").src = "/static/cartes/" + file;
+        document.getElementById("imageViewer").classList.add("visible");
+        document.getElementById("file-name").innerText = file;
+
+        document.querySelectorAll(".nav-item").forEach(i => i.classList.remove("active"));
+        el.classList.add("active");
+    }
+
+    function changerDate(dateValue){
+        const viewer = document.getElementById("viewer");
+        // On cible la centralité par défaut pour l'historique
+        viewer.src = `/get_map_historique/centralite/${dateValue}`;
+        document.getElementById("file-name").innerText = "ARCHIVE_MODE_" + dateValue + ".db";
+        document.querySelector('.status-bar').style.background = "#fffbeb";
+    }
+
+    setInterval(() => {
+        document.getElementById("current-time").innerText = new Date().toLocaleTimeString("fr-FR");
+    }, 1000);
+
+    // STABILISATION & AUTO-REFRESH
+    function refreshOperationalData() {
+        const viewer = document.getElementById("viewer");
+        if(viewer.classList.contains('visible') && !document.getElementById('date-history').value) {
+            const currentSrc = new URL(viewer.src, window.location.origin);
+            currentSrc.searchParams.set('t', new Date().getTime());
+            viewer.src = currentSrc.toString();
+        }
+
+        fetch('/get_status')
+            .then(res => res.json())
+            .then(data => {
+                const el = document.getElementById('last-update-display');
+                if(el) el.innerText = data.last_update;
+            });
+    }
+
+    setInterval(refreshOperationalData, 120000);
+    document.getElementById('date-history').max = new Date().toISOString().split("T")[0];
+</script>
+
+</body>
+</html>

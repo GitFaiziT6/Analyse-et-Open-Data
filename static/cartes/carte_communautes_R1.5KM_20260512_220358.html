@@ -1,0 +1,3401 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0f174d233565f7e1d4194e9b16753504 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0f174d233565f7e1d4194e9b16753504" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0f174d233565f7e1d4194e9b16753504 = L.map(
+                "map_0f174d233565f7e1d4194e9b16753504",
+                {
+                    center: [48.8536461844638, 2.3494208041477087],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7ff4dfd3294eedff163a78c2d80d097e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7ff4dfd3294eedff163a78c2d80d097e.addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+            var circle_marker_73c32df639c33f86be13f8e37b6e9e1a = L.circleMarker(
+                [48.865983, 2.275725],
+                {"bubblingMouseEvents": true, "color": "#440154", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#440154", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_3fcab16aac33a7c05e0a0e9fc5416a40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca0b88e58b3348f5e77936813f01ed57 = $(`<div id="html_ca0b88e58b3348f5e77936813f01ed57" style="width: 100.0%; height: 100.0%;"><b>Benjamin Godard - Victor Hugo</b><br>Communauté : 0<br>Vélos : 0</div>`)[0];
+                popup_3fcab16aac33a7c05e0a0e9fc5416a40.setContent(html_ca0b88e58b3348f5e77936813f01ed57);
+            
+        
+
+        circle_marker_73c32df639c33f86be13f8e37b6e9e1a.bindPopup(popup_3fcab16aac33a7c05e0a0e9fc5416a40)
+        ;
+
+        
+    
+    
+            circle_marker_73c32df639c33f86be13f8e37b6e9e1a.bindTooltip(
+                `<div>
+                     Benjamin Godard - Victor Hugo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_27aee2bdd6cd5ae3405bb5adeed5c3b4 = L.circleMarker(
+                [48.798922410229, 2.4537451531298],
+                {"bubblingMouseEvents": true, "color": "#471063", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#471063", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_1686c37c8225a19cc7d0b2243e65fcba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e97342f6ce48788eba3595b9b5a981da = $(`<div id="html_e97342f6ce48788eba3595b9b5a981da" style="width: 100.0%; height: 100.0%;"><b>Hôpital Mondor</b><br>Communauté : 1<br>Vélos : 15</div>`)[0];
+                popup_1686c37c8225a19cc7d0b2243e65fcba.setContent(html_e97342f6ce48788eba3595b9b5a981da);
+            
+        
+
+        circle_marker_27aee2bdd6cd5ae3405bb5adeed5c3b4.bindPopup(popup_1686c37c8225a19cc7d0b2243e65fcba)
+        ;
+
+        
+    
+    
+            circle_marker_27aee2bdd6cd5ae3405bb5adeed5c3b4.bindTooltip(
+                `<div>
+                     Hôpital Mondor
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c3d1b8877621563fb3ac470ab55168af = L.circleMarker(
+                [48.878370277021, 2.440523876268],
+                {"bubblingMouseEvents": true, "color": "#1f958b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f958b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_58f1e18524513277a28c6123d5d96e1d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_498010e93c4cf0dff7bbd1d46c415e89 = $(`<div id="html_498010e93c4cf0dff7bbd1d46c415e89" style="width: 100.0%; height: 100.0%;"><b>Charcot - Benfleet</b><br>Communauté : 13<br>Vélos : 2</div>`)[0];
+                popup_58f1e18524513277a28c6123d5d96e1d.setContent(html_498010e93c4cf0dff7bbd1d46c415e89);
+            
+        
+
+        circle_marker_c3d1b8877621563fb3ac470ab55168af.bindPopup(popup_58f1e18524513277a28c6123d5d96e1d)
+        ;
+
+        
+    
+    
+            circle_marker_c3d1b8877621563fb3ac470ab55168af.bindTooltip(
+                `<div>
+                     Charcot - Benfleet
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e34f565842219917a0f09e33b63464da = L.circleMarker(
+                [48.837525839067, 2.3360354080796],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_b13975c3cc7b5b297cc877f23a4f7ff4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6fe94dbde3736e01ca15f99b3f11e724 = $(`<div id="html_6fe94dbde3736e01ca15f99b3f11e724" style="width: 100.0%; height: 100.0%;"><b>Cassini - Denfert-Rochereau</b><br>Communauté : 3<br>Vélos : 9</div>`)[0];
+                popup_b13975c3cc7b5b297cc877f23a4f7ff4.setContent(html_6fe94dbde3736e01ca15f99b3f11e724);
+            
+        
+
+        circle_marker_e34f565842219917a0f09e33b63464da.bindPopup(popup_b13975c3cc7b5b297cc877f23a4f7ff4)
+        ;
+
+        
+    
+    
+            circle_marker_e34f565842219917a0f09e33b63464da.bindTooltip(
+                `<div>
+                     Cassini - Denfert-Rochereau
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0701fcab60c7c7a3678c6477d27c444c = L.circleMarker(
+                [48.85165383178419, 2.3308077827095985],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_9f354cd1e95184bbc74da776e390a1b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_edff297c308ed2974e7c155c81ef2d0e = $(`<div id="html_edff297c308ed2974e7c155c81ef2d0e" style="width: 100.0%; height: 100.0%;"><b>Saint-Sulpice</b><br>Communauté : 3<br>Vélos : 1</div>`)[0];
+                popup_9f354cd1e95184bbc74da776e390a1b0.setContent(html_edff297c308ed2974e7c155c81ef2d0e);
+            
+        
+
+        circle_marker_0701fcab60c7c7a3678c6477d27c444c.bindPopup(popup_9f354cd1e95184bbc74da776e390a1b0)
+        ;
+
+        
+    
+    
+            circle_marker_0701fcab60c7c7a3678c6477d27c444c.bindTooltip(
+                `<div>
+                     Saint-Sulpice
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d5ef0934e3be345b16e7c2dc6d741946 = L.circleMarker(
+                [48.848563233059, 2.3204218259346],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_35ce8060abe122839304581908fddb47 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6e567e7dde8ca2945612cb29a0f8d660 = $(`<div id="html_6e567e7dde8ca2945612cb29a0f8d660" style="width: 100.0%; height: 100.0%;"><b>Vaneau - Sèvres</b><br>Communauté : 3<br>Vélos : 14</div>`)[0];
+                popup_35ce8060abe122839304581908fddb47.setContent(html_6e567e7dde8ca2945612cb29a0f8d660);
+            
+        
+
+        circle_marker_d5ef0934e3be345b16e7c2dc6d741946.bindPopup(popup_35ce8060abe122839304581908fddb47)
+        ;
+
+        
+    
+    
+            circle_marker_d5ef0934e3be345b16e7c2dc6d741946.bindTooltip(
+                `<div>
+                     Vaneau - Sèvres
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_807d105ca5c1882c9d8961d9dfaff26b = L.circleMarker(
+                [48.84389286531899, 2.3519663885235786],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_7074a94ff693c60143659f1af9d0fe78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c6271a5925898f175f5ed52b3fe9772a = $(`<div id="html_c6271a5925898f175f5ed52b3fe9772a" style="width: 100.0%; height: 100.0%;"><b>Lacépède - Monge</b><br>Communauté : 3<br>Vélos : 4</div>`)[0];
+                popup_7074a94ff693c60143659f1af9d0fe78.setContent(html_c6271a5925898f175f5ed52b3fe9772a);
+            
+        
+
+        circle_marker_807d105ca5c1882c9d8961d9dfaff26b.bindPopup(popup_7074a94ff693c60143659f1af9d0fe78)
+        ;
+
+        
+    
+    
+            circle_marker_807d105ca5c1882c9d8961d9dfaff26b.bindTooltip(
+                `<div>
+                     Lacépède - Monge
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_02850c6f600f6b7525eac73535bfb99b = L.circleMarker(
+                [48.84708159081946, 2.321374788880348],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_64aa93df5a269aeb68a0105c23a5b043 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5e9ffddb95ed48617b204a7bf36975a = $(`<div id="html_b5e9ffddb95ed48617b204a7bf36975a" style="width: 100.0%; height: 100.0%;"><b>Saint-Romain - Cherche-Midi</b><br>Communauté : 3<br>Vélos : 5</div>`)[0];
+                popup_64aa93df5a269aeb68a0105c23a5b043.setContent(html_b5e9ffddb95ed48617b204a7bf36975a);
+            
+        
+
+        circle_marker_02850c6f600f6b7525eac73535bfb99b.bindPopup(popup_64aa93df5a269aeb68a0105c23a5b043)
+        ;
+
+        
+    
+    
+            circle_marker_02850c6f600f6b7525eac73535bfb99b.bindTooltip(
+                `<div>
+                     Saint-Romain - Cherche-Midi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d4116b767c80df8163094036c9a34b15 = L.circleMarker(
+                [48.81580226360801, 2.376804985105991],
+                {"bubblingMouseEvents": true, "color": "#453781", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#453781", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_c405001892ca9a56ab7c396e1877d038 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35479b34ae52a865c81762c818707e15 = $(`<div id="html_35479b34ae52a865c81762c818707e15" style="width: 100.0%; height: 100.0%;"><b>Pierre et Marie Curie - Maurice Thorez</b><br>Communauté : 4<br>Vélos : 11</div>`)[0];
+                popup_c405001892ca9a56ab7c396e1877d038.setContent(html_35479b34ae52a865c81762c818707e15);
+            
+        
+
+        circle_marker_d4116b767c80df8163094036c9a34b15.bindPopup(popup_c405001892ca9a56ab7c396e1877d038)
+        ;
+
+        
+    
+    
+            circle_marker_d4116b767c80df8163094036c9a34b15.bindTooltip(
+                `<div>
+                     Pierre et Marie Curie - Maurice Thorez
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb80610ab4dd30dcb4a589568df02917 = L.circleMarker(
+                [48.908168131015, 2.4530601033354],
+                {"bubblingMouseEvents": true, "color": "#414487", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#414487", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_b677a985cfd8f2689c7277d70be1fda5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19e8106e93a3d3e64d9930e8b694de62 = $(`<div id="html_19e8106e93a3d3e64d9930e8b694de62" style="width: 100.0%; height: 100.0%;"><b>Jean Rostand - Paul Vaillant Couturier</b><br>Communauté : 5<br>Vélos : 33</div>`)[0];
+                popup_b677a985cfd8f2689c7277d70be1fda5.setContent(html_19e8106e93a3d3e64d9930e8b694de62);
+            
+        
+
+        circle_marker_eb80610ab4dd30dcb4a589568df02917.bindPopup(popup_b677a985cfd8f2689c7277d70be1fda5)
+        ;
+
+        
+    
+    
+            circle_marker_eb80610ab4dd30dcb4a589568df02917.bindTooltip(
+                `<div>
+                     Jean Rostand - Paul Vaillant Couturier
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9504c16813be38ffbd993fdb9bbb976b = L.circleMarker(
+                [48.779751, 2.460837],
+                {"bubblingMouseEvents": true, "color": "#3c4f8a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3c4f8a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_7a9b543f0fe190b6e2feddf61990dfd6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed8ac02a02ec304c89ae274938e80ef2 = $(`<div id="html_ed8ac02a02ec304c89ae274938e80ef2" style="width: 100.0%; height: 100.0%;"><b>Bas du Mont-Mesly</b><br>Communauté : 6<br>Vélos : 27</div>`)[0];
+                popup_7a9b543f0fe190b6e2feddf61990dfd6.setContent(html_ed8ac02a02ec304c89ae274938e80ef2);
+            
+        
+
+        circle_marker_9504c16813be38ffbd993fdb9bbb976b.bindPopup(popup_7a9b543f0fe190b6e2feddf61990dfd6)
+        ;
+
+        
+    
+    
+            circle_marker_9504c16813be38ffbd993fdb9bbb976b.bindTooltip(
+                `<div>
+                     Bas du Mont-Mesly
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c957a5d47102a6da00f1b2b9e8db1c76 = L.circleMarker(
+                [48.851296433665276, 2.325061820447445],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_fa392df213db3ac8e46e071eb99b2012 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f68ff4af3305aa797b2a7b4596d91245 = $(`<div id="html_f68ff4af3305aa797b2a7b4596d91245" style="width: 100.0%; height: 100.0%;"><b>Square Boucicaut</b><br>Communauté : 3<br>Vélos : 17</div>`)[0];
+                popup_fa392df213db3ac8e46e071eb99b2012.setContent(html_f68ff4af3305aa797b2a7b4596d91245);
+            
+        
+
+        circle_marker_c957a5d47102a6da00f1b2b9e8db1c76.bindPopup(popup_fa392df213db3ac8e46e071eb99b2012)
+        ;
+
+        
+    
+    
+            circle_marker_c957a5d47102a6da00f1b2b9e8db1c76.bindTooltip(
+                `<div>
+                     Square Boucicaut
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8e1e0ff41ba755dfb240ca3ff7c56bb8 = L.circleMarker(
+                [48.83310149953933, 2.299380004405976],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_0cdcdd9f67acf655cccf5b0eac57dec8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6aacc0cb5b1f5d796ddbf26908980ac4 = $(`<div id="html_6aacc0cb5b1f5d796ddbf26908980ac4" style="width: 100.0%; height: 100.0%;"><b>Morillons - Dantzig</b><br>Communauté : 7<br>Vélos : 5</div>`)[0];
+                popup_0cdcdd9f67acf655cccf5b0eac57dec8.setContent(html_6aacc0cb5b1f5d796ddbf26908980ac4);
+            
+        
+
+        circle_marker_8e1e0ff41ba755dfb240ca3ff7c56bb8.bindPopup(popup_0cdcdd9f67acf655cccf5b0eac57dec8)
+        ;
+
+        
+    
+    
+            circle_marker_8e1e0ff41ba755dfb240ca3ff7c56bb8.bindTooltip(
+                `<div>
+                     Morillons - Dantzig
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a6ef802bf1150dd72c56239e91609568 = L.circleMarker(
+                [48.840855311763, 2.3875549435616],
+                {"bubblingMouseEvents": true, "color": "#32648e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#32648e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_188d7e3c8033c6cbe83157aa26285d72 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab5d006a71560f0fbc9b60765d791692 = $(`<div id="html_ab5d006a71560f0fbc9b60765d791692" style="width: 100.0%; height: 100.0%;"><b>Mairie du 12ème</b><br>Communauté : 8<br>Vélos : 30</div>`)[0];
+                popup_188d7e3c8033c6cbe83157aa26285d72.setContent(html_ab5d006a71560f0fbc9b60765d791692);
+            
+        
+
+        circle_marker_a6ef802bf1150dd72c56239e91609568.bindPopup(popup_188d7e3c8033c6cbe83157aa26285d72)
+        ;
+
+        
+    
+    
+            circle_marker_a6ef802bf1150dd72c56239e91609568.bindTooltip(
+                `<div>
+                     Mairie du 12ème
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_155b54ee57af5e29026a53affe9b87e7 = L.circleMarker(
+                [48.826103771275, 2.3004549373748],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_fc91e229ec25813655d7bc04b658b283 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fbf937a5502eb327e22da5e38084fea1 = $(`<div id="html_fbf937a5502eb327e22da5e38084fea1" style="width: 100.0%; height: 100.0%;"><b>Bracion - Périphérique</b><br>Communauté : 7<br>Vélos : 6</div>`)[0];
+                popup_fc91e229ec25813655d7bc04b658b283.setContent(html_fbf937a5502eb327e22da5e38084fea1);
+            
+        
+
+        circle_marker_155b54ee57af5e29026a53affe9b87e7.bindPopup(popup_fc91e229ec25813655d7bc04b658b283)
+        ;
+
+        
+    
+    
+            circle_marker_155b54ee57af5e29026a53affe9b87e7.bindTooltip(
+                `<div>
+                     Bracion - Périphérique
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2214a96763b731045193ee709905b083 = L.circleMarker(
+                [48.826605522232, 2.4059119927899],
+                {"bubblingMouseEvents": true, "color": "#32648e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#32648e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_144d223c23248847cf63b5eb92877868 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_533e25d4092dabdd7f9c59a96bdf479d = $(`<div id="html_533e25d4092dabdd7f9c59a96bdf479d" style="width: 100.0%; height: 100.0%;"><b>Place des Marseillais</b><br>Communauté : 8<br>Vélos : 11</div>`)[0];
+                popup_144d223c23248847cf63b5eb92877868.setContent(html_533e25d4092dabdd7f9c59a96bdf479d);
+            
+        
+
+        circle_marker_2214a96763b731045193ee709905b083.bindPopup(popup_144d223c23248847cf63b5eb92877868)
+        ;
+
+        
+    
+    
+            circle_marker_2214a96763b731045193ee709905b083.bindTooltip(
+                `<div>
+                     Place des Marseillais
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2000235e5fc24b946fe704efbe097eca = L.circleMarker(
+                [48.830981659316855, 2.3481646925210953],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_08daac213e388600d38c76afe7cf57e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5cfe09cccec60446c4bbfae0da4048f1 = $(`<div id="html_5cfe09cccec60446c4bbfae0da4048f1" style="width: 100.0%; height: 100.0%;"><b>Croulebarde - Corvisart</b><br>Communauté : 3<br>Vélos : 27</div>`)[0];
+                popup_08daac213e388600d38c76afe7cf57e9.setContent(html_5cfe09cccec60446c4bbfae0da4048f1);
+            
+        
+
+        circle_marker_2000235e5fc24b946fe704efbe097eca.bindPopup(popup_08daac213e388600d38c76afe7cf57e9)
+        ;
+
+        
+    
+    
+            circle_marker_2000235e5fc24b946fe704efbe097eca.bindTooltip(
+                `<div>
+                     Croulebarde - Corvisart
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2b7efa5bd31c3de8edbadc321c065b2a = L.circleMarker(
+                [48.870828911558, 2.3459213599563],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_baca2f1cc62c09f9f61642471f942b53 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b04d4a1542bebfc12c935a9477ad786a = $(`<div id="html_b04d4a1542bebfc12c935a9477ad786a" style="width: 100.0%; height: 100.0%;"><b>Saint-Fiacre - Poissonière</b><br>Communauté : 9<br>Vélos : 17</div>`)[0];
+                popup_baca2f1cc62c09f9f61642471f942b53.setContent(html_b04d4a1542bebfc12c935a9477ad786a);
+            
+        
+
+        circle_marker_2b7efa5bd31c3de8edbadc321c065b2a.bindPopup(popup_baca2f1cc62c09f9f61642471f942b53)
+        ;
+
+        
+    
+    
+            circle_marker_2b7efa5bd31c3de8edbadc321c065b2a.bindTooltip(
+                `<div>
+                     Saint-Fiacre - Poissonière
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_86b1786fe62724bf86475ea42accd555 = L.circleMarker(
+                [48.89792240854517, 2.32851451022192],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_b0c0eab953a5040fc2a1f95d1e7041d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ed46e0d4bc788736809bea7fa6c445b = $(`<div id="html_2ed46e0d4bc788736809bea7fa6c445b" style="width: 100.0%; height: 100.0%;"><b>Porte de Saint-Ouen - Bessières</b><br>Communauté : 10<br>Vélos : 0</div>`)[0];
+                popup_b0c0eab953a5040fc2a1f95d1e7041d1.setContent(html_2ed46e0d4bc788736809bea7fa6c445b);
+            
+        
+
+        circle_marker_86b1786fe62724bf86475ea42accd555.bindPopup(popup_b0c0eab953a5040fc2a1f95d1e7041d1)
+        ;
+
+        
+    
+    
+            circle_marker_86b1786fe62724bf86475ea42accd555.bindTooltip(
+                `<div>
+                     Porte de Saint-Ouen - Bessières
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d533fd23dd54b6f649883018425f4ea9 = L.circleMarker(
+                [48.879406604954, 2.3034455627202988],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_ee8753b6db3683545a22b2f114c24e30 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a4bb817f2b3c39487aefde6b42662a0 = $(`<div id="html_1a4bb817f2b3c39487aefde6b42662a0" style="width: 100.0%; height: 100.0%;"><b>Chazelles - Courcelles</b><br>Communauté : 10<br>Vélos : 2</div>`)[0];
+                popup_ee8753b6db3683545a22b2f114c24e30.setContent(html_1a4bb817f2b3c39487aefde6b42662a0);
+            
+        
+
+        circle_marker_d533fd23dd54b6f649883018425f4ea9.bindPopup(popup_ee8753b6db3683545a22b2f114c24e30)
+        ;
+
+        
+    
+    
+            circle_marker_d533fd23dd54b6f649883018425f4ea9.bindTooltip(
+                `<div>
+                     Chazelles - Courcelles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dce41346d47c25e213554e7063484af2 = L.circleMarker(
+                [48.822036188382, 2.2754641655975],
+                {"bubblingMouseEvents": true, "color": "#228b8d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#228b8d", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_799d883b9c39b25aecb3fca33ba43fe1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00575c5e5ce671e67f9238fe2518507d = $(`<div id="html_00575c5e5ce671e67f9238fe2518507d" style="width: 100.0%; height: 100.0%;"><b>Moulin de Pierre - Abbé Grégoire</b><br>Communauté : 12<br>Vélos : 9</div>`)[0];
+                popup_799d883b9c39b25aecb3fca33ba43fe1.setContent(html_00575c5e5ce671e67f9238fe2518507d);
+            
+        
+
+        circle_marker_dce41346d47c25e213554e7063484af2.bindPopup(popup_799d883b9c39b25aecb3fca33ba43fe1)
+        ;
+
+        
+    
+    
+            circle_marker_dce41346d47c25e213554e7063484af2.bindTooltip(
+                `<div>
+                     Moulin de Pierre - Abbé Grégoire
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1d838c883f2a364c5bfe6aa81625be5c = L.circleMarker(
+                [48.871031137596, 2.379056852114],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_887c1c0201651e9b0c94db8c3ffeca3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d69890bc2b2277757b29cd8940256433 = $(`<div id="html_d69890bc2b2277757b29cd8940256433" style="width: 100.0%; height: 100.0%;"><b>Ramponeau - Belleville</b><br>Communauté : 9<br>Vélos : 7</div>`)[0];
+                popup_887c1c0201651e9b0c94db8c3ffeca3b.setContent(html_d69890bc2b2277757b29cd8940256433);
+            
+        
+
+        circle_marker_1d838c883f2a364c5bfe6aa81625be5c.bindPopup(popup_887c1c0201651e9b0c94db8c3ffeca3b)
+        ;
+
+        
+    
+    
+            circle_marker_1d838c883f2a364c5bfe6aa81625be5c.bindTooltip(
+                `<div>
+                     Ramponeau - Belleville
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bb67f58d78bdf25b328a7f989592f959 = L.circleMarker(
+                [48.84884147189881, 2.426325418925233],
+                {"bubblingMouseEvents": true, "color": "#1f958b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f958b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_f77ded9937453164f3f02fc91d2b2baf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3fafb8791be68ea0dc8e9e3c82fe7980 = $(`<div id="html_3fafb8791be68ea0dc8e9e3c82fe7980" style="width: 100.0%; height: 100.0%;"><b>Lagny - Victor Basch</b><br>Communauté : 13<br>Vélos : 4</div>`)[0];
+                popup_f77ded9937453164f3f02fc91d2b2baf.setContent(html_3fafb8791be68ea0dc8e9e3c82fe7980);
+            
+        
+
+        circle_marker_bb67f58d78bdf25b328a7f989592f959.bindPopup(popup_f77ded9937453164f3f02fc91d2b2baf)
+        ;
+
+        
+    
+    
+            circle_marker_bb67f58d78bdf25b328a7f989592f959.bindTooltip(
+                `<div>
+                     Lagny - Victor Basch
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d2787abe87f0e2d4be562bb8bcc8911f = L.circleMarker(
+                [48.85772148887421, 2.2549109905958176],
+                {"bubblingMouseEvents": true, "color": "#1f9f88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f9f88", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_a206c0efa724a3031f068832279ffb32 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6f96591793dd2cfff2541481c88ee29 = $(`<div id="html_b6f96591793dd2cfff2541481c88ee29" style="width: 100.0%; height: 100.0%;"><b>Saint-Cloud - Hippodrome</b><br>Communauté : 14<br>Vélos : 4</div>`)[0];
+                popup_a206c0efa724a3031f068832279ffb32.setContent(html_b6f96591793dd2cfff2541481c88ee29);
+            
+        
+
+        circle_marker_d2787abe87f0e2d4be562bb8bcc8911f.bindPopup(popup_a206c0efa724a3031f068832279ffb32)
+        ;
+
+        
+    
+    
+            circle_marker_d2787abe87f0e2d4be562bb8bcc8911f.bindTooltip(
+                `<div>
+                     Saint-Cloud - Hippodrome
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_701dc775c4fcc414564340dc724a1e46 = L.circleMarker(
+                [48.81807418981508, 2.3267009854316716],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_3599a8c85b4d0f866f847f0064e03573 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbd86eba2d4be160169332ce1b1c8759 = $(`<div id="html_dbd86eba2d4be160169332ce1b1c8759" style="width: 100.0%; height: 100.0%;"><b>Louis Lejeune - Barbès</b><br>Communauté : 3<br>Vélos : 3</div>`)[0];
+                popup_3599a8c85b4d0f866f847f0064e03573.setContent(html_dbd86eba2d4be160169332ce1b1c8759);
+            
+        
+
+        circle_marker_701dc775c4fcc414564340dc724a1e46.bindPopup(popup_3599a8c85b4d0f866f847f0064e03573)
+        ;
+
+        
+    
+    
+            circle_marker_701dc775c4fcc414564340dc724a1e46.bindTooltip(
+                `<div>
+                     Louis Lejeune - Barbès
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ba15e0296d5a1f4a995552fae3b74f8e = L.circleMarker(
+                [48.83823094269141, 2.270506024360657],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_d3ba6a615c8b04ba1f3ac45dbc3196b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_68696e13ed2a5129ad2341ae75cc468e = $(`<div id="html_68696e13ed2a5129ad2341ae75cc468e" style="width: 100.0%; height: 100.0%;"><b>Général Martial Valin - Pont du Garigliano</b><br>Communauté : 7<br>Vélos : 2</div>`)[0];
+                popup_d3ba6a615c8b04ba1f3ac45dbc3196b9.setContent(html_68696e13ed2a5129ad2341ae75cc468e);
+            
+        
+
+        circle_marker_ba15e0296d5a1f4a995552fae3b74f8e.bindPopup(popup_d3ba6a615c8b04ba1f3ac45dbc3196b9)
+        ;
+
+        
+    
+    
+            circle_marker_ba15e0296d5a1f4a995552fae3b74f8e.bindTooltip(
+                `<div>
+                     Général Martial Valin - Pont du Garigliano
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a953e9a27b0db713c9ff754df21ab713 = L.circleMarker(
+                [48.873935212408, 2.306425832212],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_0c8ede0fe988b2c2ec53662ac2392139 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4eaf7f4ad7d77427ec081e89a4e6e732 = $(`<div id="html_4eaf7f4ad7d77427ec081e89a4e6e732" style="width: 100.0%; height: 100.0%;"><b>Artois - Berri</b><br>Communauté : 10<br>Vélos : 1</div>`)[0];
+                popup_0c8ede0fe988b2c2ec53662ac2392139.setContent(html_4eaf7f4ad7d77427ec081e89a4e6e732);
+            
+        
+
+        circle_marker_a953e9a27b0db713c9ff754df21ab713.bindPopup(popup_0c8ede0fe988b2c2ec53662ac2392139)
+        ;
+
+        
+    
+    
+            circle_marker_a953e9a27b0db713c9ff754df21ab713.bindTooltip(
+                `<div>
+                     Artois - Berri
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_14bc004e41a51beba3ecceb041bc940f = L.circleMarker(
+                [48.8529945, 2.4247387],
+                {"bubblingMouseEvents": true, "color": "#1f958b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f958b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_071154b6e8ba106a549d441c7951edd4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0104434f18c2cc4de9ce655b5c6a18a7 = $(`<div id="html_0104434f18c2cc4de9ce655b5c6a18a7" style="width: 100.0%; height: 100.0%;"><b>Raspail Barbès</b><br>Communauté : 13<br>Vélos : 12</div>`)[0];
+                popup_071154b6e8ba106a549d441c7951edd4.setContent(html_0104434f18c2cc4de9ce655b5c6a18a7);
+            
+        
+
+        circle_marker_14bc004e41a51beba3ecceb041bc940f.bindPopup(popup_071154b6e8ba106a549d441c7951edd4)
+        ;
+
+        
+    
+    
+            circle_marker_14bc004e41a51beba3ecceb041bc940f.bindTooltip(
+                `<div>
+                     Raspail Barbès
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6bf280138028770ee1ab09f27ae06ec4 = L.circleMarker(
+                [48.882428, 2.314002],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_ea05772ea7c633aa0a224760d3fd350b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_868484acb0d7dd929f86400b374a1367 = $(`<div id="html_868484acb0d7dd929f86400b374a1367" style="width: 100.0%; height: 100.0%;"><b>De Toqueville - Terrasse</b><br>Communauté : 10<br>Vélos : 4</div>`)[0];
+                popup_ea05772ea7c633aa0a224760d3fd350b.setContent(html_868484acb0d7dd929f86400b374a1367);
+            
+        
+
+        circle_marker_6bf280138028770ee1ab09f27ae06ec4.bindPopup(popup_ea05772ea7c633aa0a224760d3fd350b)
+        ;
+
+        
+    
+    
+            circle_marker_6bf280138028770ee1ab09f27ae06ec4.bindTooltip(
+                `<div>
+                     De Toqueville - Terrasse
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f66526a9e75c825430a662a31c10baa6 = L.circleMarker(
+                [48.79628807093802, 2.417212128639221],
+                {"bubblingMouseEvents": true, "color": "#22a884", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#22a884", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_d8be6613fe22214e42e367e94408d32d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a710be4b8bbe9a96996069485f64dfe5 = $(`<div id="html_a710be4b8bbe9a96996069485f64dfe5" style="width: 100.0%; height: 100.0%;"><b>Jules Guesde - Pont du Port à l'Anglais</b><br>Communauté : 15<br>Vélos : 26</div>`)[0];
+                popup_d8be6613fe22214e42e367e94408d32d.setContent(html_a710be4b8bbe9a96996069485f64dfe5);
+            
+        
+
+        circle_marker_f66526a9e75c825430a662a31c10baa6.bindPopup(popup_d8be6613fe22214e42e367e94408d32d)
+        ;
+
+        
+    
+    
+            circle_marker_f66526a9e75c825430a662a31c10baa6.bindTooltip(
+                `<div>
+                     Jules Guesde - Pont du Port à l'Anglais
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_332acd19e8dabfab90a1e8b4dfb4800b = L.circleMarker(
+                [48.868834023334, 2.2986030816809],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_05538bb2af76b5e76fdf03d2dccce293 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_046afce046a8e55c96ed2f5091248b0c = $(`<div id="html_046afce046a8e55c96ed2f5091248b0c" style="width: 100.0%; height: 100.0%;"><b>Marceau - Chaillot</b><br>Communauté : 10<br>Vélos : 2</div>`)[0];
+                popup_05538bb2af76b5e76fdf03d2dccce293.setContent(html_046afce046a8e55c96ed2f5091248b0c);
+            
+        
+
+        circle_marker_332acd19e8dabfab90a1e8b4dfb4800b.bindPopup(popup_05538bb2af76b5e76fdf03d2dccce293)
+        ;
+
+        
+    
+    
+            circle_marker_332acd19e8dabfab90a1e8b4dfb4800b.bindTooltip(
+                `<div>
+                     Marceau - Chaillot
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b8a422f0b7d801b8835ec6b4843b7936 = L.circleMarker(
+                [48.8214169, 2.342167],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_c9bac06ac5f5f7cb6db25533d2e3a0d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e7b62a8be6542f8f0d7a7e37a087343 = $(`<div id="html_8e7b62a8be6542f8f0d7a7e37a087343" style="width: 100.0%; height: 100.0%;"><b>Liard - Amiral Mouchez</b><br>Communauté : 3<br>Vélos : 6</div>`)[0];
+                popup_c9bac06ac5f5f7cb6db25533d2e3a0d0.setContent(html_8e7b62a8be6542f8f0d7a7e37a087343);
+            
+        
+
+        circle_marker_b8a422f0b7d801b8835ec6b4843b7936.bindPopup(popup_c9bac06ac5f5f7cb6db25533d2e3a0d0)
+        ;
+
+        
+    
+    
+            circle_marker_b8a422f0b7d801b8835ec6b4843b7936.bindTooltip(
+                `<div>
+                     Liard - Amiral Mouchez
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d6465ac877486daac8739f7b455dda1d = L.circleMarker(
+                [48.769626617432, 2.4717841148376],
+                {"bubblingMouseEvents": true, "color": "#3c4f8a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3c4f8a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_63060372232ca2ccf87f41ad8e799800 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d701cf7af7d32f531619baf434093cc2 = $(`<div id="html_d701cf7af7d32f531619baf434093cc2" style="width: 100.0%; height: 100.0%;"><b>Sarrazins - Saussure</b><br>Communauté : 6<br>Vélos : 18</div>`)[0];
+                popup_63060372232ca2ccf87f41ad8e799800.setContent(html_d701cf7af7d32f531619baf434093cc2);
+            
+        
+
+        circle_marker_d6465ac877486daac8739f7b455dda1d.bindPopup(popup_63060372232ca2ccf87f41ad8e799800)
+        ;
+
+        
+    
+    
+            circle_marker_d6465ac877486daac8739f7b455dda1d.bindTooltip(
+                `<div>
+                     Sarrazins - Saussure
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d9ed440c9fad7130a17e9f2fac7eb1ca = L.circleMarker(
+                [48.88949630486821, 2.333393658804396],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_ebeedb4326dddecb4336458e909e623e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4484d83de274b9d8e4b017af0c305435 = $(`<div id="html_4484d83de274b9d8e4b017af0c305435" style="width: 100.0%; height: 100.0%;"><b>Félix Ziem - Armand Gauthier</b><br>Communauté : 10<br>Vélos : 8</div>`)[0];
+                popup_ebeedb4326dddecb4336458e909e623e.setContent(html_4484d83de274b9d8e4b017af0c305435);
+            
+        
+
+        circle_marker_d9ed440c9fad7130a17e9f2fac7eb1ca.bindPopup(popup_ebeedb4326dddecb4336458e909e623e)
+        ;
+
+        
+    
+    
+            circle_marker_d9ed440c9fad7130a17e9f2fac7eb1ca.bindTooltip(
+                `<div>
+                     Félix Ziem - Armand Gauthier
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_752324d30fa4d9b5fdd47c13afa93026 = L.circleMarker(
+                [48.78448485079149, 2.35908430069685],
+                {"bubblingMouseEvents": true, "color": "#2cb17e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2cb17e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_8ea26247649c57157c0c30a9c1c75e85 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fa6317fe31baf443a925b43437b1c15 = $(`<div id="html_1fa6317fe31baf443a925b43437b1c15" style="width: 100.0%; height: 100.0%;"><b>Youri Gagarine - Karl Marx</b><br>Communauté : 16<br>Vélos : 8</div>`)[0];
+                popup_8ea26247649c57157c0c30a9c1c75e85.setContent(html_1fa6317fe31baf443a925b43437b1c15);
+            
+        
+
+        circle_marker_752324d30fa4d9b5fdd47c13afa93026.bindPopup(popup_8ea26247649c57157c0c30a9c1c75e85)
+        ;
+
+        
+    
+    
+            circle_marker_752324d30fa4d9b5fdd47c13afa93026.bindTooltip(
+                `<div>
+                     Youri Gagarine - Karl Marx
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d07dc9e8d393a306a2494fbafcabf310 = L.circleMarker(
+                [48.8468428626593, 2.452062070369721],
+                {"bubblingMouseEvents": true, "color": "#3bbb75", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3bbb75", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_8b0fa3d5dbd07cc42f95e04aae6cda59 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e99e21b5c63e862f2be9fdbd7ad88e2 = $(`<div id="html_7e99e21b5c63e862f2be9fdbd7ad88e2" style="width: 100.0%; height: 100.0%;"><b>Place Jean-Spire-Lemaître</b><br>Communauté : 17<br>Vélos : 26</div>`)[0];
+                popup_8b0fa3d5dbd07cc42f95e04aae6cda59.setContent(html_7e99e21b5c63e862f2be9fdbd7ad88e2);
+            
+        
+
+        circle_marker_d07dc9e8d393a306a2494fbafcabf310.bindPopup(popup_8b0fa3d5dbd07cc42f95e04aae6cda59)
+        ;
+
+        
+    
+    
+            circle_marker_d07dc9e8d393a306a2494fbafcabf310.bindTooltip(
+                `<div>
+                     Place Jean-Spire-Lemaître
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c357a3265e8cd4235b42236be681b60 = L.circleMarker(
+                [48.87759897050706, 2.348463758826256],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_205df60def0f6694918d83f4db10748e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6eac862bb0f897de1fa18d25d2aedbc1 = $(`<div id="html_6eac862bb0f897de1fa18d25d2aedbc1" style="width: 100.0%; height: 100.0%;"><b>Bellefond - Poissonnière</b><br>Communauté : 9<br>Vélos : 7</div>`)[0];
+                popup_205df60def0f6694918d83f4db10748e.setContent(html_6eac862bb0f897de1fa18d25d2aedbc1);
+            
+        
+
+        circle_marker_3c357a3265e8cd4235b42236be681b60.bindPopup(popup_205df60def0f6694918d83f4db10748e)
+        ;
+
+        
+    
+    
+            circle_marker_3c357a3265e8cd4235b42236be681b60.bindTooltip(
+                `<div>
+                     Bellefond - Poissonnière
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3e3610161b9cdec3b6e8ba603000acb4 = L.circleMarker(
+                [48.87320440102894, 2.323658830743138],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_699b4326f1ff0c6a6478e33f22a4f81c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c2d4a7b1acc2b08dd0ee0a98dbfe149e = $(`<div id="html_c2d4a7b1acc2b08dd0ee0a98dbfe149e" style="width: 100.0%; height: 100.0%;"><b>Square Louis XVI</b><br>Communauté : 10<br>Vélos : 8</div>`)[0];
+                popup_699b4326f1ff0c6a6478e33f22a4f81c.setContent(html_c2d4a7b1acc2b08dd0ee0a98dbfe149e);
+            
+        
+
+        circle_marker_3e3610161b9cdec3b6e8ba603000acb4.bindPopup(popup_699b4326f1ff0c6a6478e33f22a4f81c)
+        ;
+
+        
+    
+    
+            circle_marker_3e3610161b9cdec3b6e8ba603000acb4.bindTooltip(
+                `<div>
+                     Square Louis XVI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_02b64bfe2cf638bfbdf36e2538054027 = L.circleMarker(
+                [48.875642647477, 2.3594588041306],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_006119af9958ba1ebbc7890958a492a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_731414a60ea2b6f49840e6eda651ed2a = $(`<div id="html_731414a60ea2b6f49840e6eda651ed2a" style="width: 100.0%; height: 100.0%;"><b>Gare de l'Est - Faubourg-Saint-Martin</b><br>Communauté : 9<br>Vélos : 2</div>`)[0];
+                popup_006119af9958ba1ebbc7890958a492a6.setContent(html_731414a60ea2b6f49840e6eda651ed2a);
+            
+        
+
+        circle_marker_02b64bfe2cf638bfbdf36e2538054027.bindPopup(popup_006119af9958ba1ebbc7890958a492a6)
+        ;
+
+        
+    
+    
+            circle_marker_02b64bfe2cf638bfbdf36e2538054027.bindTooltip(
+                `<div>
+                     Gare de l'Est - Faubourg-Saint-Martin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ddcd082b60338a36f5a755b3bbeade96 = L.circleMarker(
+                [48.8351212784276, 2.385534569621086],
+                {"bubblingMouseEvents": true, "color": "#32648e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#32648e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_ec489b83a0a8d99381ba4cad3a9447bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7994e69e02226c7315df6c63775a4962 = $(`<div id="html_7994e69e02226c7315df6c63775a4962" style="width: 100.0%; height: 100.0%;"><b>Gabriel Lamé</b><br>Communauté : 8<br>Vélos : 33</div>`)[0];
+                popup_ec489b83a0a8d99381ba4cad3a9447bc.setContent(html_7994e69e02226c7315df6c63775a4962);
+            
+        
+
+        circle_marker_ddcd082b60338a36f5a755b3bbeade96.bindPopup(popup_ec489b83a0a8d99381ba4cad3a9447bc)
+        ;
+
+        
+    
+    
+            circle_marker_ddcd082b60338a36f5a755b3bbeade96.bindTooltip(
+                `<div>
+                     Gabriel Lamé
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_590fcedfa3d3da8df42357985b627d78 = L.circleMarker(
+                [48.8462904, 2.3521495],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_78d758b78d2a06964e96c0b79d7dbbb6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b28ddc0c920ee2d85e722267c0d5eb98 = $(`<div id="html_b28ddc0c920ee2d85e722267c0d5eb98" style="width: 100.0%; height: 100.0%;"><b>Boulangers - Cardinal Lemoine</b><br>Communauté : 3<br>Vélos : 6</div>`)[0];
+                popup_78d758b78d2a06964e96c0b79d7dbbb6.setContent(html_b28ddc0c920ee2d85e722267c0d5eb98);
+            
+        
+
+        circle_marker_590fcedfa3d3da8df42357985b627d78.bindPopup(popup_78d758b78d2a06964e96c0b79d7dbbb6)
+        ;
+
+        
+    
+    
+            circle_marker_590fcedfa3d3da8df42357985b627d78.bindTooltip(
+                `<div>
+                     Boulangers - Cardinal Lemoine
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e7fa92ae7f3a4ea40bddc4d980a62297 = L.circleMarker(
+                [48.816376985087, 2.2670380088932],
+                {"bubblingMouseEvents": true, "color": "#228b8d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#228b8d", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_ecfa065f8645e0a7ecc9e8d2e3d988cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_972a3d0a9733361bb724752981dcd573 = $(`<div id="html_972a3d0a9733361bb724752981dcd573" style="width: 100.0%; height: 100.0%;"><b>Verger - Colonel Guichard</b><br>Communauté : 12<br>Vélos : 6</div>`)[0];
+                popup_ecfa065f8645e0a7ecc9e8d2e3d988cb.setContent(html_972a3d0a9733361bb724752981dcd573);
+            
+        
+
+        circle_marker_e7fa92ae7f3a4ea40bddc4d980a62297.bindPopup(popup_ecfa065f8645e0a7ecc9e8d2e3d988cb)
+        ;
+
+        
+    
+    
+            circle_marker_e7fa92ae7f3a4ea40bddc4d980a62297.bindTooltip(
+                `<div>
+                     Verger - Colonel Guichard
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0fb358e8b5c21cf364674c5ecd38d7a8 = L.circleMarker(
+                [48.88115023337061, 2.480436824262142],
+                {"bubblingMouseEvents": true, "color": "#4ec36b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4ec36b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_4a9094122b8543dc7e7edfb8262baebb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ca6652c92cc8fb3dfcd0f918b141139 = $(`<div id="html_1ca6652c92cc8fb3dfcd0f918b141139" style="width: 100.0%; height: 100.0%;"><b>Gare Rosny-Bois-Perrier</b><br>Communauté : 18<br>Vélos : 19</div>`)[0];
+                popup_4a9094122b8543dc7e7edfb8262baebb.setContent(html_1ca6652c92cc8fb3dfcd0f918b141139);
+            
+        
+
+        circle_marker_0fb358e8b5c21cf364674c5ecd38d7a8.bindPopup(popup_4a9094122b8543dc7e7edfb8262baebb)
+        ;
+
+        
+    
+    
+            circle_marker_0fb358e8b5c21cf364674c5ecd38d7a8.bindTooltip(
+                `<div>
+                     Gare Rosny-Bois-Perrier
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b301ae8320b43c319300e810022577e6 = L.circleMarker(
+                [48.87219, 2.329423],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_82739b2192bef7fd8cdb7483c14e5c60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d403480ac09425816dd8a3da8ddccf9d = $(`<div id="html_d403480ac09425816dd8a3da8ddccf9d" style="width: 100.0%; height: 100.0%;"><b>Boudreau - Auber</b><br>Communauté : 10<br>Vélos : 2</div>`)[0];
+                popup_82739b2192bef7fd8cdb7483c14e5c60.setContent(html_d403480ac09425816dd8a3da8ddccf9d);
+            
+        
+
+        circle_marker_b301ae8320b43c319300e810022577e6.bindPopup(popup_82739b2192bef7fd8cdb7483c14e5c60)
+        ;
+
+        
+    
+    
+            circle_marker_b301ae8320b43c319300e810022577e6.bindTooltip(
+                `<div>
+                     Boudreau - Auber
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50ef0c09a1409eb296773099622e4602 = L.circleMarker(
+                [48.862923800596, 2.4155035614967],
+                {"bubblingMouseEvents": true, "color": "#1f958b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f958b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_244af35dbdbc58025a8820a4fd37e4ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84c877ec670446d8d6dc4c0fd97601e8 = $(`<div id="html_84c877ec670446d8d6dc4c0fd97601e8" style="width: 100.0%; height: 100.0%;"><b>Château - République</b><br>Communauté : 13<br>Vélos : 3</div>`)[0];
+                popup_244af35dbdbc58025a8820a4fd37e4ba.setContent(html_84c877ec670446d8d6dc4c0fd97601e8);
+            
+        
+
+        circle_marker_50ef0c09a1409eb296773099622e4602.bindPopup(popup_244af35dbdbc58025a8820a4fd37e4ba)
+        ;
+
+        
+    
+    
+            circle_marker_50ef0c09a1409eb296773099622e4602.bindTooltip(
+                `<div>
+                     Château - République
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4312007fa40215c535dc90e5a71d8962 = L.circleMarker(
+                [48.88917613743794, 2.3833653330802917],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_3b1282961a790a4a24de5826601a568f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13a8d72a0c1b97abac4988da23bb6484 = $(`<div id="html_13a8d72a0c1b97abac4988da23bb6484" style="width: 100.0%; height: 100.0%;"><b>Thionville - Ourcq</b><br>Communauté : 9<br>Vélos : 22</div>`)[0];
+                popup_3b1282961a790a4a24de5826601a568f.setContent(html_13a8d72a0c1b97abac4988da23bb6484);
+            
+        
+
+        circle_marker_4312007fa40215c535dc90e5a71d8962.bindPopup(popup_3b1282961a790a4a24de5826601a568f)
+        ;
+
+        
+    
+    
+            circle_marker_4312007fa40215c535dc90e5a71d8962.bindTooltip(
+                `<div>
+                     Thionville - Ourcq
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_35fccd9c1289b5572b543bde5af4c1f7 = L.circleMarker(
+                [48.918648659556, 2.281411215663],
+                {"bubblingMouseEvents": true, "color": "#7ad151", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7ad151", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_795a66a10653cd68ddbcbd41d2569fb7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_353ca131ced874497cd60d8e4781b512 = $(`<div id="html_353ca131ced874497cd60d8e4781b512" style="width: 100.0%; height: 100.0%;"><b>Argenteuil - Voltaire</b><br>Communauté : 20<br>Vélos : 16</div>`)[0];
+                popup_795a66a10653cd68ddbcbd41d2569fb7.setContent(html_353ca131ced874497cd60d8e4781b512);
+            
+        
+
+        circle_marker_35fccd9c1289b5572b543bde5af4c1f7.bindPopup(popup_795a66a10653cd68ddbcbd41d2569fb7)
+        ;
+
+        
+    
+    
+            circle_marker_35fccd9c1289b5572b543bde5af4c1f7.bindTooltip(
+                `<div>
+                     Argenteuil - Voltaire
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_84004e4368a2f5ef31268c6dac768d98 = L.circleMarker(
+                [48.845515089794, 2.3726498446286],
+                {"bubblingMouseEvents": true, "color": "#32648e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#32648e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_9fc29cc89fd076e08e673b643e71457a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4169565d30db5e556ee9d38fd61f85c2 = $(`<div id="html_4169565d30db5e556ee9d38fd61f85c2" style="width: 100.0%; height: 100.0%;"><b>Gare de Lyon - Place Louis Armand</b><br>Communauté : 8<br>Vélos : 16</div>`)[0];
+                popup_9fc29cc89fd076e08e673b643e71457a.setContent(html_4169565d30db5e556ee9d38fd61f85c2);
+            
+        
+
+        circle_marker_84004e4368a2f5ef31268c6dac768d98.bindPopup(popup_9fc29cc89fd076e08e673b643e71457a)
+        ;
+
+        
+    
+    
+            circle_marker_84004e4368a2f5ef31268c6dac768d98.bindTooltip(
+                `<div>
+                     Gare de Lyon - Place Louis Armand
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f93829654aafbd7e472e9c02c680a852 = L.circleMarker(
+                [48.946800700149, 2.2380727982588],
+                {"bubblingMouseEvents": true, "color": "#95d840", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#95d840", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_a5de20b0d5de4d574577cacceabf3d3d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d365a8bf41a4290c36646eadfaaa0d8f = $(`<div id="html_d365a8bf41a4290c36646eadfaaa0d8f" style="width: 100.0%; height: 100.0%;"><b>Lieutenant Colonel Prudhon - Repos</b><br>Communauté : 21<br>Vélos : 1</div>`)[0];
+                popup_a5de20b0d5de4d574577cacceabf3d3d.setContent(html_d365a8bf41a4290c36646eadfaaa0d8f);
+            
+        
+
+        circle_marker_f93829654aafbd7e472e9c02c680a852.bindPopup(popup_a5de20b0d5de4d574577cacceabf3d3d)
+        ;
+
+        
+    
+    
+            circle_marker_f93829654aafbd7e472e9c02c680a852.bindTooltip(
+                `<div>
+                     Lieutenant Colonel Prudhon - Repos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c86b10e599222ab4f796e6fecede1cd7 = L.circleMarker(
+                [48.89577046284005, 2.223908342421055],
+                {"bubblingMouseEvents": true, "color": "#b0dd2f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b0dd2f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_118c2b626c752ee651020029ce9abc35 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b39d420e962026eb200e2df5afc7fee = $(`<div id="html_1b39d420e962026eb200e2df5afc7fee" style="width: 100.0%; height: 100.0%;"><b>Pesaro - Préfecture</b><br>Communauté : 22<br>Vélos : 1</div>`)[0];
+                popup_118c2b626c752ee651020029ce9abc35.setContent(html_1b39d420e962026eb200e2df5afc7fee);
+            
+        
+
+        circle_marker_c86b10e599222ab4f796e6fecede1cd7.bindPopup(popup_118c2b626c752ee651020029ce9abc35)
+        ;
+
+        
+    
+    
+            circle_marker_c86b10e599222ab4f796e6fecede1cd7.bindTooltip(
+                `<div>
+                     Pesaro - Préfecture
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2ef927fcbeb42aab1ca9fb20d1992a98 = L.circleMarker(
+                [48.88006587474148, 2.3310810327529907],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_49f7b92633b95abb70b574336e794196 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e31ad0d2ad32901cfb9d731c2efe6d0 = $(`<div id="html_8e31ad0d2ad32901cfb9d731c2efe6d0" style="width: 100.0%; height: 100.0%;"><b>Moncey - Blanche</b><br>Communauté : 10<br>Vélos : 3</div>`)[0];
+                popup_49f7b92633b95abb70b574336e794196.setContent(html_8e31ad0d2ad32901cfb9d731c2efe6d0);
+            
+        
+
+        circle_marker_2ef927fcbeb42aab1ca9fb20d1992a98.bindPopup(popup_49f7b92633b95abb70b574336e794196)
+        ;
+
+        
+    
+    
+            circle_marker_2ef927fcbeb42aab1ca9fb20d1992a98.bindTooltip(
+                `<div>
+                     Moncey - Blanche
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6683524d812ee349a55f6b9dc2105590 = L.circleMarker(
+                [48.929867194519, 2.2836696356535],
+                {"bubblingMouseEvents": true, "color": "#7ad151", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7ad151", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_e3669084872e761e66ae7d958f268f7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6feb693ed8c8e589b52b09b565b3073b = $(`<div id="html_6feb693ed8c8e589b52b09b565b3073b" style="width: 100.0%; height: 100.0%;"><b>Redoute - Les Courtilles</b><br>Communauté : 20<br>Vélos : 17</div>`)[0];
+                popup_e3669084872e761e66ae7d958f268f7b.setContent(html_6feb693ed8c8e589b52b09b565b3073b);
+            
+        
+
+        circle_marker_6683524d812ee349a55f6b9dc2105590.bindPopup(popup_e3669084872e761e66ae7d958f268f7b)
+        ;
+
+        
+    
+    
+            circle_marker_6683524d812ee349a55f6b9dc2105590.bindTooltip(
+                `<div>
+                     Redoute - Les Courtilles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_426bf7841861a2bcf0d8ca4e02719605 = L.circleMarker(
+                [48.88022154052015, 2.2854680567979813],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_8d79849538874778443f8156e5aec183 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23b746ef181f31dfec86ec1d194d60fe = $(`<div id="html_23b746ef181f31dfec86ec1d194d60fe" style="width: 100.0%; height: 100.0%;"><b>Belidor - Gouvion-Saint-Cyr</b><br>Communauté : 10<br>Vélos : 3</div>`)[0];
+                popup_8d79849538874778443f8156e5aec183.setContent(html_23b746ef181f31dfec86ec1d194d60fe);
+            
+        
+
+        circle_marker_426bf7841861a2bcf0d8ca4e02719605.bindPopup(popup_8d79849538874778443f8156e5aec183)
+        ;
+
+        
+    
+    
+            circle_marker_426bf7841861a2bcf0d8ca4e02719605.bindTooltip(
+                `<div>
+                     Belidor - Gouvion-Saint-Cyr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2c2bda10b19adaec23d8eb1fd14bd9b0 = L.circleMarker(
+                [48.88192765861766, 2.392586767673493],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_cb5b004051711bedde1c463486740dd9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b63ff533fdbc81a37b4f0001d4e476e6 = $(`<div id="html_b63ff533fdbc81a37b4f0001d4e476e6" style="width: 100.0%; height: 100.0%;"><b>Place de Rhin et Danube</b><br>Communauté : 9<br>Vélos : 1</div>`)[0];
+                popup_cb5b004051711bedde1c463486740dd9.setContent(html_b63ff533fdbc81a37b4f0001d4e476e6);
+            
+        
+
+        circle_marker_2c2bda10b19adaec23d8eb1fd14bd9b0.bindPopup(popup_cb5b004051711bedde1c463486740dd9)
+        ;
+
+        
+    
+    
+            circle_marker_2c2bda10b19adaec23d8eb1fd14bd9b0.bindTooltip(
+                `<div>
+                     Place de Rhin et Danube
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_059578c758a60ea58892eb994a51d104 = L.circleMarker(
+                [48.80889533774377, 2.5382421165704727],
+                {"bubblingMouseEvents": true, "color": "#cae11f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#cae11f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_b8c23e66cc19fcf2da6c723661b0dbe9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_795a8566d8010c3255077aa674f45a01 = $(`<div id="html_795a8566d8010c3255077aa674f45a01" style="width: 100.0%; height: 100.0%;"><b>11 Novembre 1918 - 8 Mai 1945</b><br>Communauté : 23<br>Vélos : 14</div>`)[0];
+                popup_b8c23e66cc19fcf2da6c723661b0dbe9.setContent(html_795a8566d8010c3255077aa674f45a01);
+            
+        
+
+        circle_marker_059578c758a60ea58892eb994a51d104.bindPopup(popup_b8c23e66cc19fcf2da6c723661b0dbe9)
+        ;
+
+        
+    
+    
+            circle_marker_059578c758a60ea58892eb994a51d104.bindTooltip(
+                `<div>
+                     11 Novembre 1918 - 8 Mai 1945
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ada9dd28789249f763370b8468faa28e = L.circleMarker(
+                [48.83761417037952, 2.397253782195704],
+                {"bubblingMouseEvents": true, "color": "#32648e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#32648e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_ce971730618ef745fdac1b8248798b6c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b2a96639e742d0abf42434de2ecab100 = $(`<div id="html_b2a96639e742d0abf42434de2ecab100" style="width: 100.0%; height: 100.0%;"><b>Claude Decaen - Cannebière</b><br>Communauté : 8<br>Vélos : 10</div>`)[0];
+                popup_ce971730618ef745fdac1b8248798b6c.setContent(html_b2a96639e742d0abf42434de2ecab100);
+            
+        
+
+        circle_marker_ada9dd28789249f763370b8468faa28e.bindPopup(popup_ce971730618ef745fdac1b8248798b6c)
+        ;
+
+        
+    
+    
+            circle_marker_ada9dd28789249f763370b8468faa28e.bindTooltip(
+                `<div>
+                     Claude Decaen - Cannebière
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4ee2f24dbe03fbc57fd133b3ba1a985e = L.circleMarker(
+                [48.874746047357135, 2.3082953318953514],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_8553745e0b4bd248d5fdb4ade071b431 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b7f1a06f50fbd4b736f0144a984ac968 = $(`<div id="html_b7f1a06f50fbd4b736f0144a984ac968" style="width: 100.0%; height: 100.0%;"><b>Berri - Haussmann</b><br>Communauté : 10<br>Vélos : 1</div>`)[0];
+                popup_8553745e0b4bd248d5fdb4ade071b431.setContent(html_b7f1a06f50fbd4b736f0144a984ac968);
+            
+        
+
+        circle_marker_4ee2f24dbe03fbc57fd133b3ba1a985e.bindPopup(popup_8553745e0b4bd248d5fdb4ade071b431)
+        ;
+
+        
+    
+    
+            circle_marker_4ee2f24dbe03fbc57fd133b3ba1a985e.bindTooltip(
+                `<div>
+                     Berri - Haussmann
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_121beeb26e7133bbef8713678184ca0e = L.circleMarker(
+                [48.847020571652, 2.3464982619671],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_430a3da43d1845618da83e5a7c1d3420 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c6e4a78c1cd499cd2dd2df38b740069a = $(`<div id="html_c6e4a78c1cd499cd2dd2df38b740069a" style="width: 100.0%; height: 100.0%;"><b>Panthéon - Valette</b><br>Communauté : 3<br>Vélos : 2</div>`)[0];
+                popup_430a3da43d1845618da83e5a7c1d3420.setContent(html_c6e4a78c1cd499cd2dd2df38b740069a);
+            
+        
+
+        circle_marker_121beeb26e7133bbef8713678184ca0e.bindPopup(popup_430a3da43d1845618da83e5a7c1d3420)
+        ;
+
+        
+    
+    
+            circle_marker_121beeb26e7133bbef8713678184ca0e.bindTooltip(
+                `<div>
+                     Panthéon - Valette
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_190892aad4bd48496f2a4019a7ff0c5f = L.circleMarker(
+                [48.870948218595, 2.3612049221992],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_111bfcbe9655ae6577f3d74ee6a6917d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abe466587a75c0d72c3bc050dc427cc9 = $(`<div id="html_abe466587a75c0d72c3bc050dc427cc9" style="width: 100.0%; height: 100.0%;"><b>Place Jacques Bonsergent</b><br>Communauté : 9<br>Vélos : 26</div>`)[0];
+                popup_111bfcbe9655ae6577f3d74ee6a6917d.setContent(html_abe466587a75c0d72c3bc050dc427cc9);
+            
+        
+
+        circle_marker_190892aad4bd48496f2a4019a7ff0c5f.bindPopup(popup_111bfcbe9655ae6577f3d74ee6a6917d)
+        ;
+
+        
+    
+    
+            circle_marker_190892aad4bd48496f2a4019a7ff0c5f.bindTooltip(
+                `<div>
+                     Place Jacques Bonsergent
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_83a6186f836449f309cece1998b5da91 = L.circleMarker(
+                [48.8847601, 2.3534657],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_2997e69f6a65363707793ad0136dd63a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d0d64de2508d7d28894b920977e9ee2 = $(`<div id="html_7d0d64de2508d7d28894b920977e9ee2" style="width: 100.0%; height: 100.0%;"><b>Chartres - La Charbonnière</b><br>Communauté : 9<br>Vélos : 1</div>`)[0];
+                popup_2997e69f6a65363707793ad0136dd63a.setContent(html_7d0d64de2508d7d28894b920977e9ee2);
+            
+        
+
+        circle_marker_83a6186f836449f309cece1998b5da91.bindPopup(popup_2997e69f6a65363707793ad0136dd63a)
+        ;
+
+        
+    
+    
+            circle_marker_83a6186f836449f309cece1998b5da91.bindTooltip(
+                `<div>
+                     Chartres - La Charbonnière
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_15710bb910dd901ef178e4270321f896 = L.circleMarker(
+                [48.764615483395254, 2.4071189761161804],
+                {"bubblingMouseEvents": true, "color": "#e5e419", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e5e419", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_c8c66c5bb02c59c76129a0be9c5c0c97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b4ab5ced2abd2f807be674d2af09a72 = $(`<div id="html_5b4ab5ced2abd2f807be674d2af09a72" style="width: 100.0%; height: 100.0%;"><b>Rouget de Lisle</b><br>Communauté : 24<br>Vélos : 12</div>`)[0];
+                popup_c8c66c5bb02c59c76129a0be9c5c0c97.setContent(html_5b4ab5ced2abd2f807be674d2af09a72);
+            
+        
+
+        circle_marker_15710bb910dd901ef178e4270321f896.bindPopup(popup_c8c66c5bb02c59c76129a0be9c5c0c97)
+        ;
+
+        
+    
+    
+            circle_marker_15710bb910dd901ef178e4270321f896.bindTooltip(
+                `<div>
+                     Rouget de Lisle
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4bbf0c4b4e9abf0d9b4d74b09fb53286 = L.circleMarker(
+                [48.875034655883944, 2.359801238597928],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_f469ab3c5a45e19c3f90de3d9a28943e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2602126ad0dc224bfdce3d3d703a06d8 = $(`<div id="html_2602126ad0dc224bfdce3d3d703a06d8" style="width: 100.0%; height: 100.0%;"><b>Récollets - Square Villemin</b><br>Communauté : 9<br>Vélos : 1</div>`)[0];
+                popup_f469ab3c5a45e19c3f90de3d9a28943e.setContent(html_2602126ad0dc224bfdce3d3d703a06d8);
+            
+        
+
+        circle_marker_4bbf0c4b4e9abf0d9b4d74b09fb53286.bindPopup(popup_f469ab3c5a45e19c3f90de3d9a28943e)
+        ;
+
+        
+    
+    
+            circle_marker_4bbf0c4b4e9abf0d9b4d74b09fb53286.bindTooltip(
+                `<div>
+                     Récollets - Square Villemin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c5186022f547d13b1c60f22dbe062db4 = L.circleMarker(
+                [48.8687591, 2.4329931],
+                {"bubblingMouseEvents": true, "color": "#1f958b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f958b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_aab75b1512d1f075e36fa93d253dbeb0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46fa39182c9f0c69233e46e168dd5554 = $(`<div id="html_46fa39182c9f0c69233e46e168dd5554" style="width: 100.0%; height: 100.0%;"><b>Place Du Général De Gaulle</b><br>Communauté : 13<br>Vélos : 13</div>`)[0];
+                popup_aab75b1512d1f075e36fa93d253dbeb0.setContent(html_46fa39182c9f0c69233e46e168dd5554);
+            
+        
+
+        circle_marker_c5186022f547d13b1c60f22dbe062db4.bindPopup(popup_aab75b1512d1f075e36fa93d253dbeb0)
+        ;
+
+        
+    
+    
+            circle_marker_c5186022f547d13b1c60f22dbe062db4.bindTooltip(
+                `<div>
+                     Place Du Général De Gaulle
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ef020b5400d5adbb9f24ab4aee86c553 = L.circleMarker(
+                [48.83649602312711, 2.479562651149885],
+                {"bubblingMouseEvents": true, "color": "#3bbb75", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3bbb75", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_bcf49c7d9fb70cc11b66314cdd906e48 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4099d312266df5c09e90c0815e1de4af = $(`<div id="html_4099d312266df5c09e90c0815e1de4af" style="width: 100.0%; height: 100.0%;"><b>Charles de Gaulle - Beauté</b><br>Communauté : 17<br>Vélos : 12</div>`)[0];
+                popup_bcf49c7d9fb70cc11b66314cdd906e48.setContent(html_4099d312266df5c09e90c0815e1de4af);
+            
+        
+
+        circle_marker_ef020b5400d5adbb9f24ab4aee86c553.bindPopup(popup_bcf49c7d9fb70cc11b66314cdd906e48)
+        ;
+
+        
+    
+    
+            circle_marker_ef020b5400d5adbb9f24ab4aee86c553.bindTooltip(
+                `<div>
+                     Charles de Gaulle - Beauté
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5566ffa11ee0cdb508ce35b732f515d8 = L.circleMarker(
+                [48.9155156, 2.3814103],
+                {"bubblingMouseEvents": true, "color": "#fde725", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fde725", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_53c5be6d84e8c353835fe9d79048988c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3001860eeca25f42dd8f4cd122fd625 = $(`<div id="html_c3001860eeca25f42dd8f4cd122fd625" style="width: 100.0%; height: 100.0%;"><b>Anatole France - President Roosevelt</b><br>Communauté : 25<br>Vélos : 23</div>`)[0];
+                popup_53c5be6d84e8c353835fe9d79048988c.setContent(html_c3001860eeca25f42dd8f4cd122fd625);
+            
+        
+
+        circle_marker_5566ffa11ee0cdb508ce35b732f515d8.bindPopup(popup_53c5be6d84e8c353835fe9d79048988c)
+        ;
+
+        
+    
+    
+            circle_marker_5566ffa11ee0cdb508ce35b732f515d8.bindTooltip(
+                `<div>
+                     Anatole France - President Roosevelt
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f21312af90de66a5e490c9b22a42ddc8 = L.circleMarker(
+                [48.8927825, 2.3635598],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_342a4a836f5cc270c687cdd8e5ec3217 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbdb8f77a27eb2c1c24b7e43a3963f83 = $(`<div id="html_dbdb8f77a27eb2c1c24b7e43a3963f83" style="width: 100.0%; height: 100.0%;"><b>Pajol - Place Herbert</b><br>Communauté : 9<br>Vélos : 12</div>`)[0];
+                popup_342a4a836f5cc270c687cdd8e5ec3217.setContent(html_dbdb8f77a27eb2c1c24b7e43a3963f83);
+            
+        
+
+        circle_marker_f21312af90de66a5e490c9b22a42ddc8.bindPopup(popup_342a4a836f5cc270c687cdd8e5ec3217)
+        ;
+
+        
+    
+    
+            circle_marker_f21312af90de66a5e490c9b22a42ddc8.bindTooltip(
+                `<div>
+                     Pajol - Place Herbert
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a4aa26e41bb0a591ec778f6750eb65f4 = L.circleMarker(
+                [48.81217465201, 2.3035024699104],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_3288fe1ee145f1331ce4f1a398bb8c0d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e56fab6aadbdafbf13ac080f6765d0a = $(`<div id="html_4e56fab6aadbdafbf13ac080f6765d0a" style="width: 100.0%; height: 100.0%;"><b>Marne - Germain Dardan</b><br>Communauté : 7<br>Vélos : 0</div>`)[0];
+                popup_3288fe1ee145f1331ce4f1a398bb8c0d.setContent(html_4e56fab6aadbdafbf13ac080f6765d0a);
+            
+        
+
+        circle_marker_a4aa26e41bb0a591ec778f6750eb65f4.bindPopup(popup_3288fe1ee145f1331ce4f1a398bb8c0d)
+        ;
+
+        
+    
+    
+            circle_marker_a4aa26e41bb0a591ec778f6750eb65f4.bindTooltip(
+                `<div>
+                     Marne - Germain Dardan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_97cd36ee4ea00c3c14955727c30f83e8 = L.circleMarker(
+                [48.7985844, 2.3821302],
+                {"bubblingMouseEvents": true, "color": "#63cb5f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#63cb5f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_5134ebec74fee14b2bd2be7328cae8fc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b323b604a6100ce302eb4898453b319 = $(`<div id="html_3b323b604a6100ce302eb4898453b319" style="width: 100.0%; height: 100.0%;"><b>Concorde - Stalingrad</b><br>Communauté : 19<br>Vélos : 20</div>`)[0];
+                popup_5134ebec74fee14b2bd2be7328cae8fc.setContent(html_3b323b604a6100ce302eb4898453b319);
+            
+        
+
+        circle_marker_97cd36ee4ea00c3c14955727c30f83e8.bindPopup(popup_5134ebec74fee14b2bd2be7328cae8fc)
+        ;
+
+        
+    
+    
+            circle_marker_97cd36ee4ea00c3c14955727c30f83e8.bindTooltip(
+                `<div>
+                     Concorde - Stalingrad
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e94234e4474d7771533980f0f87c872f = L.circleMarker(
+                [48.87202880542, 2.3918598091484],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_8feba053fd37914673079a27fa787808 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1fd08fc9169c9fd5f1e162fa99c4d65 = $(`<div id="html_d1fd08fc9169c9fd5f1e162fa99c4d65" style="width: 100.0%; height: 100.0%;"><b>Pyrénées - Emmery</b><br>Communauté : 9<br>Vélos : 4</div>`)[0];
+                popup_8feba053fd37914673079a27fa787808.setContent(html_d1fd08fc9169c9fd5f1e162fa99c4d65);
+            
+        
+
+        circle_marker_e94234e4474d7771533980f0f87c872f.bindPopup(popup_8feba053fd37914673079a27fa787808)
+        ;
+
+        
+    
+    
+            circle_marker_e94234e4474d7771533980f0f87c872f.bindTooltip(
+                `<div>
+                     Pyrénées - Emmery
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4b46296eac21c4b71fbf994018edbf72 = L.circleMarker(
+                [48.8667175, 2.3692541],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_8a2d6fdd8888be2365dfe4840265e0eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af46e5319d6283ae89788ffe809f191a = $(`<div id="html_af46e5319d6283ae89788ffe809f191a" style="width: 100.0%; height: 100.0%;"><b>Richard Lenoir - Republique</b><br>Communauté : 9<br>Vélos : 12</div>`)[0];
+                popup_8a2d6fdd8888be2365dfe4840265e0eb.setContent(html_af46e5319d6283ae89788ffe809f191a);
+            
+        
+
+        circle_marker_4b46296eac21c4b71fbf994018edbf72.bindPopup(popup_8a2d6fdd8888be2365dfe4840265e0eb)
+        ;
+
+        
+    
+    
+            circle_marker_4b46296eac21c4b71fbf994018edbf72.bindTooltip(
+                `<div>
+                     Richard Lenoir - Republique
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ce1d0c8e2c4c65b025ccae53a5de88a6 = L.circleMarker(
+                [48.837695319163, 2.2753742337227],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_4138c7e09f58a0dcdce7bf13d3f25a50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c144390767429ffab35dfed1fc34ca00 = $(`<div id="html_c144390767429ffab35dfed1fc34ca00" style="width: 100.0%; height: 100.0%;"><b>Hôpital Européen Georges Pompidou</b><br>Communauté : 7<br>Vélos : 15</div>`)[0];
+                popup_4138c7e09f58a0dcdce7bf13d3f25a50.setContent(html_c144390767429ffab35dfed1fc34ca00);
+            
+        
+
+        circle_marker_ce1d0c8e2c4c65b025ccae53a5de88a6.bindPopup(popup_4138c7e09f58a0dcdce7bf13d3f25a50)
+        ;
+
+        
+    
+    
+            circle_marker_ce1d0c8e2c4c65b025ccae53a5de88a6.bindTooltip(
+                `<div>
+                     Hôpital Européen Georges Pompidou
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_22b990ec09f63c571b64a9604d509463 = L.circleMarker(
+                [48.83681733526843, 2.3312794080411474],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_dd89d0e61ea87e970ac1a6723edf70ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb4b0e0ebbaf1a438a95a0bb947deb73 = $(`<div id="html_cb4b0e0ebbaf1a438a95a0bb947deb73" style="width: 100.0%; height: 100.0%;"><b>Schoelcher - Raspail</b><br>Communauté : 3<br>Vélos : 6</div>`)[0];
+                popup_dd89d0e61ea87e970ac1a6723edf70ac.setContent(html_cb4b0e0ebbaf1a438a95a0bb947deb73);
+            
+        
+
+        circle_marker_22b990ec09f63c571b64a9604d509463.bindPopup(popup_dd89d0e61ea87e970ac1a6723edf70ac)
+        ;
+
+        
+    
+    
+            circle_marker_22b990ec09f63c571b64a9604d509463.bindTooltip(
+                `<div>
+                     Schoelcher - Raspail
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f29970951a640c791c481754be6862df = L.circleMarker(
+                [48.875089888322, 2.3826304078102],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_bb68a52507120d54f27b06a4602cad69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be888d7bd81dc21003443f80c8dc037c = $(`<div id="html_be888d7bd81dc21003443f80c8dc037c" style="width: 100.0%; height: 100.0%;"><b>Square Simon Bolivar</b><br>Communauté : 9<br>Vélos : 8</div>`)[0];
+                popup_bb68a52507120d54f27b06a4602cad69.setContent(html_be888d7bd81dc21003443f80c8dc037c);
+            
+        
+
+        circle_marker_f29970951a640c791c481754be6862df.bindPopup(popup_bb68a52507120d54f27b06a4602cad69)
+        ;
+
+        
+    
+    
+            circle_marker_f29970951a640c791c481754be6862df.bindTooltip(
+                `<div>
+                     Square Simon Bolivar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6d68f33ceafa2fa3f92476cc5c62153e = L.circleMarker(
+                [48.818144834008976, 2.271184623241425],
+                {"bubblingMouseEvents": true, "color": "#228b8d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#228b8d", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_57619e37e731d8ea66c01f2db3ebb6f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_695813fc0ed4acbe6e15eb36e1d91263 = $(`<div id="html_695813fc0ed4acbe6e15eb36e1d91263" style="width: 100.0%; height: 100.0%;"><b>Lucie Aubrac - Fort</b><br>Communauté : 12<br>Vélos : 11</div>`)[0];
+                popup_57619e37e731d8ea66c01f2db3ebb6f0.setContent(html_695813fc0ed4acbe6e15eb36e1d91263);
+            
+        
+
+        circle_marker_6d68f33ceafa2fa3f92476cc5c62153e.bindPopup(popup_57619e37e731d8ea66c01f2db3ebb6f0)
+        ;
+
+        
+    
+    
+            circle_marker_6d68f33ceafa2fa3f92476cc5c62153e.bindTooltip(
+                `<div>
+                     Lucie Aubrac - Fort
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_937d672abb58b05cfba7d996e9a21603 = L.circleMarker(
+                [48.87590240712654, 2.322616316378116],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_882a74e98235458c92ea36374eb800ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0144573e5516378bb3c4228611ad6f1 = $(`<div id="html_b0144573e5516378bb3c4228611ad6f1" style="width: 100.0%; height: 100.0%;"><b>Rocher - Laborde</b><br>Communauté : 10<br>Vélos : 2</div>`)[0];
+                popup_882a74e98235458c92ea36374eb800ca.setContent(html_b0144573e5516378bb3c4228611ad6f1);
+            
+        
+
+        circle_marker_937d672abb58b05cfba7d996e9a21603.bindPopup(popup_882a74e98235458c92ea36374eb800ca)
+        ;
+
+        
+    
+    
+            circle_marker_937d672abb58b05cfba7d996e9a21603.bindTooltip(
+                `<div>
+                     Rocher - Laborde
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bcb09f475232909ebe00b647fb4a145b = L.circleMarker(
+                [48.83796366147599, 2.2877392172813416],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_00911169b8195c7aa8a24855befd679d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_918143906e929da861d6143b5a845750 = $(`<div id="html_918143906e929da861d6143b5a845750" style="width: 100.0%; height: 100.0%;"><b>Lecourbe - Jean Maridor</b><br>Communauté : 7<br>Vélos : 18</div>`)[0];
+                popup_00911169b8195c7aa8a24855befd679d.setContent(html_918143906e929da861d6143b5a845750);
+            
+        
+
+        circle_marker_bcb09f475232909ebe00b647fb4a145b.bindPopup(popup_00911169b8195c7aa8a24855befd679d)
+        ;
+
+        
+    
+    
+            circle_marker_bcb09f475232909ebe00b647fb4a145b.bindTooltip(
+                `<div>
+                     Lecourbe - Jean Maridor
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9a737557934501d087f98f7e0cc5ba78 = L.circleMarker(
+                [48.84993035512154, 2.294612042605877],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_2065ae6e277983e0fb39453fec25716b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53fd9c64c36002264912f23f09a46eef = $(`<div id="html_53fd9c64c36002264912f23f09a46eef" style="width: 100.0%; height: 100.0%;"><b>Grenelle - Violet</b><br>Communauté : 7<br>Vélos : 28</div>`)[0];
+                popup_2065ae6e277983e0fb39453fec25716b.setContent(html_53fd9c64c36002264912f23f09a46eef);
+            
+        
+
+        circle_marker_9a737557934501d087f98f7e0cc5ba78.bindPopup(popup_2065ae6e277983e0fb39453fec25716b)
+        ;
+
+        
+    
+    
+            circle_marker_9a737557934501d087f98f7e0cc5ba78.bindTooltip(
+                `<div>
+                     Grenelle - Violet
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9e0414c42f91e190db94716ea3224f10 = L.circleMarker(
+                [48.88794016394694, 2.326124420314341],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_a878918c669b165a298c1d286b4d8e52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26992d648a9f57eddb00e2481040b1a6 = $(`<div id="html_26992d648a9f57eddb00e2481040b1a6" style="width: 100.0%; height: 100.0%;"><b>Etienne Jodelle - Saint Ouen</b><br>Communauté : 10<br>Vélos : 16</div>`)[0];
+                popup_a878918c669b165a298c1d286b4d8e52.setContent(html_26992d648a9f57eddb00e2481040b1a6);
+            
+        
+
+        circle_marker_9e0414c42f91e190db94716ea3224f10.bindPopup(popup_a878918c669b165a298c1d286b4d8e52)
+        ;
+
+        
+    
+    
+            circle_marker_9e0414c42f91e190db94716ea3224f10.bindTooltip(
+                `<div>
+                     Etienne Jodelle - Saint Ouen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aa065de3c1489bfedfb319de7fbe68f2 = L.circleMarker(
+                [48.81527009991819, 2.298078276995073],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_912241a6baf0ab57a5c0bc2a33131d0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5ae541cee6e5c5a3710615a4cbe41ef = $(`<div id="html_d5ae541cee6e5c5a3710615a4cbe41ef" style="width: 100.0%; height: 100.0%;"><b>Guy Môquet - Etienne Dolet</b><br>Communauté : 7<br>Vélos : 1</div>`)[0];
+                popup_912241a6baf0ab57a5c0bc2a33131d0e.setContent(html_d5ae541cee6e5c5a3710615a4cbe41ef);
+            
+        
+
+        circle_marker_aa065de3c1489bfedfb319de7fbe68f2.bindPopup(popup_912241a6baf0ab57a5c0bc2a33131d0e)
+        ;
+
+        
+    
+    
+            circle_marker_aa065de3c1489bfedfb319de7fbe68f2.bindTooltip(
+                `<div>
+                     Guy Môquet - Etienne Dolet
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0a72ac15e7eac9d90874675c92de5d8e = L.circleMarker(
+                [48.866143390992, 2.3251800647137],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_22b0fbc02fcc56a2e8c86cb950fd3e5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b29eddc1c54278a077b6bcc3da9c4713 = $(`<div id="html_b29eddc1c54278a077b6bcc3da9c4713" style="width: 100.0%; height: 100.0%;"><b>Cambon - Rivoli</b><br>Communauté : 10<br>Vélos : 7</div>`)[0];
+                popup_22b0fbc02fcc56a2e8c86cb950fd3e5f.setContent(html_b29eddc1c54278a077b6bcc3da9c4713);
+            
+        
+
+        circle_marker_0a72ac15e7eac9d90874675c92de5d8e.bindPopup(popup_22b0fbc02fcc56a2e8c86cb950fd3e5f)
+        ;
+
+        
+    
+    
+            circle_marker_0a72ac15e7eac9d90874675c92de5d8e.bindTooltip(
+                `<div>
+                     Cambon - Rivoli
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc7e7bec2c7ed9907867000d9eb6d3dc = L.circleMarker(
+                [48.87614039826388, 2.301303138307601],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_572e10e383a5af101e01501cbf22eef1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d76dedecea5dab9e8196697f71a3dbfb = $(`<div id="html_d76dedecea5dab9e8196697f71a3dbfb" style="width: 100.0%; height: 100.0%;"><b>Bertie Albrecht - Hoche</b><br>Communauté : 10<br>Vélos : 0</div>`)[0];
+                popup_572e10e383a5af101e01501cbf22eef1.setContent(html_d76dedecea5dab9e8196697f71a3dbfb);
+            
+        
+
+        circle_marker_fc7e7bec2c7ed9907867000d9eb6d3dc.bindPopup(popup_572e10e383a5af101e01501cbf22eef1)
+        ;
+
+        
+    
+    
+            circle_marker_fc7e7bec2c7ed9907867000d9eb6d3dc.bindTooltip(
+                `<div>
+                     Bertie Albrecht - Hoche
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0b614b24cb459a9bb1e554a44ddab748 = L.circleMarker(
+                [48.84240765130395, 2.281037718057633],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_e356ff8fdddb36086b5661b272536dae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b225cca07c06fa4a1671218274bdfa6 = $(`<div id="html_4b225cca07c06fa4a1671218274bdfa6" style="width: 100.0%; height: 100.0%;"><b>Cevennes - Bergers</b><br>Communauté : 7<br>Vélos : 25</div>`)[0];
+                popup_e356ff8fdddb36086b5661b272536dae.setContent(html_4b225cca07c06fa4a1671218274bdfa6);
+            
+        
+
+        circle_marker_0b614b24cb459a9bb1e554a44ddab748.bindPopup(popup_e356ff8fdddb36086b5661b272536dae)
+        ;
+
+        
+    
+    
+            circle_marker_0b614b24cb459a9bb1e554a44ddab748.bindTooltip(
+                `<div>
+                     Cevennes - Bergers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b64a2d6ffcaf6510c539630df3bea464 = L.circleMarker(
+                [48.826701758539215, 2.3384983465075493],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_607f9993fa89ffe09eb13e4252638533 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cacb3dcac052fb3565d74d6b7c7da83b = $(`<div id="html_cacb3dcac052fb3565d74d6b7c7da83b" style="width: 100.0%; height: 100.0%;"><b>Sibelle - Alésia</b><br>Communauté : 3<br>Vélos : 6</div>`)[0];
+                popup_607f9993fa89ffe09eb13e4252638533.setContent(html_cacb3dcac052fb3565d74d6b7c7da83b);
+            
+        
+
+        circle_marker_b64a2d6ffcaf6510c539630df3bea464.bindPopup(popup_607f9993fa89ffe09eb13e4252638533)
+        ;
+
+        
+    
+    
+            circle_marker_b64a2d6ffcaf6510c539630df3bea464.bindTooltip(
+                `<div>
+                     Sibelle - Alésia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_53e55da77fff18d86e7f7d93b6d78d4d = L.circleMarker(
+                [48.864920982538, 2.3025491823859],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_99359f298c2a1910d15a2f65bd8aed6d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de59f81862d95e689ea8331e29b287e8 = $(`<div id="html_de59f81862d95e689ea8331e29b287e8" style="width: 100.0%; height: 100.0%;"><b>Place de la Reine Astrid</b><br>Communauté : 10<br>Vélos : 21</div>`)[0];
+                popup_99359f298c2a1910d15a2f65bd8aed6d.setContent(html_de59f81862d95e689ea8331e29b287e8);
+            
+        
+
+        circle_marker_53e55da77fff18d86e7f7d93b6d78d4d.bindPopup(popup_99359f298c2a1910d15a2f65bd8aed6d)
+        ;
+
+        
+    
+    
+            circle_marker_53e55da77fff18d86e7f7d93b6d78d4d.bindTooltip(
+                `<div>
+                     Place de la Reine Astrid
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_89b66386e0eb024d70827ba0d7022bb6 = L.circleMarker(
+                [48.886062068226, 2.2917001576821],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_fcc98e1dc9ed093cb6de59ca1fe522c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5eb5e98fe56b5c5079801edf83fa69d = $(`<div id="html_a5eb5e98fe56b5c5079801edf83fa69d" style="width: 100.0%; height: 100.0%;"><b>Place de la Porte de Champeret</b><br>Communauté : 10<br>Vélos : 7</div>`)[0];
+                popup_fcc98e1dc9ed093cb6de59ca1fe522c3.setContent(html_a5eb5e98fe56b5c5079801edf83fa69d);
+            
+        
+
+        circle_marker_89b66386e0eb024d70827ba0d7022bb6.bindPopup(popup_fcc98e1dc9ed093cb6de59ca1fe522c3)
+        ;
+
+        
+    
+    
+            circle_marker_89b66386e0eb024d70827ba0d7022bb6.bindTooltip(
+                `<div>
+                     Place de la Porte de Champeret
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_992dbca85531f676f5a818db0fc7ee9d = L.circleMarker(
+                [48.81411442356866, 2.39090770483017],
+                {"bubblingMouseEvents": true, "color": "#453781", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#453781", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_e365558bb783116de2e4e1a9f576f4b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28eabc1bccd9ed4bf4f050d49844c51b = $(`<div id="html_28eabc1bccd9ed4bf4f050d49844c51b" style="width: 100.0%; height: 100.0%;"><b>Place Marcel Cachin</b><br>Communauté : 4<br>Vélos : 28</div>`)[0];
+                popup_e365558bb783116de2e4e1a9f576f4b6.setContent(html_28eabc1bccd9ed4bf4f050d49844c51b);
+            
+        
+
+        circle_marker_992dbca85531f676f5a818db0fc7ee9d.bindPopup(popup_e365558bb783116de2e4e1a9f576f4b6)
+        ;
+
+        
+    
+    
+            circle_marker_992dbca85531f676f5a818db0fc7ee9d.bindTooltip(
+                `<div>
+                     Place Marcel Cachin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_756c544d02c2459d3ceca6fa8030bb10 = L.circleMarker(
+                [48.834958851668, 2.2416803240776],
+                {"bubblingMouseEvents": true, "color": "#481d6f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#481d6f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_1c30d4ff2ba6e9042ab4e52229b3e404 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29dd29d1a9dddeecb18ef2f5e90e2569 = $(`<div id="html_29dd29d1a9dddeecb18ef2f5e90e2569" style="width: 100.0%; height: 100.0%;"><b>Hôtel de Ville de Boulogne Billancourt</b><br>Communauté : 2<br>Vélos : 10</div>`)[0];
+                popup_1c30d4ff2ba6e9042ab4e52229b3e404.setContent(html_29dd29d1a9dddeecb18ef2f5e90e2569);
+            
+        
+
+        circle_marker_756c544d02c2459d3ceca6fa8030bb10.bindPopup(popup_1c30d4ff2ba6e9042ab4e52229b3e404)
+        ;
+
+        
+    
+    
+            circle_marker_756c544d02c2459d3ceca6fa8030bb10.bindTooltip(
+                `<div>
+                     Hôtel de Ville de Boulogne Billancourt
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ef677df303b3eda6661b96133b6d161e = L.circleMarker(
+                [48.873409276267, 2.2977904602885],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_382d18e8c86097f627f66b279f1cf916 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa4b2618e6666b4339ddc8ab79a908db = $(`<div id="html_aa4b2618e6666b4339ddc8ab79a908db" style="width: 100.0%; height: 100.0%;"><b>Arsène Houssaye - Champs-Elysées</b><br>Communauté : 10<br>Vélos : 1</div>`)[0];
+                popup_382d18e8c86097f627f66b279f1cf916.setContent(html_aa4b2618e6666b4339ddc8ab79a908db);
+            
+        
+
+        circle_marker_ef677df303b3eda6661b96133b6d161e.bindPopup(popup_382d18e8c86097f627f66b279f1cf916)
+        ;
+
+        
+    
+    
+            circle_marker_ef677df303b3eda6661b96133b6d161e.bindTooltip(
+                `<div>
+                     Arsène Houssaye - Champs-Elysées
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e072641aa90c65b5c2b33c1f908b9691 = L.circleMarker(
+                [48.847909849567, 2.3424898070094],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_77e76e39cc813f13ba3e145983b6ea50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4eb4ca49c5a9c356beadea91ee372e8 = $(`<div id="html_e4eb4ca49c5a9c356beadea91ee372e8" style="width: 100.0%; height: 100.0%;"><b>Victor Cousin - Cujas</b><br>Communauté : 3<br>Vélos : 0</div>`)[0];
+                popup_77e76e39cc813f13ba3e145983b6ea50.setContent(html_e4eb4ca49c5a9c356beadea91ee372e8);
+            
+        
+
+        circle_marker_e072641aa90c65b5c2b33c1f908b9691.bindPopup(popup_77e76e39cc813f13ba3e145983b6ea50)
+        ;
+
+        
+    
+    
+            circle_marker_e072641aa90c65b5c2b33c1f908b9691.bindTooltip(
+                `<div>
+                     Victor Cousin - Cujas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3f900107ea91298aa720162c2ad95593 = L.circleMarker(
+                [48.83659148147257, 2.2930556908249855],
+                {"bubblingMouseEvents": true, "color": "#375a8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#375a8c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_914b9b7aa757a53c07063e64150f5233 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_097c1b761a516f9acc6218a01789313d = $(`<div id="html_097c1b761a516f9acc6218a01789313d" style="width: 100.0%; height: 100.0%;"><b>Saint Lambert - Blomet</b><br>Communauté : 7<br>Vélos : 25</div>`)[0];
+                popup_914b9b7aa757a53c07063e64150f5233.setContent(html_097c1b761a516f9acc6218a01789313d);
+            
+        
+
+        circle_marker_3f900107ea91298aa720162c2ad95593.bindPopup(popup_914b9b7aa757a53c07063e64150f5233)
+        ;
+
+        
+    
+    
+            circle_marker_3f900107ea91298aa720162c2ad95593.bindTooltip(
+                `<div>
+                     Saint Lambert - Blomet
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e7ba08b6755ba98c6cb075ffb5cfe448 = L.circleMarker(
+                [48.8415473058801, 2.233161628246308],
+                {"bubblingMouseEvents": true, "color": "#481d6f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#481d6f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_f62303bd3008f06c65010d33570efe2d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d0bd4b69e988d932ba718ed3ae37a17 = $(`<div id="html_3d0bd4b69e988d932ba718ed3ae37a17" style="width: 100.0%; height: 100.0%;"><b>Marcelin Berthelot</b><br>Communauté : 2<br>Vélos : 8</div>`)[0];
+                popup_f62303bd3008f06c65010d33570efe2d.setContent(html_3d0bd4b69e988d932ba718ed3ae37a17);
+            
+        
+
+        circle_marker_e7ba08b6755ba98c6cb075ffb5cfe448.bindPopup(popup_f62303bd3008f06c65010d33570efe2d)
+        ;
+
+        
+    
+    
+            circle_marker_e7ba08b6755ba98c6cb075ffb5cfe448.bindTooltip(
+                `<div>
+                     Marcelin Berthelot
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0c8c2496d11c826cc685a59d002dfe81 = L.circleMarker(
+                [48.859358523593, 2.3896131366845],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_bebb63d2d259b7b463a7ee3f23504bac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b92f69f269486cff07585acee0f08232 = $(`<div id="html_b92f69f269486cff07585acee0f08232" style="width: 100.0%; height: 100.0%;"><b>Repos - Cimetière du Père Lachaise</b><br>Communauté : 9<br>Vélos : 2</div>`)[0];
+                popup_bebb63d2d259b7b463a7ee3f23504bac.setContent(html_b92f69f269486cff07585acee0f08232);
+            
+        
+
+        circle_marker_0c8c2496d11c826cc685a59d002dfe81.bindPopup(popup_bebb63d2d259b7b463a7ee3f23504bac)
+        ;
+
+        
+    
+    
+            circle_marker_0c8c2496d11c826cc685a59d002dfe81.bindTooltip(
+                `<div>
+                     Repos - Cimetière du Père Lachaise
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d277582d3cbce1ad435cd03800ab8689 = L.circleMarker(
+                [48.891102392008, 2.4028435349464],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_d0ee36ce429230cb4a59a5c9540d594b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c8742c85057e6c411fb176a26a48815 = $(`<div id="html_4c8742c85057e6c411fb176a26a48815" style="width: 100.0%; height: 100.0%;"><b>Hoche - Jean Lolive</b><br>Communauté : 9<br>Vélos : 17</div>`)[0];
+                popup_d0ee36ce429230cb4a59a5c9540d594b.setContent(html_4c8742c85057e6c411fb176a26a48815);
+            
+        
+
+        circle_marker_d277582d3cbce1ad435cd03800ab8689.bindPopup(popup_d0ee36ce429230cb4a59a5c9540d594b)
+        ;
+
+        
+    
+    
+            circle_marker_d277582d3cbce1ad435cd03800ab8689.bindTooltip(
+                `<div>
+                     Hoche - Jean Lolive
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4b5bca1c660d47f05ef7853eb11453fb = L.circleMarker(
+                [48.787553654715644, 2.306235730648041],
+                {"bubblingMouseEvents": true, "color": "#26828e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#26828e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_1db6fe38f7b54639af5ac3d77ee09f42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa1cdeb59c4800189a4404a81b4e1067 = $(`<div id="html_aa1cdeb59c4800189a4404a81b4e1067" style="width: 100.0%; height: 100.0%;"><b>Tertres - Fontaine</b><br>Communauté : 11<br>Vélos : 7</div>`)[0];
+                popup_1db6fe38f7b54639af5ac3d77ee09f42.setContent(html_aa1cdeb59c4800189a4404a81b4e1067);
+            
+        
+
+        circle_marker_4b5bca1c660d47f05ef7853eb11453fb.bindPopup(popup_1db6fe38f7b54639af5ac3d77ee09f42)
+        ;
+
+        
+    
+    
+            circle_marker_4b5bca1c660d47f05ef7853eb11453fb.bindTooltip(
+                `<div>
+                     Tertres - Fontaine
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8adb39bdfdfd72ceada1412daea11d06 = L.circleMarker(
+                [48.8436279, 2.4630465],
+                {"bubblingMouseEvents": true, "color": "#3bbb75", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3bbb75", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_517f26d330f1b7db889b5f198d4e6271 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c4ea3f13387272141feb78656249bf6a = $(`<div id="html_c4ea3f13387272141feb78656249bf6a" style="width: 100.0%; height: 100.0%;"><b>Gare Rer de Fontenay sous Bois</b><br>Communauté : 17<br>Vélos : 13</div>`)[0];
+                popup_517f26d330f1b7db889b5f198d4e6271.setContent(html_c4ea3f13387272141feb78656249bf6a);
+            
+        
+
+        circle_marker_8adb39bdfdfd72ceada1412daea11d06.bindPopup(popup_517f26d330f1b7db889b5f198d4e6271)
+        ;
+
+        
+    
+    
+            circle_marker_8adb39bdfdfd72ceada1412daea11d06.bindTooltip(
+                `<div>
+                     Gare Rer de Fontenay sous Bois
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c69e9f518edbcd9eb9239f588f466f7f = L.circleMarker(
+                [48.86431136, 2.4105210229754],
+                {"bubblingMouseEvents": true, "color": "#1f958b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f958b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_65790d93ae8aad00093e61db13f3958d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e714df5337f267738d244790397c405 = $(`<div id="html_5e714df5337f267738d244790397c405" style="width: 100.0%; height: 100.0%;"><b>Louis Lumière - Porte de Bagnolet</b><br>Communauté : 13<br>Vélos : 0</div>`)[0];
+                popup_65790d93ae8aad00093e61db13f3958d.setContent(html_5e714df5337f267738d244790397c405);
+            
+        
+
+        circle_marker_c69e9f518edbcd9eb9239f588f466f7f.bindPopup(popup_65790d93ae8aad00093e61db13f3958d)
+        ;
+
+        
+    
+    
+            circle_marker_c69e9f518edbcd9eb9239f588f466f7f.bindTooltip(
+                `<div>
+                     Louis Lumière - Porte de Bagnolet
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_344f67031ec5f244e4a45f2d0e78d2c5 = L.circleMarker(
+                [48.8835462, 2.4137883],
+                {"bubblingMouseEvents": true, "color": "#2e6f8e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2e6f8e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_7abf45bc83efad802a98d69975b7beb7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f02d5a4f4d7e9e9cec427b7da5986beb = $(`<div id="html_f02d5a4f4d7e9e9cec427b7da5986beb" style="width: 100.0%; height: 100.0%;"><b>Marcelle - Thalie</b><br>Communauté : 9<br>Vélos : 8</div>`)[0];
+                popup_7abf45bc83efad802a98d69975b7beb7.setContent(html_f02d5a4f4d7e9e9cec427b7da5986beb);
+            
+        
+
+        circle_marker_344f67031ec5f244e4a45f2d0e78d2c5.bindPopup(popup_7abf45bc83efad802a98d69975b7beb7)
+        ;
+
+        
+    
+    
+            circle_marker_344f67031ec5f244e4a45f2d0e78d2c5.bindTooltip(
+                `<div>
+                     Marcelle - Thalie
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_177623e7f4e6bf61f073e1b0b0f2cd23 = L.circleMarker(
+                [48.854898095789295, 2.4186685681343083],
+                {"bubblingMouseEvents": true, "color": "#1f958b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f958b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_5ca9c563a540702eb8000224720b6719 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d6ae1991eeec8e29b73da4c34015936 = $(`<div id="html_7d6ae1991eeec8e29b73da4c34015936" style="width: 100.0%; height: 100.0%;"><b>Paris - Emile Zola</b><br>Communauté : 13<br>Vélos : 8</div>`)[0];
+                popup_5ca9c563a540702eb8000224720b6719.setContent(html_7d6ae1991eeec8e29b73da4c34015936);
+            
+        
+
+        circle_marker_177623e7f4e6bf61f073e1b0b0f2cd23.bindPopup(popup_5ca9c563a540702eb8000224720b6719)
+        ;
+
+        
+    
+    
+            circle_marker_177623e7f4e6bf61f073e1b0b0f2cd23.bindTooltip(
+                `<div>
+                     Paris - Emile Zola
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ee4c219419ab9ee8c72ff9d9a36040a7 = L.circleMarker(
+                [48.875065791004396, 2.3316738009452824],
+                {"bubblingMouseEvents": true, "color": "#2a788e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2a788e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_760f27a14c18ece4b41eb0703e7d74a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c2a187d426ff9cf3d7d7e8eb9a475b5 = $(`<div id="html_3c2a187d426ff9cf3d7d7e8eb9a475b5" style="width: 100.0%; height: 100.0%;"><b>Victoire - Chaussée d'Antin</b><br>Communauté : 10<br>Vélos : 4</div>`)[0];
+                popup_760f27a14c18ece4b41eb0703e7d74a9.setContent(html_3c2a187d426ff9cf3d7d7e8eb9a475b5);
+            
+        
+
+        circle_marker_ee4c219419ab9ee8c72ff9d9a36040a7.bindPopup(popup_760f27a14c18ece4b41eb0703e7d74a9)
+        ;
+
+        
+    
+    
+            circle_marker_ee4c219419ab9ee8c72ff9d9a36040a7.bindTooltip(
+                `<div>
+                     Victoire - Chaussée d'Antin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3d410d190c87cefc47dc1c2aff46199d = L.circleMarker(
+                [48.8492084999386, 2.32851454623001],
+                {"bubblingMouseEvents": true, "color": "#472a7a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#472a7a", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0f174d233565f7e1d4194e9b16753504);
+        
+    
+        var popup_a4abf0d6ecfe68eff502014e508ccb7e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3ca2a2a12551abab2dd47c7c728dc3f = $(`<div id="html_c3ca2a2a12551abab2dd47c7c728dc3f" style="width: 100.0%; height: 100.0%;"><b>Assas - Rennes</b><br>Communauté : 3<br>Vélos : 1</div>`)[0];
+                popup_a4abf0d6ecfe68eff502014e508ccb7e.setContent(html_c3ca2a2a12551abab2dd47c7c728dc3f);
+            
+        
+
+        circle_marker_3d410d190c87cefc47dc1c2aff46199d.bindPopup(popup_a4abf0d6ecfe68eff502014e508ccb7e)
+        ;
+
+        
+    
+    
+            circle_marker_3d410d190c87cefc47dc1c2aff46199d.bindTooltip(
+                `<div>
+                     Assas - Rennes
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

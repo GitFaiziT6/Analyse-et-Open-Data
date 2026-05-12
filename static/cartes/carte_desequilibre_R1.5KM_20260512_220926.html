@@ -1,0 +1,3401 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e22ff8b6bbe682a280231feaa9c2ee7f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_e22ff8b6bbe682a280231feaa9c2ee7f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e22ff8b6bbe682a280231feaa9c2ee7f = L.map(
+                "map_e22ff8b6bbe682a280231feaa9c2ee7f",
+                {
+                    center: [48.85485723141424, 2.345931756667638],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f64b850ebc6dc43d5784087f3b8311dd = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_f64b850ebc6dc43d5784087f3b8311dd.addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+            var circle_marker_abcfab6b9ed4d4409fc580a989ef83ff = L.circleMarker(
+                [48.865983, 2.275725],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.35135135135135, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_9c1acd91feed88ec8ac2a0b65296101c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37c8ecef13219ddfc70bdadb434c1d21 = $(`<div id="html_37c8ecef13219ddfc70bdadb434c1d21" style="width: 100.0%; height: 100.0%;"><b>Benjamin Godard - Victor Hugo</b><br>Statut : DEFICIT<br>Balance : -21 vélos</div>`)[0];
+                popup_9c1acd91feed88ec8ac2a0b65296101c.setContent(html_37c8ecef13219ddfc70bdadb434c1d21);
+            
+        
+
+        circle_marker_abcfab6b9ed4d4409fc580a989ef83ff.bindPopup(popup_9c1acd91feed88ec8ac2a0b65296101c)
+        ;
+
+        
+    
+    
+            circle_marker_abcfab6b9ed4d4409fc580a989ef83ff.bindTooltip(
+                `<div>
+                     Benjamin Godard - Victor Hugo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b5d4f89e2a0284bf48cb87b6a1a9b662 = L.circleMarker(
+                [48.798922410229, 2.4537451531298],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.54054054054054, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_2ab8fd2a3154944917d1ef0ba8ca03eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a8d1c25533db0c5870ce851ead0012e7 = $(`<div id="html_a8d1c25533db0c5870ce851ead0012e7" style="width: 100.0%; height: 100.0%;"><b>Hôpital Mondor</b><br>Statut : NEUTRAL<br>Balance : -1 vélos</div>`)[0];
+                popup_2ab8fd2a3154944917d1ef0ba8ca03eb.setContent(html_a8d1c25533db0c5870ce851ead0012e7);
+            
+        
+
+        circle_marker_b5d4f89e2a0284bf48cb87b6a1a9b662.bindPopup(popup_2ab8fd2a3154944917d1ef0ba8ca03eb)
+        ;
+
+        
+    
+    
+            circle_marker_b5d4f89e2a0284bf48cb87b6a1a9b662.bindTooltip(
+                `<div>
+                     Hôpital Mondor
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f8de02a80eda4db173e2c0fe8425264d = L.circleMarker(
+                [48.878370277021, 2.440523876268],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.108108108108109, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_a883e39f26a7210f22c5d9cc1f09ef04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62c483ae0368e067b23abcc3af36937d = $(`<div id="html_62c483ae0368e067b23abcc3af36937d" style="width: 100.0%; height: 100.0%;"><b>Charcot - Benfleet</b><br>Statut : DEFICIT<br>Balance : -15 vélos</div>`)[0];
+                popup_a883e39f26a7210f22c5d9cc1f09ef04.setContent(html_62c483ae0368e067b23abcc3af36937d);
+            
+        
+
+        circle_marker_f8de02a80eda4db173e2c0fe8425264d.bindPopup(popup_a883e39f26a7210f22c5d9cc1f09ef04)
+        ;
+
+        
+    
+    
+            circle_marker_f8de02a80eda4db173e2c0fe8425264d.bindTooltip(
+                `<div>
+                     Charcot - Benfleet
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c314d1ee51df9a5ca843bb447adb7059 = L.circleMarker(
+                [48.87929591733507, 2.3373600840568547],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.702702702702703, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_03df8417f2bda740996cbe6fbf6e6701 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16709832076f234874461f1251860d61 = $(`<div id="html_16709832076f234874461f1251860d61" style="width: 100.0%; height: 100.0%;"><b>Toudouze - Clauzel</b><br>Statut : DEFICIT<br>Balance : -5 vélos</div>`)[0];
+                popup_03df8417f2bda740996cbe6fbf6e6701.setContent(html_16709832076f234874461f1251860d61);
+            
+        
+
+        circle_marker_c314d1ee51df9a5ca843bb447adb7059.bindPopup(popup_03df8417f2bda740996cbe6fbf6e6701)
+        ;
+
+        
+    
+    
+            circle_marker_c314d1ee51df9a5ca843bb447adb7059.bindTooltip(
+                `<div>
+                     Toudouze - Clauzel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_59a5f874d04df9cd6a6a134251428515 = L.circleMarker(
+                [48.837525839067, 2.3360354080796],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.243243243243244, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_13c16f70a85f5830e9f4fed7bbacbdf9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1715dec60bdde54d049a72ab3999f878 = $(`<div id="html_1715dec60bdde54d049a72ab3999f878" style="width: 100.0%; height: 100.0%;"><b>Cassini - Denfert-Rochereau</b><br>Statut : DEFICIT<br>Balance : -6 vélos</div>`)[0];
+                popup_13c16f70a85f5830e9f4fed7bbacbdf9.setContent(html_1715dec60bdde54d049a72ab3999f878);
+            
+        
+
+        circle_marker_59a5f874d04df9cd6a6a134251428515.bindPopup(popup_13c16f70a85f5830e9f4fed7bbacbdf9)
+        ;
+
+        
+    
+    
+            circle_marker_59a5f874d04df9cd6a6a134251428515.bindTooltip(
+                `<div>
+                     Cassini - Denfert-Rochereau
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0ed77e0061e3e7d8894086d41e75af53 = L.circleMarker(
+                [48.875448033960744, 2.315508019010038],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.162162162162162, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_4bd294f3fd17d64b215bd0de24380c0c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d2bf59f4fce3fdab3a7bfd6948ac43d = $(`<div id="html_1d2bf59f4fce3fdab3a7bfd6948ac43d" style="width: 100.0%; height: 100.0%;"><b>Messine - Place Du Pérou</b><br>Statut : DEFICIT<br>Balance : -4 vélos</div>`)[0];
+                popup_4bd294f3fd17d64b215bd0de24380c0c.setContent(html_1d2bf59f4fce3fdab3a7bfd6948ac43d);
+            
+        
+
+        circle_marker_0ed77e0061e3e7d8894086d41e75af53.bindPopup(popup_4bd294f3fd17d64b215bd0de24380c0c)
+        ;
+
+        
+    
+    
+            circle_marker_0ed77e0061e3e7d8894086d41e75af53.bindTooltip(
+                `<div>
+                     Messine - Place Du Pérou
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_74e14dd962cc5ac27b8779d20f4ac59f = L.circleMarker(
+                [48.85165383178419, 2.3308077827095985],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.486486486486488, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_3a10a59d54bbd630995548de38b0fb74 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82d809dd20c27d4047589cfe27fcdad6 = $(`<div id="html_82d809dd20c27d4047589cfe27fcdad6" style="width: 100.0%; height: 100.0%;"><b>Saint-Sulpice</b><br>Statut : DEFICIT<br>Balance : -12 vélos</div>`)[0];
+                popup_3a10a59d54bbd630995548de38b0fb74.setContent(html_82d809dd20c27d4047589cfe27fcdad6);
+            
+        
+
+        circle_marker_74e14dd962cc5ac27b8779d20f4ac59f.bindPopup(popup_3a10a59d54bbd630995548de38b0fb74)
+        ;
+
+        
+    
+    
+            circle_marker_74e14dd962cc5ac27b8779d20f4ac59f.bindTooltip(
+                `<div>
+                     Saint-Sulpice
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_68617a52b6e74af81f5600fc2bf8f22d = L.circleMarker(
+                [48.848563233059, 2.3204218259346],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.783783783783784, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_00e6681f71d3e70ce382adf32b1d8163 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee5d21177ac77b7377798c9d3467b0d1 = $(`<div id="html_ee5d21177ac77b7377798c9d3467b0d1" style="width: 100.0%; height: 100.0%;"><b>Vaneau - Sèvres</b><br>Statut : DEFICIT<br>Balance : -7 vélos</div>`)[0];
+                popup_00e6681f71d3e70ce382adf32b1d8163.setContent(html_ee5d21177ac77b7377798c9d3467b0d1);
+            
+        
+
+        circle_marker_68617a52b6e74af81f5600fc2bf8f22d.bindPopup(popup_00e6681f71d3e70ce382adf32b1d8163)
+        ;
+
+        
+    
+    
+            circle_marker_68617a52b6e74af81f5600fc2bf8f22d.bindTooltip(
+                `<div>
+                     Vaneau - Sèvres
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1fb51144031cadea5d11d4ba5848e0ac = L.circleMarker(
+                [48.84389286531899, 2.3519663885235786],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.405405405405405, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_936c4117b4f2e7e95cc11d20c999d917 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_267c55427a09286b06767a0d5224a5e9 = $(`<div id="html_267c55427a09286b06767a0d5224a5e9" style="width: 100.0%; height: 100.0%;"><b>Lacépède - Monge</b><br>Statut : DEFICIT<br>Balance : -10 vélos</div>`)[0];
+                popup_936c4117b4f2e7e95cc11d20c999d917.setContent(html_267c55427a09286b06767a0d5224a5e9);
+            
+        
+
+        circle_marker_1fb51144031cadea5d11d4ba5848e0ac.bindPopup(popup_936c4117b4f2e7e95cc11d20c999d917)
+        ;
+
+        
+    
+    
+            circle_marker_1fb51144031cadea5d11d4ba5848e0ac.bindTooltip(
+                `<div>
+                     Lacépède - Monge
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_90c3bef87483020cedc3a081f59f1fe9 = L.circleMarker(
+                [48.84708159081946, 2.321374788880348],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.702702702702703, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_bb1c109d3939fd7f1b088446ac347206 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca2388f302540d1e1f07657054abc880 = $(`<div id="html_ca2388f302540d1e1f07657054abc880" style="width: 100.0%; height: 100.0%;"><b>Saint-Romain - Cherche-Midi</b><br>Statut : DEFICIT<br>Balance : -5 vélos</div>`)[0];
+                popup_bb1c109d3939fd7f1b088446ac347206.setContent(html_ca2388f302540d1e1f07657054abc880);
+            
+        
+
+        circle_marker_90c3bef87483020cedc3a081f59f1fe9.bindPopup(popup_bb1c109d3939fd7f1b088446ac347206)
+        ;
+
+        
+    
+    
+            circle_marker_90c3bef87483020cedc3a081f59f1fe9.bindTooltip(
+                `<div>
+                     Saint-Romain - Cherche-Midi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f64100525b4c52c3636829078a06eea3 = L.circleMarker(
+                [48.81580226360801, 2.376804985105991],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.162162162162162, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_de9db992f31b773a39a8ed70a68ecb2d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cfaf7de68b1652883dccc8c1fdfc78de = $(`<div id="html_cfaf7de68b1652883dccc8c1fdfc78de" style="width: 100.0%; height: 100.0%;"><b>Pierre et Marie Curie - Maurice Thorez</b><br>Statut : DEFICIT<br>Balance : -4 vélos</div>`)[0];
+                popup_de9db992f31b773a39a8ed70a68ecb2d.setContent(html_cfaf7de68b1652883dccc8c1fdfc78de);
+            
+        
+
+        circle_marker_f64100525b4c52c3636829078a06eea3.bindPopup(popup_de9db992f31b773a39a8ed70a68ecb2d)
+        ;
+
+        
+    
+    
+            circle_marker_f64100525b4c52c3636829078a06eea3.bindTooltip(
+                `<div>
+                     Pierre et Marie Curie - Maurice Thorez
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ff60e3104c2ba26ea11217ea91686689 = L.circleMarker(
+                [48.862453313908, 2.1961666225454],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.702702702702703, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_92d08222b797dc687e348a538651cfa4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f586f104c2fbc8f816ecb5a39c6e0732 = $(`<div id="html_f586f104c2fbc8f816ecb5a39c6e0732" style="width: 100.0%; height: 100.0%;"><b>Place Nelson Mandela</b><br>Statut : SURPLUS<br>Balance : 5 vélos</div>`)[0];
+                popup_92d08222b797dc687e348a538651cfa4.setContent(html_f586f104c2fbc8f816ecb5a39c6e0732);
+            
+        
+
+        circle_marker_ff60e3104c2ba26ea11217ea91686689.bindPopup(popup_92d08222b797dc687e348a538651cfa4)
+        ;
+
+        
+    
+    
+            circle_marker_ff60e3104c2ba26ea11217ea91686689.bindTooltip(
+                `<div>
+                     Place Nelson Mandela
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_795490bb71d73481409446db603a49cd = L.circleMarker(
+                [48.908168131015, 2.4530601033354],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.324324324324325, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_a97501de8cb86b062b9f7ec95c5e4126 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b740f36af1358cb6dc8f2ec6b434695 = $(`<div id="html_0b740f36af1358cb6dc8f2ec6b434695" style="width: 100.0%; height: 100.0%;"><b>Jean Rostand - Paul Vaillant Couturier</b><br>Statut : SURPLUS<br>Balance : 8 vélos</div>`)[0];
+                popup_a97501de8cb86b062b9f7ec95c5e4126.setContent(html_0b740f36af1358cb6dc8f2ec6b434695);
+            
+        
+
+        circle_marker_795490bb71d73481409446db603a49cd.bindPopup(popup_a97501de8cb86b062b9f7ec95c5e4126)
+        ;
+
+        
+    
+    
+            circle_marker_795490bb71d73481409446db603a49cd.bindTooltip(
+                `<div>
+                     Jean Rostand - Paul Vaillant Couturier
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ae237533ae2b9a992bfda0d6f2ac7e3c = L.circleMarker(
+                [48.779751, 2.460837],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.945945945945947, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_c73a110b665a8eb30ab3f7152e7647b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a38008b924f7eb941f45b4ede0c738cf = $(`<div id="html_a38008b924f7eb941f45b4ede0c738cf" style="width: 100.0%; height: 100.0%;"><b>Bas du Mont-Mesly</b><br>Statut : SURPLUS<br>Balance : 11 vélos</div>`)[0];
+                popup_c73a110b665a8eb30ab3f7152e7647b4.setContent(html_a38008b924f7eb941f45b4ede0c738cf);
+            
+        
+
+        circle_marker_ae237533ae2b9a992bfda0d6f2ac7e3c.bindPopup(popup_c73a110b665a8eb30ab3f7152e7647b4)
+        ;
+
+        
+    
+    
+            circle_marker_ae237533ae2b9a992bfda0d6f2ac7e3c.bindTooltip(
+                `<div>
+                     Bas du Mont-Mesly
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8b4d730c63c8dfbf4e819919ba5ba953 = L.circleMarker(
+                [48.851296433665276, 2.325061820447445],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.27027027027027, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_a00161fd8884967626d4ebcd779aa0a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a20bb25aef2c4a8d5644faf69c8e1b1 = $(`<div id="html_3a20bb25aef2c4a8d5644faf69c8e1b1" style="width: 100.0%; height: 100.0%;"><b>Square Boucicaut</b><br>Statut : DEFICIT<br>Balance : -19 vélos</div>`)[0];
+                popup_a00161fd8884967626d4ebcd779aa0a2.setContent(html_3a20bb25aef2c4a8d5644faf69c8e1b1);
+            
+        
+
+        circle_marker_8b4d730c63c8dfbf4e819919ba5ba953.bindPopup(popup_a00161fd8884967626d4ebcd779aa0a2)
+        ;
+
+        
+    
+    
+            circle_marker_8b4d730c63c8dfbf4e819919ba5ba953.bindTooltip(
+                `<div>
+                     Square Boucicaut
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bf2b3fe1f8fd4ca6232d39339ef07318 = L.circleMarker(
+                [48.83310149953933, 2.299380004405976],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 19.054054054054056, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_caf549863babbbefb68dd5d947de5c2d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac242297d7f2d950f8264179c554a087 = $(`<div id="html_ac242297d7f2d950f8264179c554a087" style="width: 100.0%; height: 100.0%;"><b>Morillons - Dantzig</b><br>Statut : DEFICIT<br>Balance : -26 vélos</div>`)[0];
+                popup_caf549863babbbefb68dd5d947de5c2d.setContent(html_ac242297d7f2d950f8264179c554a087);
+            
+        
+
+        circle_marker_bf2b3fe1f8fd4ca6232d39339ef07318.bindPopup(popup_caf549863babbbefb68dd5d947de5c2d)
+        ;
+
+        
+    
+    
+            circle_marker_bf2b3fe1f8fd4ca6232d39339ef07318.bindTooltip(
+                `<div>
+                     Morillons - Dantzig
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f3efef3a4796d93b48dd614243cc7d5c = L.circleMarker(
+                [48.840855311763, 2.3875549435616],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.486486486486488, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_95211980d32c213bc5701ba7006a8aeb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e0e2cf5fc9bd82a97251b692a29fc75 = $(`<div id="html_1e0e2cf5fc9bd82a97251b692a29fc75" style="width: 100.0%; height: 100.0%;"><b>Mairie du 12ème</b><br>Statut : SURPLUS<br>Balance : 12 vélos</div>`)[0];
+                popup_95211980d32c213bc5701ba7006a8aeb.setContent(html_1e0e2cf5fc9bd82a97251b692a29fc75);
+            
+        
+
+        circle_marker_f3efef3a4796d93b48dd614243cc7d5c.bindPopup(popup_95211980d32c213bc5701ba7006a8aeb)
+        ;
+
+        
+    
+    
+            circle_marker_f3efef3a4796d93b48dd614243cc7d5c.bindTooltip(
+                `<div>
+                     Mairie du 12ème
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_874d2cd8bcc71693380c0a7c99b0d3b1 = L.circleMarker(
+                [48.826103771275, 2.3004549373748],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.486486486486488, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_f1b089681bafd5644f9dd20cc88f2e4f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36d7b3280621bc0e1efed101ff039fd6 = $(`<div id="html_36d7b3280621bc0e1efed101ff039fd6" style="width: 100.0%; height: 100.0%;"><b>Bracion - Périphérique</b><br>Statut : DEFICIT<br>Balance : -12 vélos</div>`)[0];
+                popup_f1b089681bafd5644f9dd20cc88f2e4f.setContent(html_36d7b3280621bc0e1efed101ff039fd6);
+            
+        
+
+        circle_marker_874d2cd8bcc71693380c0a7c99b0d3b1.bindPopup(popup_f1b089681bafd5644f9dd20cc88f2e4f)
+        ;
+
+        
+    
+    
+            circle_marker_874d2cd8bcc71693380c0a7c99b0d3b1.bindTooltip(
+                `<div>
+                     Bracion - Périphérique
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_38c08fdc6f7352a05971ae337ca26379 = L.circleMarker(
+                [48.826605522232, 2.4059119927899],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.405405405405405, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_6b731c0c479cd8cc909e0ed91801f9b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e01a45cdbc8985e0fafcaf612145f48 = $(`<div id="html_4e01a45cdbc8985e0fafcaf612145f48" style="width: 100.0%; height: 100.0%;"><b>Place des Marseillais</b><br>Statut : DEFICIT<br>Balance : -10 vélos</div>`)[0];
+                popup_6b731c0c479cd8cc909e0ed91801f9b0.setContent(html_4e01a45cdbc8985e0fafcaf612145f48);
+            
+        
+
+        circle_marker_38c08fdc6f7352a05971ae337ca26379.bindPopup(popup_6b731c0c479cd8cc909e0ed91801f9b0)
+        ;
+
+        
+    
+    
+            circle_marker_38c08fdc6f7352a05971ae337ca26379.bindTooltip(
+                `<div>
+                     Place des Marseillais
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9d4a00e989b4f3a053d30f66e58a4baf = L.circleMarker(
+                [48.845047166615, 2.3494647851273],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.864864864864865, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_a182c8443a27428af359a46b6116964f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0b545ca7a3dd87ef74f354b9ce9efbe = $(`<div id="html_b0b545ca7a3dd87ef74f354b9ce9efbe" style="width: 100.0%; height: 100.0%;"><b>Thouin - Cardinal Lemoine</b><br>Statut : DEFICIT<br>Balance : -9 vélos</div>`)[0];
+                popup_a182c8443a27428af359a46b6116964f.setContent(html_b0b545ca7a3dd87ef74f354b9ce9efbe);
+            
+        
+
+        circle_marker_9d4a00e989b4f3a053d30f66e58a4baf.bindPopup(popup_a182c8443a27428af359a46b6116964f)
+        ;
+
+        
+    
+    
+            circle_marker_9d4a00e989b4f3a053d30f66e58a4baf.bindTooltip(
+                `<div>
+                     Thouin - Cardinal Lemoine
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eadad6ad65f3f817e2a783889eb038b8 = L.circleMarker(
+                [48.830981659316855, 2.3481646925210953],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.783783783783784, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_e93b57f98c044364067a855f631cc01a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_351f3c2b9c9c9e8e07f81c5d0ba288e6 = $(`<div id="html_351f3c2b9c9c9e8e07f81c5d0ba288e6" style="width: 100.0%; height: 100.0%;"><b>Croulebarde - Corvisart</b><br>Statut : SURPLUS<br>Balance : 7 vélos</div>`)[0];
+                popup_e93b57f98c044364067a855f631cc01a.setContent(html_351f3c2b9c9c9e8e07f81c5d0ba288e6);
+            
+        
+
+        circle_marker_eadad6ad65f3f817e2a783889eb038b8.bindPopup(popup_e93b57f98c044364067a855f631cc01a)
+        ;
+
+        
+    
+    
+            circle_marker_eadad6ad65f3f817e2a783889eb038b8.bindTooltip(
+                `<div>
+                     Croulebarde - Corvisart
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7b2f3dbe3861aa288d9ce36ab66a614b = L.circleMarker(
+                [48.89792240854517, 2.32851451022192],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18.513513513513512, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_7707e4aa71b4926349e7d190a15376df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1df3bd2392c89f33be8ccf312e444f09 = $(`<div id="html_1df3bd2392c89f33be8ccf312e444f09" style="width: 100.0%; height: 100.0%;"><b>Porte de Saint-Ouen - Bessières</b><br>Statut : DEFICIT<br>Balance : -25 vélos</div>`)[0];
+                popup_7707e4aa71b4926349e7d190a15376df.setContent(html_1df3bd2392c89f33be8ccf312e444f09);
+            
+        
+
+        circle_marker_7b2f3dbe3861aa288d9ce36ab66a614b.bindPopup(popup_7707e4aa71b4926349e7d190a15376df)
+        ;
+
+        
+    
+    
+            circle_marker_7b2f3dbe3861aa288d9ce36ab66a614b.bindTooltip(
+                `<div>
+                     Porte de Saint-Ouen - Bessières
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8443330d0e761ee0f299815f3aaffae7 = L.circleMarker(
+                [48.89594736851349, 2.381133802246315],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.972972972972975, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_aed80e218db53fd518c1661df27e288a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a919c5244b02f4571d7d0712d391374 = $(`<div id="html_9a919c5244b02f4571d7d0712d391374" style="width: 100.0%; height: 100.0%;"><b>Cambrai - Benjamin Constant</b><br>Statut : DEFICIT<br>Balance : -24 vélos</div>`)[0];
+                popup_aed80e218db53fd518c1661df27e288a.setContent(html_9a919c5244b02f4571d7d0712d391374);
+            
+        
+
+        circle_marker_8443330d0e761ee0f299815f3aaffae7.bindPopup(popup_aed80e218db53fd518c1661df27e288a)
+        ;
+
+        
+    
+    
+            circle_marker_8443330d0e761ee0f299815f3aaffae7.bindTooltip(
+                `<div>
+                     Cambrai - Benjamin Constant
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2d95de83051e38261cc33a1885b60e32 = L.circleMarker(
+                [48.879406604954, 2.3034455627202988],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.27027027027027, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_81e93189709e1f30c8c2072d853706aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3996651775d2d1d96e2bfd52e3d61a5d = $(`<div id="html_3996651775d2d1d96e2bfd52e3d61a5d" style="width: 100.0%; height: 100.0%;"><b>Chazelles - Courcelles</b><br>Statut : DEFICIT<br>Balance : -19 vélos</div>`)[0];
+                popup_81e93189709e1f30c8c2072d853706aa.setContent(html_3996651775d2d1d96e2bfd52e3d61a5d);
+            
+        
+
+        circle_marker_2d95de83051e38261cc33a1885b60e32.bindPopup(popup_81e93189709e1f30c8c2072d853706aa)
+        ;
+
+        
+    
+    
+            circle_marker_2d95de83051e38261cc33a1885b60e32.bindTooltip(
+                `<div>
+                     Chazelles - Courcelles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5d1bfe0a3fe9d7972519c3fce996fe06 = L.circleMarker(
+                [48.822036188382, 2.2754641655975],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.621621621621622, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_68add6f5ffea3e62da81255611830220 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33ec437a9d6732a2d09fe098279b1947 = $(`<div id="html_33ec437a9d6732a2d09fe098279b1947" style="width: 100.0%; height: 100.0%;"><b>Moulin de Pierre - Abbé Grégoire</b><br>Statut : DEFICIT<br>Balance : -3 vélos</div>`)[0];
+                popup_68add6f5ffea3e62da81255611830220.setContent(html_33ec437a9d6732a2d09fe098279b1947);
+            
+        
+
+        circle_marker_5d1bfe0a3fe9d7972519c3fce996fe06.bindPopup(popup_68add6f5ffea3e62da81255611830220)
+        ;
+
+        
+    
+    
+            circle_marker_5d1bfe0a3fe9d7972519c3fce996fe06.bindTooltip(
+                `<div>
+                     Moulin de Pierre - Abbé Grégoire
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cc82bb84e111c8620cac6caebabd8f7a = L.circleMarker(
+                [48.84884147189881, 2.426325418925233],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.486486486486488, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_52f54357732454119915883bab6ac77b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f61438616b4b58f36999a23c00e2a59f = $(`<div id="html_f61438616b4b58f36999a23c00e2a59f" style="width: 100.0%; height: 100.0%;"><b>Lagny - Victor Basch</b><br>Statut : DEFICIT<br>Balance : -12 vélos</div>`)[0];
+                popup_52f54357732454119915883bab6ac77b.setContent(html_f61438616b4b58f36999a23c00e2a59f);
+            
+        
+
+        circle_marker_cc82bb84e111c8620cac6caebabd8f7a.bindPopup(popup_52f54357732454119915883bab6ac77b)
+        ;
+
+        
+    
+    
+            circle_marker_cc82bb84e111c8620cac6caebabd8f7a.bindTooltip(
+                `<div>
+                     Lagny - Victor Basch
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_194ade92fe82038f6f0df2784b24d74c = L.circleMarker(
+                [48.85772148887421, 2.2549109905958176],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.567567567567568, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_44013cecaa1888ed16d082a4f0141a7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2896a4fea0026c3ce45850cabe35e38b = $(`<div id="html_2896a4fea0026c3ce45850cabe35e38b" style="width: 100.0%; height: 100.0%;"><b>Saint-Cloud - Hippodrome</b><br>Statut : DEFICIT<br>Balance : -14 vélos</div>`)[0];
+                popup_44013cecaa1888ed16d082a4f0141a7c.setContent(html_2896a4fea0026c3ce45850cabe35e38b);
+            
+        
+
+        circle_marker_194ade92fe82038f6f0df2784b24d74c.bindPopup(popup_44013cecaa1888ed16d082a4f0141a7c)
+        ;
+
+        
+    
+    
+            circle_marker_194ade92fe82038f6f0df2784b24d74c.bindTooltip(
+                `<div>
+                     Saint-Cloud - Hippodrome
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b78d83f46c7474752979b9515a4c7e5a = L.circleMarker(
+                [48.81807418981508, 2.3267009854316716],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.486486486486488, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_f1f84719588c994feb575d590a53e5d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69fcacde0103db6194613d468fdbfb17 = $(`<div id="html_69fcacde0103db6194613d468fdbfb17" style="width: 100.0%; height: 100.0%;"><b>Louis Lejeune - Barbès</b><br>Statut : DEFICIT<br>Balance : -12 vélos</div>`)[0];
+                popup_f1f84719588c994feb575d590a53e5d8.setContent(html_69fcacde0103db6194613d468fdbfb17);
+            
+        
+
+        circle_marker_b78d83f46c7474752979b9515a4c7e5a.bindPopup(popup_f1f84719588c994feb575d590a53e5d8)
+        ;
+
+        
+    
+    
+            circle_marker_b78d83f46c7474752979b9515a4c7e5a.bindTooltip(
+                `<div>
+                     Louis Lejeune - Barbès
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2f12ab2b3f0b7d7fa9371ec2782c7bd4 = L.circleMarker(
+                [48.83823094269141, 2.270506024360657],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.324324324324325, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_7ef0a4b5471f1cecf9183937d9b85cef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91076a03ca1052b5524545b2bf81ae46 = $(`<div id="html_91076a03ca1052b5524545b2bf81ae46" style="width: 100.0%; height: 100.0%;"><b>Général Martial Valin - Pont du Garigliano</b><br>Statut : DEFICIT<br>Balance : -8 vélos</div>`)[0];
+                popup_7ef0a4b5471f1cecf9183937d9b85cef.setContent(html_91076a03ca1052b5524545b2bf81ae46);
+            
+        
+
+        circle_marker_2f12ab2b3f0b7d7fa9371ec2782c7bd4.bindPopup(popup_7ef0a4b5471f1cecf9183937d9b85cef)
+        ;
+
+        
+    
+    
+            circle_marker_2f12ab2b3f0b7d7fa9371ec2782c7bd4.bindTooltip(
+                `<div>
+                     Général Martial Valin - Pont du Garigliano
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d1cadd01942fe1897369dd54f0a10a75 = L.circleMarker(
+                [48.873935212408, 2.306425832212],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.35135135135135, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_74514adb387e76202bd05cb67e01cebc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5929c012042fd6575ee8481a6216b8c7 = $(`<div id="html_5929c012042fd6575ee8481a6216b8c7" style="width: 100.0%; height: 100.0%;"><b>Artois - Berri</b><br>Statut : DEFICIT<br>Balance : -21 vélos</div>`)[0];
+                popup_74514adb387e76202bd05cb67e01cebc.setContent(html_5929c012042fd6575ee8481a6216b8c7);
+            
+        
+
+        circle_marker_d1cadd01942fe1897369dd54f0a10a75.bindPopup(popup_74514adb387e76202bd05cb67e01cebc)
+        ;
+
+        
+    
+    
+            circle_marker_d1cadd01942fe1897369dd54f0a10a75.bindTooltip(
+                `<div>
+                     Artois - Berri
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2086436273dd424b31ae7fe268b1d9ad = L.circleMarker(
+                [48.882428, 2.314002],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.567567567567568, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_d6534611ae415700170b7e2872f74b15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb952ecd833a0edfe4cbc77f25135fc5 = $(`<div id="html_eb952ecd833a0edfe4cbc77f25135fc5" style="width: 100.0%; height: 100.0%;"><b>De Toqueville - Terrasse</b><br>Statut : DEFICIT<br>Balance : -14 vélos</div>`)[0];
+                popup_d6534611ae415700170b7e2872f74b15.setContent(html_eb952ecd833a0edfe4cbc77f25135fc5);
+            
+        
+
+        circle_marker_2086436273dd424b31ae7fe268b1d9ad.bindPopup(popup_d6534611ae415700170b7e2872f74b15)
+        ;
+
+        
+    
+    
+            circle_marker_2086436273dd424b31ae7fe268b1d9ad.bindTooltip(
+                `<div>
+                     De Toqueville - Terrasse
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2bda27e63547ea1b4dd4a748dfe83df6 = L.circleMarker(
+                [48.79628807093802, 2.417212128639221],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.324324324324325, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_333e61c6eb67ef58de5a89bb54878cf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c39f1597184f406ed86cd626cf3b968 = $(`<div id="html_5c39f1597184f406ed86cd626cf3b968" style="width: 100.0%; height: 100.0%;"><b>Jules Guesde - Pont du Port à l'Anglais</b><br>Statut : SURPLUS<br>Balance : 8 vélos</div>`)[0];
+                popup_333e61c6eb67ef58de5a89bb54878cf5.setContent(html_5c39f1597184f406ed86cd626cf3b968);
+            
+        
+
+        circle_marker_2bda27e63547ea1b4dd4a748dfe83df6.bindPopup(popup_333e61c6eb67ef58de5a89bb54878cf5)
+        ;
+
+        
+    
+    
+            circle_marker_2bda27e63547ea1b4dd4a748dfe83df6.bindTooltip(
+                `<div>
+                     Jules Guesde - Pont du Port à l'Anglais
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_35a68fbee17af445106433ec700eff1e = L.circleMarker(
+                [48.86785342111862, 2.349364310503006],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.64864864864865, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_24cbede12c713aef9ae4a6c450ea2d8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e4198b36186d372650f1ab7e30a2fb2 = $(`<div id="html_8e4198b36186d372650f1ab7e30a2fb2" style="width: 100.0%; height: 100.0%;"><b>Caire - Dussoubs</b><br>Statut : DEFICIT<br>Balance : -16 vélos</div>`)[0];
+                popup_24cbede12c713aef9ae4a6c450ea2d8f.setContent(html_8e4198b36186d372650f1ab7e30a2fb2);
+            
+        
+
+        circle_marker_35a68fbee17af445106433ec700eff1e.bindPopup(popup_24cbede12c713aef9ae4a6c450ea2d8f)
+        ;
+
+        
+    
+    
+            circle_marker_35a68fbee17af445106433ec700eff1e.bindTooltip(
+                `<div>
+                     Caire - Dussoubs
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_91b2824cd78515ceda5fca774e2a5c28 = L.circleMarker(
+                [48.868834023334, 2.2986030816809],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.945945945945947, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_aa30a4b5256bff80e99f73d70e201b01 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcd4a68606dc13f4a310011e6666633e = $(`<div id="html_bcd4a68606dc13f4a310011e6666633e" style="width: 100.0%; height: 100.0%;"><b>Marceau - Chaillot</b><br>Statut : DEFICIT<br>Balance : -11 vélos</div>`)[0];
+                popup_aa30a4b5256bff80e99f73d70e201b01.setContent(html_bcd4a68606dc13f4a310011e6666633e);
+            
+        
+
+        circle_marker_91b2824cd78515ceda5fca774e2a5c28.bindPopup(popup_aa30a4b5256bff80e99f73d70e201b01)
+        ;
+
+        
+    
+    
+            circle_marker_91b2824cd78515ceda5fca774e2a5c28.bindTooltip(
+                `<div>
+                     Marceau - Chaillot
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8e4fbc66ece93da217cd8d362cc89e7f = L.circleMarker(
+                [48.8214169, 2.342167],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.945945945945947, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_dc3ba79aad9be607952fa8d566eab3c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0906c89f6dc04469c3c9f2003fc8f4c9 = $(`<div id="html_0906c89f6dc04469c3c9f2003fc8f4c9" style="width: 100.0%; height: 100.0%;"><b>Liard - Amiral Mouchez</b><br>Statut : DEFICIT<br>Balance : -11 vélos</div>`)[0];
+                popup_dc3ba79aad9be607952fa8d566eab3c5.setContent(html_0906c89f6dc04469c3c9f2003fc8f4c9);
+            
+        
+
+        circle_marker_8e4fbc66ece93da217cd8d362cc89e7f.bindPopup(popup_dc3ba79aad9be607952fa8d566eab3c5)
+        ;
+
+        
+    
+    
+            circle_marker_8e4fbc66ece93da217cd8d362cc89e7f.bindTooltip(
+                `<div>
+                     Liard - Amiral Mouchez
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c4b2e2b10117a6e8877adc34cb85254d = L.circleMarker(
+                [48.769626617432, 2.4717841148376],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.702702702702703, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_f8614a7ca784c3e5c5133e5d0a599a7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f0c396a53e1dd71dbcd7a4bedbaa999 = $(`<div id="html_8f0c396a53e1dd71dbcd7a4bedbaa999" style="width: 100.0%; height: 100.0%;"><b>Sarrazins - Saussure</b><br>Statut : SURPLUS<br>Balance : 5 vélos</div>`)[0];
+                popup_f8614a7ca784c3e5c5133e5d0a599a7d.setContent(html_8f0c396a53e1dd71dbcd7a4bedbaa999);
+            
+        
+
+        circle_marker_c4b2e2b10117a6e8877adc34cb85254d.bindPopup(popup_f8614a7ca784c3e5c5133e5d0a599a7d)
+        ;
+
+        
+    
+    
+            circle_marker_c4b2e2b10117a6e8877adc34cb85254d.bindTooltip(
+                `<div>
+                     Sarrazins - Saussure
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7b03e1dcfe79248c1a5c0b278a3efea3 = L.circleMarker(
+                [48.88949630486821, 2.333393658804396],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.243243243243244, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_56906046a224822921c0c948789f7844 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ffeeb4c0ec3fa51acf2011f8e7239ab = $(`<div id="html_7ffeeb4c0ec3fa51acf2011f8e7239ab" style="width: 100.0%; height: 100.0%;"><b>Félix Ziem - Armand Gauthier</b><br>Statut : DEFICIT<br>Balance : -6 vélos</div>`)[0];
+                popup_56906046a224822921c0c948789f7844.setContent(html_7ffeeb4c0ec3fa51acf2011f8e7239ab);
+            
+        
+
+        circle_marker_7b03e1dcfe79248c1a5c0b278a3efea3.bindPopup(popup_56906046a224822921c0c948789f7844)
+        ;
+
+        
+    
+    
+            circle_marker_7b03e1dcfe79248c1a5c0b278a3efea3.bindTooltip(
+                `<div>
+                     Félix Ziem - Armand Gauthier
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c896ae9211bb564268eb3dbf5ad569dc = L.circleMarker(
+                [48.78448485079149, 2.35908430069685],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.702702702702703, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_aa604d4f76b9eb24e70189d60dbd5f3d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c25247f033c31729e324d2a77f6355f9 = $(`<div id="html_c25247f033c31729e324d2a77f6355f9" style="width: 100.0%; height: 100.0%;"><b>Youri Gagarine - Karl Marx</b><br>Statut : DEFICIT<br>Balance : -5 vélos</div>`)[0];
+                popup_aa604d4f76b9eb24e70189d60dbd5f3d.setContent(html_c25247f033c31729e324d2a77f6355f9);
+            
+        
+
+        circle_marker_c896ae9211bb564268eb3dbf5ad569dc.bindPopup(popup_aa604d4f76b9eb24e70189d60dbd5f3d)
+        ;
+
+        
+    
+    
+            circle_marker_c896ae9211bb564268eb3dbf5ad569dc.bindTooltip(
+                `<div>
+                     Youri Gagarine - Karl Marx
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8eeff383381456556d22d136383953b8 = L.circleMarker(
+                [48.778192750803, 2.3963020229163],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.621621621621622, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_c993cf35052a4905d09084d09a76fae3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ecb53258e9ba050ba8ace59f9f0e5691 = $(`<div id="html_ecb53258e9ba050ba8ace59f9f0e5691" style="width: 100.0%; height: 100.0%;"><b>Rouget de L'isle - Watteau</b><br>Statut : DEFICIT<br>Balance : -3 vélos</div>`)[0];
+                popup_c993cf35052a4905d09084d09a76fae3.setContent(html_ecb53258e9ba050ba8ace59f9f0e5691);
+            
+        
+
+        circle_marker_8eeff383381456556d22d136383953b8.bindPopup(popup_c993cf35052a4905d09084d09a76fae3)
+        ;
+
+        
+    
+    
+            circle_marker_8eeff383381456556d22d136383953b8.bindTooltip(
+                `<div>
+                     Rouget de L'isle - Watteau
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dbd68791c53f6a985680c61faa120328 = L.circleMarker(
+                [48.8468428626593, 2.452062070369721],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.162162162162162, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_6885d183b6f534729eecda1f411708a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b70269c0d289405c8cd7aed581a2e0af = $(`<div id="html_b70269c0d289405c8cd7aed581a2e0af" style="width: 100.0%; height: 100.0%;"><b>Place Jean-Spire-Lemaître</b><br>Statut : DEFICIT<br>Balance : -4 vélos</div>`)[0];
+                popup_6885d183b6f534729eecda1f411708a4.setContent(html_b70269c0d289405c8cd7aed581a2e0af);
+            
+        
+
+        circle_marker_dbd68791c53f6a985680c61faa120328.bindPopup(popup_6885d183b6f534729eecda1f411708a4)
+        ;
+
+        
+    
+    
+            circle_marker_dbd68791c53f6a985680c61faa120328.bindTooltip(
+                `<div>
+                     Place Jean-Spire-Lemaître
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f51ad09da90cac173f9715ac912aa015 = L.circleMarker(
+                [48.87759897050706, 2.348463758826256],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.621621621621622, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_25d257a647f8753c36194a0ac33720b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_201e124902dfb38c9f5a611752a41f74 = $(`<div id="html_201e124902dfb38c9f5a611752a41f74" style="width: 100.0%; height: 100.0%;"><b>Bellefond - Poissonnière</b><br>Statut : DEFICIT<br>Balance : -3 vélos</div>`)[0];
+                popup_25d257a647f8753c36194a0ac33720b6.setContent(html_201e124902dfb38c9f5a611752a41f74);
+            
+        
+
+        circle_marker_f51ad09da90cac173f9715ac912aa015.bindPopup(popup_25d257a647f8753c36194a0ac33720b6)
+        ;
+
+        
+    
+    
+            circle_marker_f51ad09da90cac173f9715ac912aa015.bindTooltip(
+                `<div>
+                     Bellefond - Poissonnière
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f31d8f138fe55f92f40dd17d7fdc7a3a = L.circleMarker(
+                [48.87320440102894, 2.323658830743138],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.864864864864865, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_99f39763b18cca08ab71f64e363dc47b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f01af6abebc16fec688d9dcc3d020bf = $(`<div id="html_2f01af6abebc16fec688d9dcc3d020bf" style="width: 100.0%; height: 100.0%;"><b>Square Louis XVI</b><br>Statut : DEFICIT<br>Balance : -9 vélos</div>`)[0];
+                popup_99f39763b18cca08ab71f64e363dc47b.setContent(html_2f01af6abebc16fec688d9dcc3d020bf);
+            
+        
+
+        circle_marker_f31d8f138fe55f92f40dd17d7fdc7a3a.bindPopup(popup_99f39763b18cca08ab71f64e363dc47b)
+        ;
+
+        
+    
+    
+            circle_marker_f31d8f138fe55f92f40dd17d7fdc7a3a.bindTooltip(
+                `<div>
+                     Square Louis XVI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5425e07ee9be1c7e3269b6de94ab7160 = L.circleMarker(
+                [48.8761373390584, 2.3680844979417],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.783783783783784, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_c43f2acf5c81ab3d13a13991e50e7889 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b56b1b60249487aba085c7779d67dad8 = $(`<div id="html_b56b1b60249487aba085c7779d67dad8" style="width: 100.0%; height: 100.0%;"><b>Granges aux Belles</b><br>Statut : DEFICIT<br>Balance : -7 vélos</div>`)[0];
+                popup_c43f2acf5c81ab3d13a13991e50e7889.setContent(html_b56b1b60249487aba085c7779d67dad8);
+            
+        
+
+        circle_marker_5425e07ee9be1c7e3269b6de94ab7160.bindPopup(popup_c43f2acf5c81ab3d13a13991e50e7889)
+        ;
+
+        
+    
+    
+            circle_marker_5425e07ee9be1c7e3269b6de94ab7160.bindTooltip(
+                `<div>
+                     Granges aux Belles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7c00fd44c0bcb9c541e932719a4f8c01 = L.circleMarker(
+                [48.875642647477, 2.3594588041306],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.18918918918919, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_bde8e9a53d6a2637df043048b9997b00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa0173555d3fa56ee24cff06ccf8854d = $(`<div id="html_aa0173555d3fa56ee24cff06ccf8854d" style="width: 100.0%; height: 100.0%;"><b>Gare de l'Est - Faubourg-Saint-Martin</b><br>Statut : DEFICIT<br>Balance : -17 vélos</div>`)[0];
+                popup_bde8e9a53d6a2637df043048b9997b00.setContent(html_aa0173555d3fa56ee24cff06ccf8854d);
+            
+        
+
+        circle_marker_7c00fd44c0bcb9c541e932719a4f8c01.bindPopup(popup_bde8e9a53d6a2637df043048b9997b00)
+        ;
+
+        
+    
+    
+            circle_marker_7c00fd44c0bcb9c541e932719a4f8c01.bindTooltip(
+                `<div>
+                     Gare de l'Est - Faubourg-Saint-Martin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f316aeb3830936320d800563ec552df2 = L.circleMarker(
+                [48.8351212784276, 2.385534569621086],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.945945945945947, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_31b8373463ee334247a4de3a4f450c56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_95b4b6a4c338a6ebb014c7eec2971f2c = $(`<div id="html_95b4b6a4c338a6ebb014c7eec2971f2c" style="width: 100.0%; height: 100.0%;"><b>Gabriel Lamé</b><br>Statut : SURPLUS<br>Balance : 11 vélos</div>`)[0];
+                popup_31b8373463ee334247a4de3a4f450c56.setContent(html_95b4b6a4c338a6ebb014c7eec2971f2c);
+            
+        
+
+        circle_marker_f316aeb3830936320d800563ec552df2.bindPopup(popup_31b8373463ee334247a4de3a4f450c56)
+        ;
+
+        
+    
+    
+            circle_marker_f316aeb3830936320d800563ec552df2.bindTooltip(
+                `<div>
+                     Gabriel Lamé
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2aa4490279b7f1c6aaaf818589eba9f7 = L.circleMarker(
+                [48.857058739111, 2.3417982839439],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.702702702702703, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_313cea999dd205ba9407e5126de9d27b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc2eb6bddd4cbe03c9d2678cf7c26c97 = $(`<div id="html_dc2eb6bddd4cbe03c9d2678cf7c26c97" style="width: 100.0%; height: 100.0%;"><b>Quai de l'Horloge - Pont Neuf</b><br>Statut : DEFICIT<br>Balance : -5 vélos</div>`)[0];
+                popup_313cea999dd205ba9407e5126de9d27b.setContent(html_dc2eb6bddd4cbe03c9d2678cf7c26c97);
+            
+        
+
+        circle_marker_2aa4490279b7f1c6aaaf818589eba9f7.bindPopup(popup_313cea999dd205ba9407e5126de9d27b)
+        ;
+
+        
+    
+    
+            circle_marker_2aa4490279b7f1c6aaaf818589eba9f7.bindTooltip(
+                `<div>
+                     Quai de l'Horloge - Pont Neuf
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aefef64f2950b417a004be7720c0ec43 = L.circleMarker(
+                [48.8462904, 2.3521495],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.783783783783784, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_f1b6c509089b1548d0a207ce2d7be130 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_45a948a715c454baaebd8d1ac089e011 = $(`<div id="html_45a948a715c454baaebd8d1ac089e011" style="width: 100.0%; height: 100.0%;"><b>Boulangers - Cardinal Lemoine</b><br>Statut : DEFICIT<br>Balance : -7 vélos</div>`)[0];
+                popup_f1b6c509089b1548d0a207ce2d7be130.setContent(html_45a948a715c454baaebd8d1ac089e011);
+            
+        
+
+        circle_marker_aefef64f2950b417a004be7720c0ec43.bindPopup(popup_f1b6c509089b1548d0a207ce2d7be130)
+        ;
+
+        
+    
+    
+            circle_marker_aefef64f2950b417a004be7720c0ec43.bindTooltip(
+                `<div>
+                     Boulangers - Cardinal Lemoine
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7b117e87be26e8890fbfe34f1d9673f2 = L.circleMarker(
+                [48.816376985087, 2.2670380088932],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.945945945945947, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_a74588e4c7ef88dbaaeda82000ec4a56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e77d04f7a19446356fb857b4e0623822 = $(`<div id="html_e77d04f7a19446356fb857b4e0623822" style="width: 100.0%; height: 100.0%;"><b>Verger - Colonel Guichard</b><br>Statut : DEFICIT<br>Balance : -11 vélos</div>`)[0];
+                popup_a74588e4c7ef88dbaaeda82000ec4a56.setContent(html_e77d04f7a19446356fb857b4e0623822);
+            
+        
+
+        circle_marker_7b117e87be26e8890fbfe34f1d9673f2.bindPopup(popup_a74588e4c7ef88dbaaeda82000ec4a56)
+        ;
+
+        
+    
+    
+            circle_marker_7b117e87be26e8890fbfe34f1d9673f2.bindTooltip(
+                `<div>
+                     Verger - Colonel Guichard
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1277682dddc58603cd994ed7fc9b7fcb = L.circleMarker(
+                [48.88115023337061, 2.480436824262142],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.081081081081081, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_cd8112f14bcc0b4c719833ac159eb0eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8c4fe7d8ea963052710b2bc1291d3f2c = $(`<div id="html_8c4fe7d8ea963052710b2bc1291d3f2c" style="width: 100.0%; height: 100.0%;"><b>Gare Rosny-Bois-Perrier</b><br>Statut : NEUTRAL<br>Balance : -2 vélos</div>`)[0];
+                popup_cd8112f14bcc0b4c719833ac159eb0eb.setContent(html_8c4fe7d8ea963052710b2bc1291d3f2c);
+            
+        
+
+        circle_marker_1277682dddc58603cd994ed7fc9b7fcb.bindPopup(popup_cd8112f14bcc0b4c719833ac159eb0eb)
+        ;
+
+        
+    
+    
+            circle_marker_1277682dddc58603cd994ed7fc9b7fcb.bindTooltip(
+                `<div>
+                     Gare Rosny-Bois-Perrier
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_78c0dafe8bd82d63d36ef024e2eed27e = L.circleMarker(
+                [48.844730256132, 2.3419239448664],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.35135135135135, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_48e5856280cff9026e7dd6b5587f6637 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d89896807a381228902d3ca0f08a5113 = $(`<div id="html_d89896807a381228902d3ca0f08a5113" style="width: 100.0%; height: 100.0%;"><b>Gay Lussac - Saint-Jacques</b><br>Statut : DEFICIT<br>Balance : -21 vélos</div>`)[0];
+                popup_48e5856280cff9026e7dd6b5587f6637.setContent(html_d89896807a381228902d3ca0f08a5113);
+            
+        
+
+        circle_marker_78c0dafe8bd82d63d36ef024e2eed27e.bindPopup(popup_48e5856280cff9026e7dd6b5587f6637)
+        ;
+
+        
+    
+    
+            circle_marker_78c0dafe8bd82d63d36ef024e2eed27e.bindTooltip(
+                `<div>
+                     Gay Lussac - Saint-Jacques
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_73d41fe626909ddf44bb03c407f1a8a2 = L.circleMarker(
+                [48.883207841228, 2.3308449949029],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.945945945945947, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_efbf32bb02bf55ba67149c1e465f0aa6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc548ebd56e492d2a5b75ddd5471a62d = $(`<div id="html_cc548ebd56e492d2a5b75ddd5471a62d" style="width: 100.0%; height: 100.0%;"><b>Douai - Bruxelles</b><br>Statut : DEFICIT<br>Balance : -11 vélos</div>`)[0];
+                popup_efbf32bb02bf55ba67149c1e465f0aa6.setContent(html_cc548ebd56e492d2a5b75ddd5471a62d);
+            
+        
+
+        circle_marker_73d41fe626909ddf44bb03c407f1a8a2.bindPopup(popup_efbf32bb02bf55ba67149c1e465f0aa6)
+        ;
+
+        
+    
+    
+            circle_marker_73d41fe626909ddf44bb03c407f1a8a2.bindTooltip(
+                `<div>
+                     Douai - Bruxelles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6f35878f5ba3dcf8c829b3eef7121ac9 = L.circleMarker(
+                [48.87219, 2.329423],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.567567567567568, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_5aa631bcb4cbb621d234f894ff035983 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52341ab005f7cedd8111b0d2eaa200cf = $(`<div id="html_52341ab005f7cedd8111b0d2eaa200cf" style="width: 100.0%; height: 100.0%;"><b>Boudreau - Auber</b><br>Statut : DEFICIT<br>Balance : -14 vélos</div>`)[0];
+                popup_5aa631bcb4cbb621d234f894ff035983.setContent(html_52341ab005f7cedd8111b0d2eaa200cf);
+            
+        
+
+        circle_marker_6f35878f5ba3dcf8c829b3eef7121ac9.bindPopup(popup_5aa631bcb4cbb621d234f894ff035983)
+        ;
+
+        
+    
+    
+            circle_marker_6f35878f5ba3dcf8c829b3eef7121ac9.bindTooltip(
+                `<div>
+                     Boudreau - Auber
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_914665c686d8b55cebc252480f4369df = L.circleMarker(
+                [48.862923800596, 2.4155035614967],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.027027027027028, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_ffd21bed5f6a8fcf5f1a0b9c0cafc9c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_acc25dbefac9fc68cd01787b90e86205 = $(`<div id="html_acc25dbefac9fc68cd01787b90e86205" style="width: 100.0%; height: 100.0%;"><b>Château - République</b><br>Statut : DEFICIT<br>Balance : -13 vélos</div>`)[0];
+                popup_ffd21bed5f6a8fcf5f1a0b9c0cafc9c2.setContent(html_acc25dbefac9fc68cd01787b90e86205);
+            
+        
+
+        circle_marker_914665c686d8b55cebc252480f4369df.bindPopup(popup_ffd21bed5f6a8fcf5f1a0b9c0cafc9c2)
+        ;
+
+        
+    
+    
+            circle_marker_914665c686d8b55cebc252480f4369df.bindTooltip(
+                `<div>
+                     Château - République
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d1fe7820c5a6da23ade382d2459d5c4d = L.circleMarker(
+                [48.88917613743794, 2.3833653330802917],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.324324324324325, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_0da5e93272de30ebcb1ac90b67b3a7ef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66ebdd47939a616ff2e97df5e256a661 = $(`<div id="html_66ebdd47939a616ff2e97df5e256a661" style="width: 100.0%; height: 100.0%;"><b>Thionville - Ourcq</b><br>Statut : SURPLUS<br>Balance : 8 vélos</div>`)[0];
+                popup_0da5e93272de30ebcb1ac90b67b3a7ef.setContent(html_66ebdd47939a616ff2e97df5e256a661);
+            
+        
+
+        circle_marker_d1fe7820c5a6da23ade382d2459d5c4d.bindPopup(popup_0da5e93272de30ebcb1ac90b67b3a7ef)
+        ;
+
+        
+    
+    
+            circle_marker_d1fe7820c5a6da23ade382d2459d5c4d.bindTooltip(
+                `<div>
+                     Thionville - Ourcq
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_95b122769345445789f5cc1ec91d0489 = L.circleMarker(
+                [48.918648659556, 2.281411215663],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.243243243243244, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_09d08c6ba51a2d4c97dbabfbe6c3248a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6dd26f026b70fbbb77a87f5c0ca9e36 = $(`<div id="html_e6dd26f026b70fbbb77a87f5c0ca9e36" style="width: 100.0%; height: 100.0%;"><b>Argenteuil - Voltaire</b><br>Statut : SURPLUS<br>Balance : 6 vélos</div>`)[0];
+                popup_09d08c6ba51a2d4c97dbabfbe6c3248a.setContent(html_e6dd26f026b70fbbb77a87f5c0ca9e36);
+            
+        
+
+        circle_marker_95b122769345445789f5cc1ec91d0489.bindPopup(popup_09d08c6ba51a2d4c97dbabfbe6c3248a)
+        ;
+
+        
+    
+    
+            circle_marker_95b122769345445789f5cc1ec91d0489.bindTooltip(
+                `<div>
+                     Argenteuil - Voltaire
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_49f11191d700d3b8e94a31d7cbab77d2 = L.circleMarker(
+                [48.845515089794, 2.3726498446286],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.35135135135135, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_c14626795698f9cce9c275a5d97883b1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6730e760fc8b6c0543cb6e51750a2067 = $(`<div id="html_6730e760fc8b6c0543cb6e51750a2067" style="width: 100.0%; height: 100.0%;"><b>Gare de Lyon - Place Louis Armand</b><br>Statut : DEFICIT<br>Balance : -21 vélos</div>`)[0];
+                popup_c14626795698f9cce9c275a5d97883b1.setContent(html_6730e760fc8b6c0543cb6e51750a2067);
+            
+        
+
+        circle_marker_49f11191d700d3b8e94a31d7cbab77d2.bindPopup(popup_c14626795698f9cce9c275a5d97883b1)
+        ;
+
+        
+    
+    
+            circle_marker_49f11191d700d3b8e94a31d7cbab77d2.bindTooltip(
+                `<div>
+                     Gare de Lyon - Place Louis Armand
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8dc53be5ebcdc40708c73b8522985062 = L.circleMarker(
+                [48.946800700149, 2.2380727982588],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.108108108108109, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_b928621135aa0011f93284eec09b3efd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_15d38ceec51ed9cb94647c7423fe8d83 = $(`<div id="html_15d38ceec51ed9cb94647c7423fe8d83" style="width: 100.0%; height: 100.0%;"><b>Lieutenant Colonel Prudhon - Repos</b><br>Statut : DEFICIT<br>Balance : -15 vélos</div>`)[0];
+                popup_b928621135aa0011f93284eec09b3efd.setContent(html_15d38ceec51ed9cb94647c7423fe8d83);
+            
+        
+
+        circle_marker_8dc53be5ebcdc40708c73b8522985062.bindPopup(popup_b928621135aa0011f93284eec09b3efd)
+        ;
+
+        
+    
+    
+            circle_marker_8dc53be5ebcdc40708c73b8522985062.bindTooltip(
+                `<div>
+                     Lieutenant Colonel Prudhon - Repos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9f2be3a2cb005e2e119d0d42690a6d18 = L.circleMarker(
+                [48.89577046284005, 2.223908342421055],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.486486486486488, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_df1f0b87b43528e9e5828667391c9236 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91d534b050b626e0b297f554580bfb1e = $(`<div id="html_91d534b050b626e0b297f554580bfb1e" style="width: 100.0%; height: 100.0%;"><b>Pesaro - Préfecture</b><br>Statut : DEFICIT<br>Balance : -12 vélos</div>`)[0];
+                popup_df1f0b87b43528e9e5828667391c9236.setContent(html_91d534b050b626e0b297f554580bfb1e);
+            
+        
+
+        circle_marker_9f2be3a2cb005e2e119d0d42690a6d18.bindPopup(popup_df1f0b87b43528e9e5828667391c9236)
+        ;
+
+        
+    
+    
+            circle_marker_9f2be3a2cb005e2e119d0d42690a6d18.bindTooltip(
+                `<div>
+                     Pesaro - Préfecture
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5c9189f09ea2c666ef607b8d5e29bd0d = L.circleMarker(
+                [48.8554439, 2.2704418],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.324324324324325, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_b0d4eae3c3392c7674d9de7dbc6308d3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_308ca4203de820beda2b048af26a2d1d = $(`<div id="html_308ca4203de820beda2b048af26a2d1d" style="width: 100.0%; height: 100.0%;"><b>Ranelagh - Mozart</b><br>Statut : DEFICIT<br>Balance : -8 vélos</div>`)[0];
+                popup_b0d4eae3c3392c7674d9de7dbc6308d3.setContent(html_308ca4203de820beda2b048af26a2d1d);
+            
+        
+
+        circle_marker_5c9189f09ea2c666ef607b8d5e29bd0d.bindPopup(popup_b0d4eae3c3392c7674d9de7dbc6308d3)
+        ;
+
+        
+    
+    
+            circle_marker_5c9189f09ea2c666ef607b8d5e29bd0d.bindTooltip(
+                `<div>
+                     Ranelagh - Mozart
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_00605068c5cc1bb18278a4ceddbe25d9 = L.circleMarker(
+                [48.929867194519, 2.2836696356535],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.783783783783784, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_6e8ff3c63a6480433eff7107647df15d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_90607b560c211fa1260febdc74d768ab = $(`<div id="html_90607b560c211fa1260febdc74d768ab" style="width: 100.0%; height: 100.0%;"><b>Redoute - Les Courtilles</b><br>Statut : DEFICIT<br>Balance : -7 vélos</div>`)[0];
+                popup_6e8ff3c63a6480433eff7107647df15d.setContent(html_90607b560c211fa1260febdc74d768ab);
+            
+        
+
+        circle_marker_00605068c5cc1bb18278a4ceddbe25d9.bindPopup(popup_6e8ff3c63a6480433eff7107647df15d)
+        ;
+
+        
+    
+    
+            circle_marker_00605068c5cc1bb18278a4ceddbe25d9.bindTooltip(
+                `<div>
+                     Redoute - Les Courtilles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_484bba4946239c494a941b41752f80bb = L.circleMarker(
+                [48.88022154052015, 2.2854680567979813],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.81081081081081, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_cb459db0cc174fd2a72e43465e75f0f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ef35c06548636f332228fb0b4528c9e6 = $(`<div id="html_ef35c06548636f332228fb0b4528c9e6" style="width: 100.0%; height: 100.0%;"><b>Belidor - Gouvion-Saint-Cyr</b><br>Statut : DEFICIT<br>Balance : -20 vélos</div>`)[0];
+                popup_cb459db0cc174fd2a72e43465e75f0f1.setContent(html_ef35c06548636f332228fb0b4528c9e6);
+            
+        
+
+        circle_marker_484bba4946239c494a941b41752f80bb.bindPopup(popup_cb459db0cc174fd2a72e43465e75f0f1)
+        ;
+
+        
+    
+    
+            circle_marker_484bba4946239c494a941b41752f80bb.bindTooltip(
+                `<div>
+                     Belidor - Gouvion-Saint-Cyr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_49b2c22d04a5d1ff00d06434a61f35b4 = L.circleMarker(
+                [48.88192765861766, 2.392586767673493],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.18918918918919, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_bf25580229e372ce95b6cd8265e9a21e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_260b1b49760de6fc810f575f806dd8d5 = $(`<div id="html_260b1b49760de6fc810f575f806dd8d5" style="width: 100.0%; height: 100.0%;"><b>Place de Rhin et Danube</b><br>Statut : DEFICIT<br>Balance : -17 vélos</div>`)[0];
+                popup_bf25580229e372ce95b6cd8265e9a21e.setContent(html_260b1b49760de6fc810f575f806dd8d5);
+            
+        
+
+        circle_marker_49b2c22d04a5d1ff00d06434a61f35b4.bindPopup(popup_bf25580229e372ce95b6cd8265e9a21e)
+        ;
+
+        
+    
+    
+            circle_marker_49b2c22d04a5d1ff00d06434a61f35b4.bindTooltip(
+                `<div>
+                     Place de Rhin et Danube
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c8ef021d38893d724b036622eaefd363 = L.circleMarker(
+                [48.80889533774377, 2.5382421165704727],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.324324324324325, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_277066746509ddd27b9787983700e540 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_612e12c0530d6aa68bcc2eb8d0a5e056 = $(`<div id="html_612e12c0530d6aa68bcc2eb8d0a5e056" style="width: 100.0%; height: 100.0%;"><b>11 Novembre 1918 - 8 Mai 1945</b><br>Statut : DEFICIT<br>Balance : -8 vélos</div>`)[0];
+                popup_277066746509ddd27b9787983700e540.setContent(html_612e12c0530d6aa68bcc2eb8d0a5e056);
+            
+        
+
+        circle_marker_c8ef021d38893d724b036622eaefd363.bindPopup(popup_277066746509ddd27b9787983700e540)
+        ;
+
+        
+    
+    
+            circle_marker_c8ef021d38893d724b036622eaefd363.bindTooltip(
+                `<div>
+                     11 Novembre 1918 - 8 Mai 1945
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5c2750a6b826549d68242aa1dd459307 = L.circleMarker(
+                [48.83761417037952, 2.397253782195704],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.18918918918919, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_916de944b421cb1c844a051528fb753f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a305cfe3853255aa1157a3dc1cbef1a9 = $(`<div id="html_a305cfe3853255aa1157a3dc1cbef1a9" style="width: 100.0%; height: 100.0%;"><b>Claude Decaen - Cannebière</b><br>Statut : DEFICIT<br>Balance : -17 vélos</div>`)[0];
+                popup_916de944b421cb1c844a051528fb753f.setContent(html_a305cfe3853255aa1157a3dc1cbef1a9);
+            
+        
+
+        circle_marker_5c2750a6b826549d68242aa1dd459307.bindPopup(popup_916de944b421cb1c844a051528fb753f)
+        ;
+
+        
+    
+    
+            circle_marker_5c2750a6b826549d68242aa1dd459307.bindTooltip(
+                `<div>
+                     Claude Decaen - Cannebière
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8edd132856857997856754476433e848 = L.circleMarker(
+                [48.874746047357135, 2.3082953318953514],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.135135135135137, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_50044837a86b995ff5728a119929aada = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04b7015e15852607b62ac34249e9a945 = $(`<div id="html_04b7015e15852607b62ac34249e9a945" style="width: 100.0%; height: 100.0%;"><b>Berri - Haussmann</b><br>Statut : DEFICIT<br>Balance : -28 vélos</div>`)[0];
+                popup_50044837a86b995ff5728a119929aada.setContent(html_04b7015e15852607b62ac34249e9a945);
+            
+        
+
+        circle_marker_8edd132856857997856754476433e848.bindPopup(popup_50044837a86b995ff5728a119929aada)
+        ;
+
+        
+    
+    
+            circle_marker_8edd132856857997856754476433e848.bindTooltip(
+                `<div>
+                     Berri - Haussmann
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_348d7dcc7416e7b772509da0c9243813 = L.circleMarker(
+                [48.893923963057865, 2.39790290594101],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.35135135135135, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_c45c00260386cb9b8e95616e42c23bd1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_99eba97454b16a433dee4b13deea8c1b = $(`<div id="html_99eba97454b16a433dee4b13deea8c1b" style="width: 100.0%; height: 100.0%;"><b>Delphine Seyrig - Général Leclerc</b><br>Statut : DEFICIT<br>Balance : -21 vélos</div>`)[0];
+                popup_c45c00260386cb9b8e95616e42c23bd1.setContent(html_99eba97454b16a433dee4b13deea8c1b);
+            
+        
+
+        circle_marker_348d7dcc7416e7b772509da0c9243813.bindPopup(popup_c45c00260386cb9b8e95616e42c23bd1)
+        ;
+
+        
+    
+    
+            circle_marker_348d7dcc7416e7b772509da0c9243813.bindTooltip(
+                `<div>
+                     Delphine Seyrig - Général Leclerc
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9dcc1dfb5fe91f1cd4ecf1b5acd8f78f = L.circleMarker(
+                [48.870948218595, 2.3612049221992],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.702702702702703, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_ad732df42de4bdf3f1b065b6ec962ba0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8c7668221b459a0d1fe14e0541d8fc71 = $(`<div id="html_8c7668221b459a0d1fe14e0541d8fc71" style="width: 100.0%; height: 100.0%;"><b>Place Jacques Bonsergent</b><br>Statut : SURPLUS<br>Balance : 5 vélos</div>`)[0];
+                popup_ad732df42de4bdf3f1b065b6ec962ba0.setContent(html_8c7668221b459a0d1fe14e0541d8fc71);
+            
+        
+
+        circle_marker_9dcc1dfb5fe91f1cd4ecf1b5acd8f78f.bindPopup(popup_ad732df42de4bdf3f1b065b6ec962ba0)
+        ;
+
+        
+    
+    
+            circle_marker_9dcc1dfb5fe91f1cd4ecf1b5acd8f78f.bindTooltip(
+                `<div>
+                     Place Jacques Bonsergent
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1833a4d25d611c8758b7995a07e42b7c = L.circleMarker(
+                [48.8847601, 2.3534657],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.27027027027027, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_05f8115c72b2199df6bac9b0b4581b7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_61e44c947d6ec9e200f15f3cd350bbbe = $(`<div id="html_61e44c947d6ec9e200f15f3cd350bbbe" style="width: 100.0%; height: 100.0%;"><b>Chartres - La Charbonnière</b><br>Statut : DEFICIT<br>Balance : -19 vélos</div>`)[0];
+                popup_05f8115c72b2199df6bac9b0b4581b7b.setContent(html_61e44c947d6ec9e200f15f3cd350bbbe);
+            
+        
+
+        circle_marker_1833a4d25d611c8758b7995a07e42b7c.bindPopup(popup_05f8115c72b2199df6bac9b0b4581b7b)
+        ;
+
+        
+    
+    
+            circle_marker_1833a4d25d611c8758b7995a07e42b7c.bindTooltip(
+                `<div>
+                     Chartres - La Charbonnière
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e8e5566f69abbca10c863e7f393c4fc7 = L.circleMarker(
+                [48.84479928858768, 2.329337755887181],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.324324324324325, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_a44d887340e71545503b5403b0e68181 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b542c96d90dc008d582077ecbd9076d3 = $(`<div id="html_b542c96d90dc008d582077ecbd9076d3" style="width: 100.0%; height: 100.0%;"><b>Notre-Dame-des-Champs - Stanislas</b><br>Statut : DEFICIT<br>Balance : -8 vélos</div>`)[0];
+                popup_a44d887340e71545503b5403b0e68181.setContent(html_b542c96d90dc008d582077ecbd9076d3);
+            
+        
+
+        circle_marker_e8e5566f69abbca10c863e7f393c4fc7.bindPopup(popup_a44d887340e71545503b5403b0e68181)
+        ;
+
+        
+    
+    
+            circle_marker_e8e5566f69abbca10c863e7f393c4fc7.bindTooltip(
+                `<div>
+                     Notre-Dame-des-Champs - Stanislas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2f32cb4f04a90253071f76ffae40c412 = L.circleMarker(
+                [48.8795431, 2.3264628],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.243243243243244, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_9b9b76aee49bc4c1210276d6396ce631 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e791aea0dfbc6d392c1a1950250105a6 = $(`<div id="html_e791aea0dfbc6d392c1a1950250105a6" style="width: 100.0%; height: 100.0%;"><b>Liège - Moscou</b><br>Statut : DEFICIT<br>Balance : -6 vélos</div>`)[0];
+                popup_9b9b76aee49bc4c1210276d6396ce631.setContent(html_e791aea0dfbc6d392c1a1950250105a6);
+            
+        
+
+        circle_marker_2f32cb4f04a90253071f76ffae40c412.bindPopup(popup_9b9b76aee49bc4c1210276d6396ce631)
+        ;
+
+        
+    
+    
+            circle_marker_2f32cb4f04a90253071f76ffae40c412.bindTooltip(
+                `<div>
+                     Liège - Moscou
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6942af7c9b27e0e99e30237d3b649e7c = L.circleMarker(
+                [48.86131452758348, 2.440614402294159],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.081081081081081, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_42aef50fd6ff4e3081c26ccc6e33a175 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8f60292d98f3b64f41b4c74d7d6f199 = $(`<div id="html_e8f60292d98f3b64f41b4c74d7d6f199" style="width: 100.0%; height: 100.0%;"><b>Mairie de Montreuil</b><br>Statut : NEUTRAL<br>Balance : 2 vélos</div>`)[0];
+                popup_42aef50fd6ff4e3081c26ccc6e33a175.setContent(html_e8f60292d98f3b64f41b4c74d7d6f199);
+            
+        
+
+        circle_marker_6942af7c9b27e0e99e30237d3b649e7c.bindPopup(popup_42aef50fd6ff4e3081c26ccc6e33a175)
+        ;
+
+        
+    
+    
+            circle_marker_6942af7c9b27e0e99e30237d3b649e7c.bindTooltip(
+                `<div>
+                     Mairie de Montreuil
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d561982c7903db3ef0325253552c0e7f = L.circleMarker(
+                [48.764615483395254, 2.4071189761161804],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.864864864864865, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_b7971eede0c3a224859b278a8958352f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d44e6254255f84fdcfd3b76832fddbb6 = $(`<div id="html_d44e6254255f84fdcfd3b76832fddbb6" style="width: 100.0%; height: 100.0%;"><b>Rouget de Lisle</b><br>Statut : DEFICIT<br>Balance : -9 vélos</div>`)[0];
+                popup_b7971eede0c3a224859b278a8958352f.setContent(html_d44e6254255f84fdcfd3b76832fddbb6);
+            
+        
+
+        circle_marker_d561982c7903db3ef0325253552c0e7f.bindPopup(popup_b7971eede0c3a224859b278a8958352f)
+        ;
+
+        
+    
+    
+            circle_marker_d561982c7903db3ef0325253552c0e7f.bindTooltip(
+                `<div>
+                     Rouget de Lisle
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5e11a92b5ccb8896c881e8aaec7ac0e3 = L.circleMarker(
+                [48.875034655883944, 2.359801238597928],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.864864864864865, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_780c4b255330a9b29dc8a7aa25315583 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3bb2dcff799cdacdb8eef02cd573549d = $(`<div id="html_3bb2dcff799cdacdb8eef02cd573549d" style="width: 100.0%; height: 100.0%;"><b>Récollets - Square Villemin</b><br>Statut : DEFICIT<br>Balance : -9 vélos</div>`)[0];
+                popup_780c4b255330a9b29dc8a7aa25315583.setContent(html_3bb2dcff799cdacdb8eef02cd573549d);
+            
+        
+
+        circle_marker_5e11a92b5ccb8896c881e8aaec7ac0e3.bindPopup(popup_780c4b255330a9b29dc8a7aa25315583)
+        ;
+
+        
+    
+    
+            circle_marker_5e11a92b5ccb8896c881e8aaec7ac0e3.bindTooltip(
+                `<div>
+                     Récollets - Square Villemin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1fc6a59d83a6fb03423112706624dc48 = L.circleMarker(
+                [48.8687591, 2.4329931],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.621621621621622, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_3cd25b073140df9144d61c18c6e4306a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62508641ab08b93c1e53f0b0ce10c2d7 = $(`<div id="html_62508641ab08b93c1e53f0b0ce10c2d7" style="width: 100.0%; height: 100.0%;"><b>Place Du Général De Gaulle</b><br>Statut : DEFICIT<br>Balance : -3 vélos</div>`)[0];
+                popup_3cd25b073140df9144d61c18c6e4306a.setContent(html_62508641ab08b93c1e53f0b0ce10c2d7);
+            
+        
+
+        circle_marker_1fc6a59d83a6fb03423112706624dc48.bindPopup(popup_3cd25b073140df9144d61c18c6e4306a)
+        ;
+
+        
+    
+    
+            circle_marker_1fc6a59d83a6fb03423112706624dc48.bindTooltip(
+                `<div>
+                     Place Du Général De Gaulle
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ea1316a7444f10d6221a95a00125a81a = L.circleMarker(
+                [48.83649602312711, 2.479562651149885],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.18918918918919, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_2f9a4ad43a05103675eecd6c9c183181 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33e0e075948582683d4725c6b3e30f70 = $(`<div id="html_33e0e075948582683d4725c6b3e30f70" style="width: 100.0%; height: 100.0%;"><b>Charles de Gaulle - Beauté</b><br>Statut : DEFICIT<br>Balance : -17 vélos</div>`)[0];
+                popup_2f9a4ad43a05103675eecd6c9c183181.setContent(html_33e0e075948582683d4725c6b3e30f70);
+            
+        
+
+        circle_marker_ea1316a7444f10d6221a95a00125a81a.bindPopup(popup_2f9a4ad43a05103675eecd6c9c183181)
+        ;
+
+        
+    
+    
+            circle_marker_ea1316a7444f10d6221a95a00125a81a.bindTooltip(
+                `<div>
+                     Charles de Gaulle - Beauté
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e7ecd66d0947835af8bc8a09dbdaca65 = L.circleMarker(
+                [48.821466904768, 2.3215785772007],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.135135135135137, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_b8d7707ebd6c13384ce7b310c99ac913 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34e96a77c8825587cd06bf0d2d310edf = $(`<div id="html_34e96a77c8825587cd06bf0d2d310edf" style="width: 100.0%; height: 100.0%;"><b>Cimetière de Montrouge</b><br>Statut : DEFICIT<br>Balance : -28 vélos</div>`)[0];
+                popup_b8d7707ebd6c13384ce7b310c99ac913.setContent(html_34e96a77c8825587cd06bf0d2d310edf);
+            
+        
+
+        circle_marker_e7ecd66d0947835af8bc8a09dbdaca65.bindPopup(popup_b8d7707ebd6c13384ce7b310c99ac913)
+        ;
+
+        
+    
+    
+            circle_marker_e7ecd66d0947835af8bc8a09dbdaca65.bindTooltip(
+                `<div>
+                     Cimetière de Montrouge
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a623d50a69392dc21df908ac8e0d94b1 = L.circleMarker(
+                [48.8927825, 2.3635598],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.405405405405405, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_9ad999dbcc3fbff9716263b39c6d5367 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ab4bfa3d4cd9c6a4d27935b50bf298e = $(`<div id="html_1ab4bfa3d4cd9c6a4d27935b50bf298e" style="width: 100.0%; height: 100.0%;"><b>Pajol - Place Herbert</b><br>Statut : DEFICIT<br>Balance : -10 vélos</div>`)[0];
+                popup_9ad999dbcc3fbff9716263b39c6d5367.setContent(html_1ab4bfa3d4cd9c6a4d27935b50bf298e);
+            
+        
+
+        circle_marker_a623d50a69392dc21df908ac8e0d94b1.bindPopup(popup_9ad999dbcc3fbff9716263b39c6d5367)
+        ;
+
+        
+    
+    
+            circle_marker_a623d50a69392dc21df908ac8e0d94b1.bindTooltip(
+                `<div>
+                     Pajol - Place Herbert
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8df92a4b5662d35120056905520e5ffa = L.circleMarker(
+                [48.81217465201, 2.3035024699104],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.027027027027028, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_3bc3d5f181d59af2b06a8d8bc012606a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_98236718c5fcf5211aa7bc42a1f413db = $(`<div id="html_98236718c5fcf5211aa7bc42a1f413db" style="width: 100.0%; height: 100.0%;"><b>Marne - Germain Dardan</b><br>Statut : DEFICIT<br>Balance : -13 vélos</div>`)[0];
+                popup_3bc3d5f181d59af2b06a8d8bc012606a.setContent(html_98236718c5fcf5211aa7bc42a1f413db);
+            
+        
+
+        circle_marker_8df92a4b5662d35120056905520e5ffa.bindPopup(popup_3bc3d5f181d59af2b06a8d8bc012606a)
+        ;
+
+        
+    
+    
+            circle_marker_8df92a4b5662d35120056905520e5ffa.bindTooltip(
+                `<div>
+                     Marne - Germain Dardan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_409d7f35cd9dcba4278d04530a410775 = L.circleMarker(
+                [48.87202880542, 2.3918598091484],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.81081081081081, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_8cdf85b597717a74a5b28dac96872389 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae4f2ff65cb7cc21fd52fddd6b60e162 = $(`<div id="html_ae4f2ff65cb7cc21fd52fddd6b60e162" style="width: 100.0%; height: 100.0%;"><b>Pyrénées - Emmery</b><br>Statut : DEFICIT<br>Balance : -20 vélos</div>`)[0];
+                popup_8cdf85b597717a74a5b28dac96872389.setContent(html_ae4f2ff65cb7cc21fd52fddd6b60e162);
+            
+        
+
+        circle_marker_409d7f35cd9dcba4278d04530a410775.bindPopup(popup_8cdf85b597717a74a5b28dac96872389)
+        ;
+
+        
+    
+    
+            circle_marker_409d7f35cd9dcba4278d04530a410775.bindTooltip(
+                `<div>
+                     Pyrénées - Emmery
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_91d60426eea1399252e654445720aa36 = L.circleMarker(
+                [48.8667175, 2.3692541],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.972972972972975, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_e59c76acc739e13805722a436325c0a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3dc3b01009fa72a90268c3a1fa838397 = $(`<div id="html_3dc3b01009fa72a90268c3a1fa838397" style="width: 100.0%; height: 100.0%;"><b>Richard Lenoir - Republique</b><br>Statut : DEFICIT<br>Balance : -24 vélos</div>`)[0];
+                popup_e59c76acc739e13805722a436325c0a6.setContent(html_3dc3b01009fa72a90268c3a1fa838397);
+            
+        
+
+        circle_marker_91d60426eea1399252e654445720aa36.bindPopup(popup_e59c76acc739e13805722a436325c0a6)
+        ;
+
+        
+    
+    
+            circle_marker_91d60426eea1399252e654445720aa36.bindTooltip(
+                `<div>
+                     Richard Lenoir - Republique
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a61ce2aa0e4ec8dbfd385caa13a3074a = L.circleMarker(
+                [48.837695319163, 2.2753742337227],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 22.2972972972973, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_75e1fc2079cf3409ba08960ea044cab7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c96c53345010deaf626795c0e9c99e33 = $(`<div id="html_c96c53345010deaf626795c0e9c99e33" style="width: 100.0%; height: 100.0%;"><b>Hôpital Européen Georges Pompidou</b><br>Statut : DEFICIT<br>Balance : -32 vélos</div>`)[0];
+                popup_75e1fc2079cf3409ba08960ea044cab7.setContent(html_c96c53345010deaf626795c0e9c99e33);
+            
+        
+
+        circle_marker_a61ce2aa0e4ec8dbfd385caa13a3074a.bindPopup(popup_75e1fc2079cf3409ba08960ea044cab7)
+        ;
+
+        
+    
+    
+            circle_marker_a61ce2aa0e4ec8dbfd385caa13a3074a.bindTooltip(
+                `<div>
+                     Hôpital Européen Georges Pompidou
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_54f7266b00d4134e565977098ebf0240 = L.circleMarker(
+                [48.875089888322, 2.3826304078102],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.405405405405405, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_c03fc5fe15c0f3347873e54859cd5236 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d20c910293859fe08ee706a1960af6e = $(`<div id="html_6d20c910293859fe08ee706a1960af6e" style="width: 100.0%; height: 100.0%;"><b>Square Simon Bolivar</b><br>Statut : DEFICIT<br>Balance : -10 vélos</div>`)[0];
+                popup_c03fc5fe15c0f3347873e54859cd5236.setContent(html_6d20c910293859fe08ee706a1960af6e);
+            
+        
+
+        circle_marker_54f7266b00d4134e565977098ebf0240.bindPopup(popup_c03fc5fe15c0f3347873e54859cd5236)
+        ;
+
+        
+    
+    
+            circle_marker_54f7266b00d4134e565977098ebf0240.bindTooltip(
+                `<div>
+                     Square Simon Bolivar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c215eb13bf8183486f15e31671d4650c = L.circleMarker(
+                [48.843949064031825, 2.415081394834419],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.783783783783784, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_f6d403e7bf458ffc6e42c1b04c2f7618 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5fa50c0b5e5c7bb1da11b9c0e38211d = $(`<div id="html_b5fa50c0b5e5c7bb1da11b9c0e38211d" style="width: 100.0%; height: 100.0%;"><b>Victor Hugo - Jeanne Jugan</b><br>Statut : DEFICIT<br>Balance : -7 vélos</div>`)[0];
+                popup_f6d403e7bf458ffc6e42c1b04c2f7618.setContent(html_b5fa50c0b5e5c7bb1da11b9c0e38211d);
+            
+        
+
+        circle_marker_c215eb13bf8183486f15e31671d4650c.bindPopup(popup_f6d403e7bf458ffc6e42c1b04c2f7618)
+        ;
+
+        
+    
+    
+            circle_marker_c215eb13bf8183486f15e31671d4650c.bindTooltip(
+                `<div>
+                     Victor Hugo - Jeanne Jugan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8ae285153fddc65953148b24cf52da75 = L.circleMarker(
+                [48.818144834008976, 2.271184623241425],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.783783783783784, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_780f64d8071e87a44782774c8f88f592 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f74a04c0c648329020f665749e3b9ed = $(`<div id="html_0f74a04c0c648329020f665749e3b9ed" style="width: 100.0%; height: 100.0%;"><b>Lucie Aubrac - Fort</b><br>Statut : DEFICIT<br>Balance : -7 vélos</div>`)[0];
+                popup_780f64d8071e87a44782774c8f88f592.setContent(html_0f74a04c0c648329020f665749e3b9ed);
+            
+        
+
+        circle_marker_8ae285153fddc65953148b24cf52da75.bindPopup(popup_780f64d8071e87a44782774c8f88f592)
+        ;
+
+        
+    
+    
+            circle_marker_8ae285153fddc65953148b24cf52da75.bindTooltip(
+                `<div>
+                     Lucie Aubrac - Fort
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0f54fd667757cf93bdafb2afb8b3072a = L.circleMarker(
+                [48.87590240712654, 2.322616316378116],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25.0, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_cc0368a72736134bf6ab34dd30ee7bdd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b66da81546067bf52c391d73f74d225 = $(`<div id="html_5b66da81546067bf52c391d73f74d225" style="width: 100.0%; height: 100.0%;"><b>Rocher - Laborde</b><br>Statut : DEFICIT<br>Balance : -37 vélos</div>`)[0];
+                popup_cc0368a72736134bf6ab34dd30ee7bdd.setContent(html_5b66da81546067bf52c391d73f74d225);
+            
+        
+
+        circle_marker_0f54fd667757cf93bdafb2afb8b3072a.bindPopup(popup_cc0368a72736134bf6ab34dd30ee7bdd)
+        ;
+
+        
+    
+    
+            circle_marker_0f54fd667757cf93bdafb2afb8b3072a.bindTooltip(
+                `<div>
+                     Rocher - Laborde
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c2e86f47950260844ada48e0008b714b = L.circleMarker(
+                [48.83796366147599, 2.2877392172813416],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.243243243243244, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_264f4bb9243c43674d25eec33161fecf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc8cc3b27069a3801750f40a88599fb4 = $(`<div id="html_dc8cc3b27069a3801750f40a88599fb4" style="width: 100.0%; height: 100.0%;"><b>Lecourbe - Jean Maridor</b><br>Statut : SURPLUS<br>Balance : 6 vélos</div>`)[0];
+                popup_264f4bb9243c43674d25eec33161fecf.setContent(html_dc8cc3b27069a3801750f40a88599fb4);
+            
+        
+
+        circle_marker_c2e86f47950260844ada48e0008b714b.bindPopup(popup_264f4bb9243c43674d25eec33161fecf)
+        ;
+
+        
+    
+    
+            circle_marker_c2e86f47950260844ada48e0008b714b.bindTooltip(
+                `<div>
+                     Lecourbe - Jean Maridor
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_96e76e8b059c588aab4409d1c587b39f = L.circleMarker(
+                [48.84993035512154, 2.294612042605877],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.783783783783784, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_74ca886565257b3618810cead3df924d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ceff50696b614624c92a256a0e726760 = $(`<div id="html_ceff50696b614624c92a256a0e726760" style="width: 100.0%; height: 100.0%;"><b>Grenelle - Violet</b><br>Statut : SURPLUS<br>Balance : 7 vélos</div>`)[0];
+                popup_74ca886565257b3618810cead3df924d.setContent(html_ceff50696b614624c92a256a0e726760);
+            
+        
+
+        circle_marker_96e76e8b059c588aab4409d1c587b39f.bindPopup(popup_74ca886565257b3618810cead3df924d)
+        ;
+
+        
+    
+    
+            circle_marker_96e76e8b059c588aab4409d1c587b39f.bindTooltip(
+                `<div>
+                     Grenelle - Violet
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f901bcde96f0eef3d90f0b5d888cc5c3 = L.circleMarker(
+                [48.88794016394694, 2.326124420314341],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.162162162162162, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_d155c28c016a0970f03ec4b816cc670a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc2bce63ad8d0cf2711c05790eb9610b = $(`<div id="html_cc2bce63ad8d0cf2711c05790eb9610b" style="width: 100.0%; height: 100.0%;"><b>Etienne Jodelle - Saint Ouen</b><br>Statut : DEFICIT<br>Balance : -4 vélos</div>`)[0];
+                popup_d155c28c016a0970f03ec4b816cc670a.setContent(html_cc2bce63ad8d0cf2711c05790eb9610b);
+            
+        
+
+        circle_marker_f901bcde96f0eef3d90f0b5d888cc5c3.bindPopup(popup_d155c28c016a0970f03ec4b816cc670a)
+        ;
+
+        
+    
+    
+            circle_marker_f901bcde96f0eef3d90f0b5d888cc5c3.bindTooltip(
+                `<div>
+                     Etienne Jodelle - Saint Ouen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0d15ad19c889929d335689da4fbf03c6 = L.circleMarker(
+                [48.81527009991819, 2.298078276995073],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.027027027027028, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_7c5c2fda02ba19ec364286adc20ea52e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c868ff5932520052a3a927f84c3e4018 = $(`<div id="html_c868ff5932520052a3a927f84c3e4018" style="width: 100.0%; height: 100.0%;"><b>Guy Môquet - Etienne Dolet</b><br>Statut : DEFICIT<br>Balance : -13 vélos</div>`)[0];
+                popup_7c5c2fda02ba19ec364286adc20ea52e.setContent(html_c868ff5932520052a3a927f84c3e4018);
+            
+        
+
+        circle_marker_0d15ad19c889929d335689da4fbf03c6.bindPopup(popup_7c5c2fda02ba19ec364286adc20ea52e)
+        ;
+
+        
+    
+    
+            circle_marker_0d15ad19c889929d335689da4fbf03c6.bindTooltip(
+                `<div>
+                     Guy Môquet - Etienne Dolet
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_89094af0e0225b49acb5c9813d873300 = L.circleMarker(
+                [48.866143390992, 2.3251800647137],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.18918918918919, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_40ac07fdc4db931b3bd7148f8774dbc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_22d7c54b92e0182df0e9f62299130373 = $(`<div id="html_22d7c54b92e0182df0e9f62299130373" style="width: 100.0%; height: 100.0%;"><b>Cambon - Rivoli</b><br>Statut : DEFICIT<br>Balance : -17 vélos</div>`)[0];
+                popup_40ac07fdc4db931b3bd7148f8774dbc4.setContent(html_22d7c54b92e0182df0e9f62299130373);
+            
+        
+
+        circle_marker_89094af0e0225b49acb5c9813d873300.bindPopup(popup_40ac07fdc4db931b3bd7148f8774dbc4)
+        ;
+
+        
+    
+    
+            circle_marker_89094af0e0225b49acb5c9813d873300.bindTooltip(
+                `<div>
+                     Cambon - Rivoli
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a0e81c2e72e954c1291301862f2c58e3 = L.circleMarker(
+                [48.890451120965, 2.3490573929687],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.18918918918919, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_1b24cd3ba3c972cdc7af3496ce01ba87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c8c1ab0fa708449a0499aefbd8efb3e2 = $(`<div id="html_c8c1ab0fa708449a0499aefbd8efb3e2" style="width: 100.0%; height: 100.0%;"><b>Marcadet - Barbès</b><br>Statut : DEFICIT<br>Balance : -17 vélos</div>`)[0];
+                popup_1b24cd3ba3c972cdc7af3496ce01ba87.setContent(html_c8c1ab0fa708449a0499aefbd8efb3e2);
+            
+        
+
+        circle_marker_a0e81c2e72e954c1291301862f2c58e3.bindPopup(popup_1b24cd3ba3c972cdc7af3496ce01ba87)
+        ;
+
+        
+    
+    
+            circle_marker_a0e81c2e72e954c1291301862f2c58e3.bindTooltip(
+                `<div>
+                     Marcadet - Barbès
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f263df33f8b3d793e73564ffe48016c7 = L.circleMarker(
+                [48.87614039826388, 2.301303138307601],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.27027027027027, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_4766dbe833e64569b2785f65ca6b5b24 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f5aeb3a8ca4aabb709be673facbea0f = $(`<div id="html_7f5aeb3a8ca4aabb709be673facbea0f" style="width: 100.0%; height: 100.0%;"><b>Bertie Albrecht - Hoche</b><br>Statut : DEFICIT<br>Balance : -19 vélos</div>`)[0];
+                popup_4766dbe833e64569b2785f65ca6b5b24.setContent(html_7f5aeb3a8ca4aabb709be673facbea0f);
+            
+        
+
+        circle_marker_f263df33f8b3d793e73564ffe48016c7.bindPopup(popup_4766dbe833e64569b2785f65ca6b5b24)
+        ;
+
+        
+    
+    
+            circle_marker_f263df33f8b3d793e73564ffe48016c7.bindTooltip(
+                `<div>
+                     Bertie Albrecht - Hoche
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_241cec0bf3711e5f258f9326987a6329 = L.circleMarker(
+                [48.84240765130395, 2.281037718057633],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.324324324324325, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_2e1154ab2376281846c828114be97a94 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b071959cefb89ed759e8a28dd2f94ab6 = $(`<div id="html_b071959cefb89ed759e8a28dd2f94ab6" style="width: 100.0%; height: 100.0%;"><b>Cevennes - Bergers</b><br>Statut : SURPLUS<br>Balance : 8 vélos</div>`)[0];
+                popup_2e1154ab2376281846c828114be97a94.setContent(html_b071959cefb89ed759e8a28dd2f94ab6);
+            
+        
+
+        circle_marker_241cec0bf3711e5f258f9326987a6329.bindPopup(popup_2e1154ab2376281846c828114be97a94)
+        ;
+
+        
+    
+    
+            circle_marker_241cec0bf3711e5f258f9326987a6329.bindTooltip(
+                `<div>
+                     Cevennes - Bergers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e5746ba128b1cd7f62b80a8b5d6763ef = L.circleMarker(
+                [48.826701758539215, 2.3384983465075493],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.72972972972973, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_c70bf127984a067f24b16b91a7c49b67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ff676b441abb4e69e04db5636193d47 = $(`<div id="html_0ff676b441abb4e69e04db5636193d47" style="width: 100.0%; height: 100.0%;"><b>Sibelle - Alésia</b><br>Statut : DEFICIT<br>Balance : -18 vélos</div>`)[0];
+                popup_c70bf127984a067f24b16b91a7c49b67.setContent(html_0ff676b441abb4e69e04db5636193d47);
+            
+        
+
+        circle_marker_e5746ba128b1cd7f62b80a8b5d6763ef.bindPopup(popup_c70bf127984a067f24b16b91a7c49b67)
+        ;
+
+        
+    
+    
+            circle_marker_e5746ba128b1cd7f62b80a8b5d6763ef.bindTooltip(
+                `<div>
+                     Sibelle - Alésia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cb25679cbb93511abbc90449bfd2bbdb = L.circleMarker(
+                [48.864920982538, 2.3025491823859],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.567567567567568, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_6dbc080c83f0e8cb208bb3be5f49b546 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f95251e3f10e55842a158294dfb8dfa4 = $(`<div id="html_f95251e3f10e55842a158294dfb8dfa4" style="width: 100.0%; height: 100.0%;"><b>Place de la Reine Astrid</b><br>Statut : DEFICIT<br>Balance : -14 vélos</div>`)[0];
+                popup_6dbc080c83f0e8cb208bb3be5f49b546.setContent(html_f95251e3f10e55842a158294dfb8dfa4);
+            
+        
+
+        circle_marker_cb25679cbb93511abbc90449bfd2bbdb.bindPopup(popup_6dbc080c83f0e8cb208bb3be5f49b546)
+        ;
+
+        
+    
+    
+            circle_marker_cb25679cbb93511abbc90449bfd2bbdb.bindTooltip(
+                `<div>
+                     Place de la Reine Astrid
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4b2883445972c051c753fa22146c5997 = L.circleMarker(
+                [48.872420063053, 2.3483952362828],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.162162162162162, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_d2bdcfcbad5bd0ddb119a710a2ab63e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1b951752a7ac6824d569d7c2c6a4941 = $(`<div id="html_c1b951752a7ac6824d569d7c2c6a4941" style="width: 100.0%; height: 100.0%;"><b>Enghien - Faubourg Poissonnière</b><br>Statut : DEFICIT<br>Balance : -4 vélos</div>`)[0];
+                popup_d2bdcfcbad5bd0ddb119a710a2ab63e7.setContent(html_c1b951752a7ac6824d569d7c2c6a4941);
+            
+        
+
+        circle_marker_4b2883445972c051c753fa22146c5997.bindPopup(popup_d2bdcfcbad5bd0ddb119a710a2ab63e7)
+        ;
+
+        
+    
+    
+            circle_marker_4b2883445972c051c753fa22146c5997.bindTooltip(
+                `<div>
+                     Enghien - Faubourg Poissonnière
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c229aa7b128f3fb19a2146851c86bd87 = L.circleMarker(
+                [48.886062068226, 2.2917001576821],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.405405405405405, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_1490ecf5c51e36ef246385e7c15d2b26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_109345ddd881f259b4051a1ef7f66cc0 = $(`<div id="html_109345ddd881f259b4051a1ef7f66cc0" style="width: 100.0%; height: 100.0%;"><b>Place de la Porte de Champeret</b><br>Statut : DEFICIT<br>Balance : -10 vélos</div>`)[0];
+                popup_1490ecf5c51e36ef246385e7c15d2b26.setContent(html_109345ddd881f259b4051a1ef7f66cc0);
+            
+        
+
+        circle_marker_c229aa7b128f3fb19a2146851c86bd87.bindPopup(popup_1490ecf5c51e36ef246385e7c15d2b26)
+        ;
+
+        
+    
+    
+            circle_marker_c229aa7b128f3fb19a2146851c86bd87.bindTooltip(
+                `<div>
+                     Place de la Porte de Champeret
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9bebaec5d9f81d0328b622723d6f3ae4 = L.circleMarker(
+                [48.81411442356866, 2.39090770483017],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.864864864864865, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_402cded94990ee7cb21bfa2f9bf3370b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49d07cb0146eaa9b437fa62c1eb9ddd6 = $(`<div id="html_49d07cb0146eaa9b437fa62c1eb9ddd6" style="width: 100.0%; height: 100.0%;"><b>Place Marcel Cachin</b><br>Statut : SURPLUS<br>Balance : 9 vélos</div>`)[0];
+                popup_402cded94990ee7cb21bfa2f9bf3370b.setContent(html_49d07cb0146eaa9b437fa62c1eb9ddd6);
+            
+        
+
+        circle_marker_9bebaec5d9f81d0328b622723d6f3ae4.bindPopup(popup_402cded94990ee7cb21bfa2f9bf3370b)
+        ;
+
+        
+    
+    
+            circle_marker_9bebaec5d9f81d0328b622723d6f3ae4.bindTooltip(
+                `<div>
+                     Place Marcel Cachin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_96b040cd4ad1857a8d4808f0d6ea83cf = L.circleMarker(
+                [48.834958851668, 2.2416803240776],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.243243243243244, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_24ce62eb3289f6daa3d7dabb76f8f098 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd22f240467ae770832c8a4fc052c32a = $(`<div id="html_bd22f240467ae770832c8a4fc052c32a" style="width: 100.0%; height: 100.0%;"><b>Hôtel de Ville de Boulogne Billancourt</b><br>Statut : DEFICIT<br>Balance : -6 vélos</div>`)[0];
+                popup_24ce62eb3289f6daa3d7dabb76f8f098.setContent(html_bd22f240467ae770832c8a4fc052c32a);
+            
+        
+
+        circle_marker_96b040cd4ad1857a8d4808f0d6ea83cf.bindPopup(popup_24ce62eb3289f6daa3d7dabb76f8f098)
+        ;
+
+        
+    
+    
+            circle_marker_96b040cd4ad1857a8d4808f0d6ea83cf.bindTooltip(
+                `<div>
+                     Hôtel de Ville de Boulogne Billancourt
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a8774e9672d67321c5be0a2a52b91c3d = L.circleMarker(
+                [48.873409276267, 2.2977904602885],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(map_e22ff8b6bbe682a280231feaa9c2ee7f);
+        
+    
+        var popup_6a837f21b7738464afdf516e43f1103b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_39fe6c3d66f924bdd011cca6082ce412 = $(`<div id="html_39fe6c3d66f924bdd011cca6082ce412" style="width: 100.0%; height: 100.0%;"><b>Arsène Houssaye - Champs-Elysées</b><br>Statut : ERROR<br>Balance : 0 vélos</div>`)[0];
+                popup_6a837f21b7738464afdf516e43f1103b.setContent(html_39fe6c3d66f924bdd011cca6082ce412);
+            
+        
+
+        circle_marker_a8774e9672d67321c5be0a2a52b91c3d.bindPopup(popup_6a837f21b7738464afdf516e43f1103b)
+        ;
+
+        
+    
+    
+            circle_marker_a8774e9672d67321c5be0a2a52b91c3d.bindTooltip(
+                `<div>
+                     Arsène Houssaye - Champs-Elysées
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
